@@ -7,6 +7,7 @@ import type {
   TextSlide,
 } from '../slides/types'
 import { plainText } from '../slides/markup'
+import { numberWithPart } from './numbering'
 import type { LessonSource, SlideSource } from './source'
 
 /**
@@ -69,7 +70,7 @@ export function deriveLesson(source: LessonSource): Lesson {
           ...base,
           type: 'title',
           course: source.course,
-          lessonLabel: `${source.kind === 'practice' ? 'Практика' : 'Урок'} ${source.planLesson}`,
+          lessonLabel: `${source.kind === 'practice' ? 'Практика' : 'Урок'} ${numberWithPart(source.planLesson, source.part)}`,
           level: source.level,
           topic: raw.topic ?? [source.title],
           agenda: raw.agenda,
@@ -181,9 +182,10 @@ export function deriveLesson(source: LessonSource): Lesson {
 
   const practice = source.kind === 'practice'
   return {
-    id: practice ? `p${source.number}` : String(source.number),
+    id: practice ? `p${source.number}` : numberWithPart(source.number, source.part),
     kind: practice ? 'practice' : 'lesson',
     number: source.number,
+    part: source.part,
     afterLesson: source.afterLesson,
     level: source.level,
     planLesson: source.planLesson,

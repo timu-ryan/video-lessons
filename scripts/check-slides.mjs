@@ -24,7 +24,7 @@ const arg = (name, fallback) => {
 const BASE = arg('url', 'http://localhost:5173')
 const firstLesson = () =>
   readdirSync('lessons')
-    .flatMap((name) => /^lesson-(\d+)\.json$/.exec(name)?.[1] ?? [])
+    .flatMap((name) => /^lesson-(\d+)(?:\.1)?\.json$/.exec(name)?.[1] ?? [])
     .map(Number)
     .sort((a, b) => a - b)[0]
 const LESSON = arg('lesson', String(firstLesson()))
@@ -61,6 +61,7 @@ function checkIpa() {
       const phrases = [
         ...(slide.rows ?? []),
         ...(slide.rows ?? []).flatMap((row) => row.forms ?? []),
+        ...(slide.type === 'table' ? slide.rows.flatMap((row) => row.expression ? [row.expression] : []) : []),
         ...(slide.lines ?? []),
         ...(slide.sentences ?? []),
         ...(slide.examples ?? []),
@@ -103,9 +104,10 @@ for (const [modeName, mode] of Object.entries(MODES)) {
   await page.waitForTimeout(500)
 
   const steps = await page.evaluate(async (lessonId) => {
-    const { getLesson } = await import('/src/features/lessons/registry.ts')
+    const { lessons } = await import('/src/features/lessons/registry.ts')
     const { stepCount } = await import('/src/features/slides/steps.ts')
-    return getLesson(lessonId).slides.map(stepCount)
+    if (!Object.hasOwn(lessons, lessonId)) throw new Error(`Урок ${lessonId} не найден`)
+    return lessons[lessonId].slides.map(stepCount)
   }, LESSON)
 
   let smallest = { size: Infinity, text: '', where: '' }

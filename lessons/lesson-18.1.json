@@ -1,0 +1,1023 @@
+{
+  "schemaVersion": 3,
+  "number": 18,
+  "part": 1,
+  "level": "A1",
+  "planLesson": 4,
+  "title": "Дела и встречи: hacer, salir, venir",
+  "course": "Испанский с нуля",
+  "newVocabulary": [
+    {
+      "es": "hacer",
+      "ru": "делать",
+      "pos": "verb"
+    },
+    {
+      "es": "los deberes",
+      "ru": "домашнее задание",
+      "pos": "noun"
+    },
+    {
+      "es": "hacer la compra",
+      "ru": "покупать продукты",
+      "pos": "phrase"
+    },
+    {
+      "es": "la foto",
+      "ru": "фотография",
+      "pos": "noun"
+    },
+    {
+      "es": "salir",
+      "ru": "выходить, уходить",
+      "pos": "verb"
+    },
+    {
+      "es": "de paseo",
+      "ru": "на прогулку",
+      "pos": "phrase"
+    },
+    {
+      "es": "poner",
+      "ru": "класть, ставить",
+      "pos": "verb"
+    },
+    {
+      "es": "traer",
+      "ru": "приносить, привозить",
+      "pos": "verb"
+    },
+    {
+      "es": "la llave",
+      "ru": "ключ",
+      "pos": "noun"
+    },
+    {
+      "es": "el bolso",
+      "ru": "сумка",
+      "pos": "noun"
+    },
+    {
+      "es": "el móvil",
+      "ru": "мобильный телефон",
+      "pos": "noun"
+    },
+    {
+      "es": "la dirección",
+      "ru": "адрес",
+      "pos": "noun"
+    },
+    {
+      "es": "venir",
+      "ru": "приходить, приезжать",
+      "pos": "verb"
+    },
+    {
+      "es": "cerca",
+      "ru": "близко, рядом",
+      "pos": "adv"
+    }
+  ],
+  "newGrammar": [
+    "вопрос ¿qué haces…? и настоящее время hacer",
+    "формы «я» на -go: hago, salgo, pongo, traigo, vengo",
+    "настоящее время venir: vienes, viene, vienen и venimos, venís"
+  ],
+  "speakers": {
+    "ana": "Ana",
+    "carlos": "Carlos"
+  },
+  "tableHeaders": {
+    "es": "Испанский",
+    "ru": "Перевод"
+  },
+  "practiceGroups": [
+    {
+      "name": "Сочетания с hacer"
+    },
+    {
+      "name": "Дела и встреча"
+    },
+    {
+      "name": "Всё вместе"
+    }
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "topic": [
+        "Дела и встречи:",
+        "hacer, salir, venir"
+      ],
+      "notes": [
+        "🎥 КАМЕРА",
+        "«Привет! В прошлом уроке мы договаривались, во сколько встретиться. Сегодня научимся спрашивать, кто придёт и что мы будем делать.»",
+        "«Начнём с пяти глаголов, у которых форма для «я» заканчивается на -go. Они пригодятся, когда вы договариваетесь с друзьями о встрече.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Что ты делаешь?",
+      "hint": "Спрашиваем о делах и планах",
+      "notes": [
+        "«Представьте, что звоните другу и хотите узнать, чем он занят. Начнём с глагола «делать».»"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Спрашиваем о делах",
+      "pattern": [
+        "¿qué",
+        "+",
+        "форма hacer…?"
+      ],
+      "text": "Qué значит «что», а форма hacer показывает, о ком вопрос.",
+      "examples": [
+        {
+          "es": "¿Qué **hago** ahora?",
+          "ru": "Что мне сейчас делать?"
+        },
+        {
+          "es": "¿Qué **hago** el sábado?",
+          "ru": "Что мне делать в субботу?"
+        }
+      ],
+      "notes": [
+        "«Hacer — делать. Букву h не читаем. Начнём с формы для «я»: hago — я делаю.»",
+        "«¿Qué hago ahora? 🔊 Так можно спросить, когда закончили одно дело и хотите понять, за что взяться дальше.»",
+        "«¿Qué hago el sábado? 🔊 Так можно спросить, когда распределяете дела на субботу.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Сочетания с hacer",
+      "rows": [
+        {
+          "es": "**Hago** una pregunta.",
+          "ru": "Я задаю вопрос.",
+          "ipa": "ˈago ˈuna pɾeˈgunta",
+          "expression": {
+            "es": "hacer una pregunta",
+            "ru": "задавать вопрос",
+            "ipa": "aˈθeɾ ˈuna pɾeˈgunta"
+          }
+        },
+        {
+          "es": "**Hago** los deberes.",
+          "ru": "Я делаю домашнее задание.",
+          "ipa": "ˈago los deˈbeɾes",
+          "expression": {
+            "es": "hacer los deberes",
+            "ru": "делать домашнее задание",
+            "ipa": "aˈθeɾ los deˈbeɾes"
+          }
+        },
+        {
+          "es": "Quiero **hacer** una pregunta.",
+          "ru": "Я хочу задать вопрос.",
+          "ipa": "ˈkjeɾo aˈθeɾ ˈuna pɾeˈgunta"
+        }
+      ],
+      "notes": [
+        "«Hacer una pregunta — задавать вопрос. 🔊 Чтобы сказать «я задаю вопрос», меняем hacer на hago. Hago una pregunta. 🔊»",
+        "«Hacer los deberes — делать домашнее задание. 🔊 По-испански los deberes во множественном числе. Hago los deberes. 🔊»",
+        "«А после quiero берём hacer. Quiero hacer una pregunta — я хочу задать вопрос. 🔊»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Сочетания с hacer",
+      "rows": [
+        {
+          "es": "Hoy **hago** la compra.",
+          "ru": "Сегодня я покупаю продукты.",
+          "ipa": "ˈoj ˈago la ˈkompɾa",
+          "expression": {
+            "es": "hacer la compra",
+            "ru": "покупать продукты",
+            "ipa": "aˈθeɾ la ˈkompɾa"
+          }
+        },
+        {
+          "es": "**Hago** una foto.",
+          "ru": "Я делаю фотографию.",
+          "ipa": "ˈago ˈuna ˈfoto",
+          "expression": {
+            "es": "hacer una foto",
+            "ru": "делать фотографию",
+            "ipa": "aˈθeɾ ˈuna ˈfoto"
+          }
+        },
+        {
+          "es": "Voy a **hacer** una foto.",
+          "ru": "Я собираюсь сделать фотографию.",
+          "ipa": "ˈboj a aˈθeɾ ˈuna ˈfoto"
+        }
+      ],
+      "notes": [
+        "«Hacer la compra — покупать продукты. 🔊 Hoy hago la compra. 🔊 Так можно сказать о походе в магазин за едой.»",
+        "«Hacer una foto — делать фотографию. 🔊 Hago una foto. 🔊 У слова foto артикль la, хотя оно заканчивается на -o.»",
+        "«А если только собираетесь сделать снимок, начните с voy a. Voy a hacer una foto. 🔊»"
+      ]
+    },
+    {
+      "type": "conjugation",
+      "verb": "hacer",
+      "ru": "делать",
+      "rows": [
+        {
+          "pronoun": "yo",
+          "stem": "hag",
+          "ending": "o",
+          "ru": "я делаю"
+        },
+        {
+          "pronoun": "tú",
+          "stem": "hac",
+          "ending": "es",
+          "ru": "ты делаешь"
+        },
+        {
+          "pronoun": "él / ella / usted",
+          "stem": "hac",
+          "ending": "e",
+          "ru": "он, она делает"
+        },
+        {
+          "pronoun": "nosotros / nosotras",
+          "stem": "hac",
+          "ending": "emos",
+          "ru": "мы делаем"
+        },
+        {
+          "pronoun": "vosotros / vosotras",
+          "stem": "hac",
+          "ending": "éis",
+          "ru": "вы делаете"
+        },
+        {
+          "pronoun": "ellos / ellas / ustedes",
+          "stem": "hac",
+          "ending": "en",
+          "ru": "они делают"
+        }
+      ],
+      "notes": [
+        "🔊 «Hago, haces, hace, hacemos, hacéis, hacen.»",
+        "«В форме «я» основа hag-, в остальных — hac-. Окончания вы уже знаете по глаголу comer из урока 10.»",
+        "«В кастильском произношении c перед e здесь звучит как английское th в think. В hago слышно g.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Дела на сегодня",
+      "rows": [
+        {
+          "es": "¿Qué **haces** hoy?",
+          "ru": "Что ты делаешь сегодня?",
+          "ipa": "ˈke ˈaθes ˈoj"
+        },
+        {
+          "es": "Ana **hace** la compra.",
+          "ru": "Ана покупает продукты.",
+          "ipa": "ˈana ˈaθe la ˈkompɾa"
+        },
+        {
+          "es": "**Hacemos** una **foto**.",
+          "ru": "Мы делаем фотографию.",
+          "ipa": "aˈθemos ˈuna ˈfoto"
+        },
+        {
+          "es": "¿**Hacéis** los deberes?",
+          "ru": "Вы делаете домашнее задание?",
+          "ipa": "aˈθeis los deˈbeɾes"
+        },
+        {
+          "es": "**Hacen** muchas fotos.",
+          "ru": "Они делают много фотографий.",
+          "ipa": "ˈaθen ˈmutʃas ˈfotos"
+        }
+      ],
+      "notes": [
+        "«¿Qué haces hoy? 🔊 Это вопрос о планах на сегодня. Без hoy, просто ¿Qué haces?, можно спросить и о том, что человек делает прямо сейчас.»",
+        "«Hacemos una foto. Hacen muchas fotos. 🔊 Слышите, как меняется глагол? Сначала «мы делаем», потом «они делают».»",
+        "«¿Hacéis los deberes? 🔊 Так спросим нескольких знакомых. К одному человеку на «вы» обращаемся с hace, а к нескольким вежливо — с hacen.»"
+      ]
+    },
+    {
+      "type": "conjugationCompare",
+      "title": "hacer и tener",
+      "verbs": [
+        {
+          "verb": "hacer",
+          "ru": "делать"
+        },
+        {
+          "verb": "tener",
+          "ru": "иметь"
+        }
+      ],
+      "rows": [
+        {
+          "pronoun": "yo",
+          "forms": [
+            {
+              "stem": "hag",
+              "ending": "o"
+            },
+            {
+              "stem": "teng",
+              "ending": "o"
+            }
+          ]
+        },
+        {
+          "pronoun": "tú",
+          "forms": [
+            {
+              "stem": "hac",
+              "ending": "es"
+            },
+            {
+              "stem": "tien",
+              "ending": "es"
+            }
+          ]
+        },
+        {
+          "pronoun": "él / ella / usted",
+          "forms": [
+            {
+              "stem": "hac",
+              "ending": "e"
+            },
+            {
+              "stem": "tien",
+              "ending": "e"
+            }
+          ]
+        },
+        {
+          "pronoun": "nosotros / nosotras",
+          "forms": [
+            {
+              "stem": "hac",
+              "ending": "emos"
+            },
+            {
+              "stem": "ten",
+              "ending": "emos"
+            }
+          ]
+        },
+        {
+          "pronoun": "vosotros / vosotras",
+          "forms": [
+            {
+              "stem": "hac",
+              "ending": "éis"
+            },
+            {
+              "stem": "ten",
+              "ending": "éis"
+            }
+          ]
+        },
+        {
+          "pronoun": "ellos / ellas / ustedes",
+          "forms": [
+            {
+              "stem": "hac",
+              "ending": "en"
+            },
+            {
+              "stem": "tien",
+              "ending": "en"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "«Tener мы знаем с урока 6. Поставим его рядом с hacer. Послушайте первые формы: hago и tengo. 🔊»",
+        "«У обоих глаголов форма «я» заканчивается на -go. Сравните: hago una pregunta, tengo una pregunta. 🔊 Задаю вопрос, у меня есть вопрос.»",
+        "«Дальше у каждого глагола свои формы: haces, но tienes. Запоминаем форму «я» вместе с глаголом и проверяем, меняется ли основа в других строках.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Выхожу из дома",
+      "rows": [
+        {
+          "es": "**Salgo** de casa.",
+          "ru": "Я выхожу из дома.",
+          "ipa": "ˈsalgo de ˈkasa",
+          "expression": {
+            "es": "salir de casa",
+            "ru": "выходить из дома",
+            "ipa": "saˈliɾ de ˈkasa"
+          }
+        },
+        {
+          "es": "**Salgo** con amigos.",
+          "ru": "Иду гулять с друзьями.",
+          "ipa": "ˈsalgo kon aˈmigos",
+          "expression": {
+            "es": "salir con amigos",
+            "ru": "идти гулять с друзьями",
+            "ipa": "saˈliɾ kon aˈmigos"
+          }
+        },
+        {
+          "es": "Hoy **salgo** con mis amigos.",
+          "ru": "Сегодня я иду гулять со своими друзьями.",
+          "ipa": "ˈoj ˈsalgo kon mis aˈmigos"
+        }
+      ],
+      "notes": [
+        "«Salir — выходить, уходить. Salir de casa — выходить из дома. 🔊 Здесь de значит «из». Для «я» говорим Salgo de casa. 🔊»",
+        "«Salir con amigos — идти гулять с друзьями. 🔊 Если друг спрашивает ¿Qué haces hoy?, можно ответить Salgo con amigos. 🔊»",
+        "«Hoy salgo con mis amigos. 🔊 Добавили hoy для времени и mis перед amigos, чтобы сказать «со своими друзьями».»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Выхожу из дома",
+      "rows": [
+        {
+          "es": "**Salimos** de paseo.",
+          "ru": "Мы идём на прогулку.",
+          "ipa": "saˈlimos de paˈse.o",
+          "expression": {
+            "es": "salir de paseo",
+            "ru": "идти на прогулку",
+            "ipa": "saˈliɾ de paˈse.o"
+          }
+        },
+        {
+          "es": "¿A qué hora **sales** de la oficina?",
+          "ru": "Во сколько ты выходишь из офиса?",
+          "ipa": "a ˈke ˈoɾa ˈsales de la ofiˈθina",
+          "expression": {
+            "es": "salir de la oficina",
+            "ru": "выходить из офиса",
+            "ipa": "saˈliɾ de la ofiˈθina"
+          }
+        },
+        {
+          "es": "**Salgo** a las dos.",
+          "ru": "Я выхожу в два.",
+          "ipa": "ˈsalgo a las ˈdos"
+        }
+      ],
+      "notes": [
+        "«Salir de paseo — идти на прогулку. 🔊 Salimos de paseo. 🔊 У форм после salgo обычные окончания на -ir: sales, sale, salimos, salís, salen. 🔊»",
+        "«Salir de la oficina — выходить из офиса. 🔊 ¿A qué hora sales de la oficina? 🔊»",
+        "«Salgo a las dos — я выхожу в два. 🔊 Теперь попробуйте ответить про себя. Начните с salgo a и назовите время.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Что принести и куда прийти",
+      "hint": "Кладём, приносим и приходим",
+      "notes": [
+        "«Теперь представьте, что вы собираетесь на встречу. Куда положить телефон? Что взять с собой? И кто сегодня придёт?»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Кладу и приношу",
+      "rows": [
+        {
+          "es": "poner — **Pongo** el libro aquí.",
+          "ru": "Я кладу книгу сюда.",
+          "ipa": "poˈneɾ · ˈpongo el ˈlibɾo aˈki"
+        },
+        {
+          "es": "traer — **Traigo** una silla.",
+          "ru": "Я приношу стул.",
+          "ipa": "tɾaˈeɾ · ˈtɾajgo ˈuna ˈsija"
+        }
+      ],
+      "notes": [
+        "«Poner — класть или ставить. Pongo el libro aquí. 🔊 Aquí вы знаете из урока 12. Здесь по-русски скажем «сюда», потому что кладём книгу в это место.»",
+        "«Traer — приносить или привозить сюда. Traigo una silla. 🔊 Слышите i перед g? В этой форме произносим trai одним слогом.»",
+        "«У обоих дальше идут окончания на -er. Послушайте: pones, pone, ponemos, ponéis, ponen. Traes, trae, traemos, traéis, traen. 🔊»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Собираемся на встречу",
+      "rows": [
+        {
+          "es": "Pongo la **llave** en la mesa.",
+          "ru": "Я кладу ключ на стол.",
+          "ipa": "ˈpongo la ˈjabe en la ˈmesa"
+        },
+        {
+          "es": "Pongo el teléfono en el **bolso**.",
+          "ru": "Я кладу телефон в сумку.",
+          "ipa": "ˈpongo el teˈlefono en el ˈbolso"
+        },
+        {
+          "es": "¿Traes el **móvil**?",
+          "ru": "Ты принесёшь мобильный телефон?",
+          "ipa": "ˈtɾa.es el ˈmobil"
+        },
+        {
+          "es": "Ana trae la **dirección**.",
+          "ru": "Ана приносит адрес.",
+          "ipa": "ˈana ˈtɾa.e la diɾekˈθjon"
+        }
+      ],
+      "notes": [
+        "«La llave — ключ, el bolso — сумка. Pongo la llave en la mesa. 🔊 Ключ окажется на столе. А en el bolso значит «в сумку».»",
+        "«El móvil — мобильный телефон. Так часто говорят в Испании. ¿Traes el móvil? 🔊 Например, спросите так, когда договариваетесь о встрече.»",
+        "«La dirección — адрес. Ana trae la dirección. 🔊 Например, Ана приходит на встречу с записанным адресом.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Прихожу сюда",
+      "rows": [
+        {
+          "es": "venir — **Vengo** los lunes.",
+          "ru": "Я прихожу по понедельникам.",
+          "ipa": "beˈniɾ · ˈbengo los ˈlunes"
+        },
+        {
+          "es": "Los martes **vengo** por la tarde.",
+          "ru": "По вторникам я прихожу после обеда.",
+          "ipa": "los ˈmaɾtes ˈbengo poɾ la ˈtaɾde"
+        }
+      ],
+      "notes": [
+        "«Начнём с одной формы — vengo. Venir — приходить или приезжать. Vengo los lunes. 🔊 Так можно ответить преподавателю на вопрос о расписании.»",
+        "«Los martes vengo por la tarde. 🔊 Например, вас спрашивают в офисе, когда вы обычно приходите по вторникам.»",
+        "«Для venir важно, где мысленно находится говорящий. Если мы ждём друзей у себя, можем спросить, когда они придут, с глаголом venir.»"
+      ]
+    },
+    {
+      "type": "conjugation",
+      "verb": "venir",
+      "ru": "приходить",
+      "rows": [
+        {
+          "pronoun": "yo",
+          "stem": "veng",
+          "ending": "o",
+          "ru": "я прихожу"
+        },
+        {
+          "pronoun": "tú",
+          "stem": "vien",
+          "ending": "es",
+          "ru": "ты приходишь"
+        },
+        {
+          "pronoun": "él / ella / usted",
+          "stem": "vien",
+          "ending": "e",
+          "ru": "он, она приходит"
+        },
+        {
+          "pronoun": "nosotros / nosotras",
+          "stem": "ven",
+          "ending": "imos",
+          "ru": "мы приходим"
+        },
+        {
+          "pronoun": "vosotros / vosotras",
+          "stem": "ven",
+          "ending": "ís",
+          "ru": "вы приходите"
+        },
+        {
+          "pronoun": "ellos / ellas / ustedes",
+          "stem": "vien",
+          "ending": "en",
+          "ru": "они приходят"
+        }
+      ],
+      "notes": [
+        "🔊 «Vengo, vienes, viene, venimos, venís, vienen.»",
+        "«В vienes, viene, vienen вместо e слышно ie, как в tienes, tiene, tienen из урока 6.»",
+        "«В venimos и venís остаётся e. Окончания у venir такие же, как у vivir. Сравните venimos и vivimos. 🔊»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Кто придёт?",
+      "rows": [
+        {
+          "es": "¿**Vienes** a casa a las ocho?",
+          "ru": "Ты придёшь домой в восемь?",
+          "ipa": "ˈbjenes a ˈkasa a las ˈotʃo"
+        },
+        {
+          "es": "Carlos **viene** a las doce.",
+          "ru": "Карлос придёт в двенадцать.",
+          "ipa": "ˈkaɾlos ˈbjene a las ˈdoθe"
+        },
+        {
+          "es": "**Venimos** juntos.",
+          "ru": "Мы приходим вместе.",
+          "ipa": "beˈnimos ˈxuntos"
+        },
+        {
+          "es": "¿**Venís** el sábado?",
+          "ru": "Вы придёте в субботу?",
+          "ipa": "beˈnis el ˈsabado"
+        },
+        {
+          "es": "**Vienen** por la mañana.",
+          "ru": "Они приходят утром.",
+          "ipa": "ˈbjenen poɾ la maˈɲana"
+        }
+      ],
+      "notes": [
+        "«¿Vienes a casa a las ocho? 🔊 Так можно спросить из дома. Мы ждём собеседника там, где уже находимся.»",
+        "«Carlos viene a las doce. 🔊 Как в прошлом уроке: перед двенадцатью ставим a las.»",
+        "«Venimos juntos. ¿Venís el sábado? Vienen por la mañana. 🔊 Сравните формы для «мы», «вы» и «они».»",
+        "«А если хотите узнать, кто придёт? ¿Quién viene? 🔊 Кто придёт?»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Место встречи",
+      "rows": [
+        {
+          "es": "La oficina está **cerca**.",
+          "ru": "Офис рядом.",
+          "ipa": "la ofiˈθina esˈta ˈθeɾka"
+        },
+        {
+          "es": "¿Vienes aquí por la tarde?",
+          "ru": "Ты придёшь сюда после обеда?",
+          "ipa": "ˈbjenes aˈki poɾ la ˈtaɾde"
+        },
+        {
+          "es": "Después vamos juntos a casa.",
+          "ru": "Потом мы вместе пойдём домой.",
+          "ipa": "desˈpwes ˈbamos ˈxuntos a ˈkasa"
+        }
+      ],
+      "notes": [
+        "«Cerca — близко, рядом. La oficina está cerca. 🔊 Перед a последняя c звучит как к.»",
+        "«¿Vienes aquí por la tarde? 🔊 Говорим из места встречи. А в Después vamos juntos a casa говорящие собираются отсюда пойти домой. 🔊»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Практика",
+      "hint": "Фраза по-русски → пауза → скажите вслух по-испански",
+      "notes": [
+        "«Теперь практика. Вы видите фразу по-русски — пока идёт полоска, скажите её вслух по-испански. Потом появится ответ. Не бойтесь ошибиться: главное — говорить.»"
+      ]
+    },
+    {
+      "type": "practice",
+      "group": "Сочетания с hacer",
+      "phrase": {
+        "ru": "Я задаю вопрос.",
+        "es": "Hago una pregunta."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Сочетания с hacer",
+      "phrase": {
+        "ru": "Ана покупает продукты.",
+        "es": "Ana hace la compra."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Сочетания с hacer",
+      "phrase": {
+        "ru": "Мы делаем фотографии.",
+        "es": "Hacemos fotos."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Сочетания с hacer",
+      "phrase": {
+        "ru": "Ты делаешь домашнее задание?",
+        "es": "¿Haces los deberes?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Сочетания с hacer",
+      "phrase": {
+        "ru": "Я хочу сделать фотографию.",
+        "es": "Quiero hacer una foto."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Сочетания с hacer",
+      "phrase": {
+        "ru": "Мне нужно задать вопрос.",
+        "es": "Tengo que hacer una pregunta.",
+        "alternatives": [
+          "Necesito hacer una pregunta."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Сочетания с hacer",
+      "phrase": {
+        "ru": "Что вы делаете после обеда?",
+        "es": "¿Qué hacéis por la tarde?",
+        "hint": "к нескольким друзьям"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Сочетания с hacer",
+      "phrase": {
+        "ru": "Кто делает домашнее задание утром?",
+        "es": "¿Quién hace los deberes por la mañana?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела и встреча",
+      "phrase": {
+        "ru": "Я выхожу из дома.",
+        "es": "Salgo de casa."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела и встреча",
+      "phrase": {
+        "ru": "Кто придёт?",
+        "es": "¿Quién viene?",
+        "alternatives": [
+          "¿Quién va a venir?"
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела и встреча",
+      "phrase": {
+        "ru": "Мы идём гулять с друзьями.",
+        "es": "Salimos con amigos.",
+        "alternatives": [
+          "Salimos de paseo con amigos."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела и встреча",
+      "phrase": {
+        "ru": "Ана собирается принести ключ.",
+        "es": "Ana va a traer la llave."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела и встреча",
+      "phrase": {
+        "ru": "Я кладу телефон на стол.",
+        "es": "Pongo el teléfono en la mesa.",
+        "alternatives": [
+          "Pongo el móvil en la mesa."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела и встреча",
+      "phrase": {
+        "ru": "Карлос придёт в двенадцать.",
+        "es": "Carlos viene a las doce.",
+        "alternatives": [
+          "Carlos va a venir a las doce."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела и встреча",
+      "phrase": {
+        "ru": "В пятницу мы можем выйти на прогулку.",
+        "es": "El viernes podemos salir de paseo.",
+        "alternatives": [
+          "Podemos salir de paseo el viernes."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела и встреча",
+      "phrase": {
+        "ru": "Во сколько вы придёте?",
+        "es": "¿A qué hora venís?",
+        "hint": "к нескольким друзьям",
+        "alternatives": [
+          "¿A qué hora vais a venir?"
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела и встреча",
+      "phrase": {
+        "ru": "Что ты делаешь сегодня? — Иду гулять с друзьями.",
+        "es": "¿Qué haces hoy? — Salgo con amigos.",
+        "alternatives": [
+          "¿Qué haces hoy? — Salgo de paseo con amigos."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "У нас встреча в полдень.",
+        "es": "Tenemos una cita a mediodía."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Я покупаю продукты по субботам.",
+        "es": "Hago la compra los sábados.",
+        "alternatives": [
+          "Los sábados hago la compra."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Я хочу посмотреть квартиру в субботу.",
+        "es": "Quiero visitar el piso el sábado.",
+        "alternatives": [
+          "El sábado quiero visitar el piso."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Мне нравится гулять по воскресеньям.",
+        "es": "Me gusta pasear los domingos.",
+        "alternatives": [
+          "Los domingos me gusta pasear."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Мне нужно принести мобильный телефон.",
+        "es": "Tengo que traer el móvil.",
+        "alternatives": [
+          "Necesito traer el móvil."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Завтра утром я собираюсь делать фотографии.",
+        "es": "Mañana por la mañana voy a hacer fotos.",
+        "alternatives": [
+          "Voy a hacer fotos mañana por la mañana."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Мы можем позвонить в половине четвёртого.",
+        "es": "Podemos llamar a las tres y media.",
+        "alternatives": [
+          "Podemos llamar a las tres y treinta."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Мы выходим из офиса в два.",
+        "es": "Salimos de la oficina a las dos.",
+        "alternatives": [
+          "A las dos salimos de la oficina."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Ты принесёшь ключ завтра утром?",
+        "es": "¿Traes la llave mañana por la mañana?",
+        "alternatives": [
+          "¿Vas a traer la llave mañana por la mañana?"
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "По пятницам я выхожу из дома рано.",
+        "es": "Los viernes salgo de casa temprano.",
+        "alternatives": [
+          "Salgo de casa temprano los viernes."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Во сколько ты выходишь из дома? — В восемь.",
+        "es": "¿A qué hora sales de casa? — A las ocho."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Почему ты приходишь поздно? — Потому что я работаю.",
+        "es": "¿Por qué vienes tarde? — Porque trabajo.",
+        "alternatives": [
+          "¿Por qué llegas tarde? — Porque trabajo."
+        ]
+      }
+    },
+    {
+      "type": "section",
+      "title": "Мини-диалог",
+      "notes": [
+        "«В прошлом уроке Ана и Карлос договорились встретиться на площади Майор, чтобы посмотреть квартиру. Послушаем, что они взяли с собой.»"
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "На площади",
+      "lines": [
+        {
+          "speaker": "ana",
+          "es": "Hola, Carlos. **Traigo** la dirección.",
+          "ru": "Привет, Карлос. Адрес у меня с собой."
+        },
+        {
+          "speaker": "carlos",
+          "es": "¿**Hacemos** fotos?",
+          "ru": "Сделаем фотографии?"
+        },
+        {
+          "speaker": "ana",
+          "es": "Claro. ¿**Traes** el móvil?",
+          "ru": "Конечно. Телефон с собой?"
+        },
+        {
+          "speaker": "carlos",
+          "es": "Sí, aquí está.",
+          "ru": "Да, вот он."
+        }
+      ],
+      "notes": [
+        "🔊 Проиграть диалог целиком, потом по репликам.",
+        "«Traigo la dirección. 🔊 Ана взяла адрес с собой на встречу, поэтому в этом разговоре по-русски скажем «адрес у меня с собой».»",
+        "«А Карлос предлагает сфотографировать квартиру. ¿Hacemos fotos? 🔊 У него с собой телефон.»"
+      ]
+    },
+    {
+      "type": "final",
+      "title": "Теперь вы умеете",
+      "bullets": [
+        "Спросить, чем занят собеседник — ¿qué haces?",
+        "Сказать, что делаете и когда выходите — hago, salgo",
+        "Сказать, куда кладёте вещь и что принесёте — pongo, traigo",
+        "Спросить, кто придёт — ¿quién viene?"
+      ],
+      "nextTitle": "Следующий урок",
+      "nextText": "Урок 18.2: что говоришь и что знаешь — decir, saber, conocer",
+      "outro": "¡Hasta luego!",
+      "notes": [
+        "🎥 КАМЕРА",
+        "«Теперь вы можете спросить друга о планах, уточнить время встречи и сказать, что берёте с собой.»",
+        "«Попробуйте вслух сказать, во сколько вы выходите из дома. Начните с Salgo de casa.»",
+        "«В следующей части научимся передавать точные слова, говорить об умениях и спрашивать, кто с кем знаком. ¡Hasta luego!»"
+      ]
+    }
+  ]
+}

@@ -21,6 +21,10 @@ export interface Phrase {
   ipa?: string
 }
 
+export interface TableRow extends Phrase {
+  expression?: Phrase
+}
+
 export interface SlideBase {
   /** Ключ React; если в файле не задан — собирается из типа и номера слайда. */
   id: string
@@ -57,7 +61,7 @@ export interface TableSlide extends SlideBase {
   part?: [number, number]
   /** Подписи колонок: испанская и перевод. Подпись транскрипции — у вьюхи. */
   headers: { es: string; ru: string }
-  rows: Phrase[]
+  rows: TableRow[]
 }
 
 /** Правило: формула конструкции, пояснение, примеры по одному. */
@@ -204,6 +208,7 @@ export interface Lesson {
   kind: 'lesson' | 'practice'
   /** Сквозной номер в курсе — урока или практики, у них своя нумерация. */
   number: number
+  part?: number
   /** Только у практики: урок, после которого она стоит. */
   afterLesson?: number
   level: Level

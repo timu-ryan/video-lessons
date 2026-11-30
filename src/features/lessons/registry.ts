@@ -1,15 +1,14 @@
 import type { Lesson } from '../slides/types'
 import { deriveLesson } from './derive'
+import { compareLessonNumbers, numberWithPart } from './numbering'
 import { parseLesson } from './parse'
 
 /**
- * Уроки — данные, а не код: каждый лежит в lessons/lesson-NN.json,
+ * Уроки лежат в lessons/lesson-NN.json и lessons/lesson-NN.P.json,
  * практический урок — в lessons/practice-NN.json.
  * Новый урок = новый файл по этому шаблону, больше ничего трогать не нужно:
  * Vite подхватывает его при сборке сам, номер берётся из имени файла.
  */
-const FILE_PATTERN = /^(?:lesson|practice)-(\d+)\.json$/
-
 const files = import.meta.glob<unknown>(
   ['../../../lessons/lesson-*.json', '../../../lessons/practice-*.json'],
   { eager: true, import: 'default' },
@@ -22,25 +21,24 @@ const position = (lesson: Lesson): number =>
 function load(): [Lesson, ...Lesson[]] {
   const parsed = Object.entries(files).map(([path, raw]) => {
     const name = path.slice(path.lastIndexOf('/') + 1)
-    const number = FILE_PATTERN.exec(name)?.[1]
-    if (!number) throw new Error(`${name}: имя не по шаблону lesson-NN.json / practice-NN.json`)
-    return deriveLesson(parseLesson(name, Number.parseInt(number, 10), raw))
+    return deriveLesson(parseLesson(name, raw))
   })
 
-  // Номер в плане курса — второй адрес урока, путаницы в нём быть не должно.
+  // Номер в плане курса с учётом части — второй адрес урока.
   const byPlan = new Map<string, string>()
   for (const lesson of parsed) {
-    const key = `${lesson.kind}-${lesson.level}-${lesson.planLesson}`
+    const planNumber = numberWithPart(lesson.planLesson, lesson.part)
+    const key = `${lesson.kind}-${lesson.level}-${planNumber}`
     const other = byPlan.get(key)
     if (other !== undefined) {
       throw new Error(
-        `${other} и ${lesson.id}: оба ${lesson.level}, ${lesson.kind === 'practice' ? 'практика' : 'урок'} ${lesson.planLesson} по плану`,
+        `${other} и ${lesson.id}: оба ${lesson.level}, ${lesson.kind === 'practice' ? 'практика' : 'урок'} ${planNumber} по плану`,
       )
     }
     byPlan.set(key, lesson.id)
   }
 
-  const [first, ...rest] = parsed.sort((a, b) => position(a) - position(b) || a.number - b.number)
+  const [first, ...rest] = parsed.sort((a, b) => position(a) - position(b) || compareLessonNumbers(a, b))
   if (!first) throw new Error('в папке lessons/ нет файлов lesson-NN.json')
   return [first, ...rest]
 }
@@ -48,9 +46,11 @@ function load(): [Lesson, ...Lesson[]] {
 export const lessonList = load()
 
 export const lessons: Record<string, Lesson> = Object.fromEntries(
-  lessonList.map((lesson) => [lesson.id, lesson]),
+  lessonList.flatMap((lesson) => lesson.part === 1
+    ? [[lesson.id, lesson], [String(lesson.number), lesson]]
+    : [[lesson.id, lesson]]),
 )
 
 export function getLesson(id: string): Lesson {
-  return lessons[id] ?? lessonList[0]
+  return (Object.hasOwn(lessons, id) ? lessons[id] : undefined) ?? lessonList[0]
 }

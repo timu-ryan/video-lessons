@@ -67,7 +67,7 @@ export function TitleView({ slide }: { slide: TitleSlide }) {
         }}
       >
         {slide.topic.map((line) => (
-          <span key={line} style={{ display: 'block' }}>
+          <span key={line} style={{ display: 'block', width: 'fit-content' }}>
             {line}
           </span>
         ))}

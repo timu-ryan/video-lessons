@@ -5,7 +5,7 @@
  *
  * Эвристика, поэтому только предупреждения и код выхода 0.
  *
- * Известные формы — всё из уроков с number < N плюс сам урок N:
+ * Известные формы — всё, что введено до этой части включительно:
  *   - `es` из newVocabulary — с артиклем и без; у существительных
  *     и прилагательных — множественное число, у прилагательных на -o —
  *     ещё -a и -as;
@@ -29,6 +29,7 @@
  */
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { compareLessonNumbers, matchesLessonNumber, numberWithPart, parseLessonNumber } from '../src/features/lessons/numbering.ts'
 import type { LessonSource, VocabularyEntrySource } from '../src/features/lessons/source.ts'
 import { type ExtraSource, extraTexts, loadExtras } from './extras.ts'
 import { collator, loadLessons, loadPractices, ROOT, tokenize, withoutArticle } from './lessons.ts'
@@ -43,8 +44,8 @@ const ENDINGS = {
 
 const arg = process.argv[2] ?? ''
 const isPractice = /^p\d+$/i.test(arg)
-const target = Number(isPractice ? arg.slice(1) : arg)
-if (!arg || !Number.isInteger(target) || target <= 0) {
+const target = parseLessonNumber(isPractice ? arg.slice(1) : arg)
+if (!target) {
   console.error('Использование: npm run vocab:check -- <номер урока> | p<номер практики>')
   process.exit(1)
 }
@@ -52,16 +53,15 @@ if (!arg || !Number.isInteger(target) || target <= 0) {
 const { lessons, errors } = loadLessons()
 for (const error of errors) console.warn(`! пропущен: ${error}`)
 
-const label = `${isPractice ? 'Практика' : 'Урок'} ${target}`
 const practices = isPractice ? loadPractices() : undefined
 for (const error of practices?.errors ?? []) console.warn(`! пропущен: ${error}`)
-const current = (practices?.lessons ?? lessons).find(({ lesson }) => lesson.number === target)?.lesson
+const current = (practices?.lessons ?? lessons).find(({ lesson }) => matchesLessonNumber(lesson, target))?.lesson
 if (!current) {
-  console.error(`${label}: нет среди загруженных lessons/*.json`)
+  console.error(`${isPractice ? 'Практика' : 'Урок'} ${numberWithPart(target.number, target.part)}: нет среди загруженных lessons/*.json`)
   process.exit(1)
 }
-/** Последний урок, слова которого считаются известными. */
-const knownUpTo = current.afterLesson ?? target
+const number = numberWithPart(current.number, current.part)
+const label = `${isPractice ? 'Практика' : 'Урок'} ${number}`
 
 const ignored = new Set(
   readFileSync(IGNORE_FILE, 'utf8')
@@ -72,7 +72,9 @@ const ignored = new Set(
 
 const known = new Set<string>()
 for (const { lesson } of lessons) {
-  if (lesson.number <= knownUpTo) addKnown(lesson)
+  if (current.afterLesson === undefined
+    ? compareLessonNumbers(lesson, current) <= 0
+    : lesson.number <= current.afterLesson) addKnown(lesson)
 }
 
 const lessonPhrases: { where: string; texts: string[] }[] = []
@@ -109,13 +111,15 @@ report(label, unknownWords(lessonPhrases, known))
 
 const { extras, errors: extraErrors } = loadExtras(lessons.map(({ lesson }) => lesson))
 for (const error of extraErrors) console.warn(`! пропущен: ${error}`)
-const extra = isPractice ? undefined : extras.find(({ lesson }) => lesson.number === target)?.extra
+const extra = isPractice ? undefined : extras.find(({ lesson }) => lesson === current)?.extra
 if (extra) {
   const knownInExtras = new Set(known)
   for (const earlier of extras) {
-    if (earlier.lesson.number <= target) extraWords(earlier.extra).forEach((w) => knownInExtras.add(w))
+    if (compareLessonNumbers(earlier.lesson, current) <= 0) {
+      extraWords(earlier.extra).forEach((w) => knownInExtras.add(w))
+    }
   }
-  report(`Доп. материалы урока ${target}`, unknownWords(extraTexts(extra), knownInExtras))
+  report(`Доп. материалы урока ${number}`, unknownWords(extraTexts(extra), knownInExtras))
 }
 
 /** Слово → адреса, где встретилось, в порядке урока. */
@@ -163,7 +167,10 @@ function addKnown(lesson: LessonSource): void {
       for (const form of slide.rows.flatMap((row) => row.forms)) tokenize(form.stem + form.ending).forEach(add)
     }
     if (slide.type === 'table') {
-      for (const row of slide.rows) tokenize(row.es).forEach(add)
+      for (const row of slide.rows) {
+        tokenize(row.es).forEach(add)
+        if (row.expression) tokenize(row.expression.es).forEach(add)
+      }
     }
   }
 }

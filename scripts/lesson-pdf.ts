@@ -45,13 +45,14 @@ import {
   tbody,
 } from './handout-common.ts'
 import { LEVEL_RANGES, loadLessons, loadPractices, ROOT } from './lessons.ts'
+import { matchesLessonNumber, numberWithPart, parseLessonNumber } from '../src/features/lessons/numbering.ts'
 
 const args = process.argv.slice(2)
 const withHtml = args.includes('--html')
 const arg = args.find((a) => !a.startsWith('--'))
 const isPractice = /^p\d+$/i.test(arg ?? '')
-const target = Number(isPractice ? arg!.slice(1) : arg)
-if (!arg || !Number.isInteger(target) || target <= 0) {
+const target = parseLessonNumber(isPractice ? arg!.slice(1) : (arg ?? ''))
+if (!target) {
   console.error(
     'Использование: npm run lessons:pdf -- <номер урока> | p<номер практики> [--html] [--theme=палитра]',
   )
@@ -61,10 +62,10 @@ const palette = handoutPalette(args)
 
 const { lessons, errors } = loadLessons()
 const practices = isPractice ? loadPractices() : undefined
-const found = (practices ?? { lessons }).lessons.find(({ lesson }) => lesson.number === target)
+const found = (practices ?? { lessons }).lessons.find(({ lesson }) => matchesLessonNumber(lesson, target))
 if (!found) {
   for (const error of practices?.errors ?? errors) console.error(`✗ ${error}`)
-  const missing = isPractice ? `Практика ${target} не найдена или не прошла` : `Урок ${target} не найден или не прошёл`
+  const missing = isPractice ? `Практика ${arg} не найдена или не прошла` : `Урок ${arg} не найден или не прошёл`
   console.error(`\n${missing} проверку (npm run lessons:validate).`)
   process.exit(1)
 }
@@ -102,10 +103,15 @@ function renderTable(lesson: LessonSource, title: string, slides: TableSlideSour
   const headers = { ...lesson.tableHeaders, ...slides[0]!.headers }
   const rows = slides
     .flatMap((slide) => slide.rows)
-    .map(
-      (row) =>
-        `<tr><td class="es">${marked(row.es)}</td><td>${ipa(row.ipa)}</td><td>${marked(row.ru)}</td></tr>`,
-    )
+    .flatMap((row) => {
+      const example = `<tr><td class="es">${marked(row.es)}</td><td>${ipa(row.ipa)}</td><td>${marked(row.ru)}</td></tr>`
+      if (!row.expression) return [example]
+      const { es, ru, ipa: transcription } = row.expression
+      return [
+        `<tr><td class="es"><strong>${marked(es)}</strong></td><td>${ipa(transcription)}</td><td>${marked(ru)}</td></tr>`,
+        example,
+      ]
+    })
   return `<div><h3>${escape(title)}</h3>
 <table class="words"><colgroup><col class="c-es"><col class="c-ipa"><col></colgroup>
 <thead><tr><th>${escape(headers.es)}</th><th>Произношение</th><th>${escape(headers.ru)}</th></tr></thead>
@@ -328,7 +334,9 @@ function phrasesWithIpa(lesson: LessonSource): { es: string; ipa: string }[] {
   const tables: { es: string; ipa?: string }[] = []
   const rest: { es: string; ipa?: string }[] = []
   for (const slide of lesson.slides) {
-    if (slide.type === 'table') tables.push(...slide.rows)
+    if (slide.type === 'table') {
+      tables.push(...slide.rows.flatMap((row) => row.expression ? [row.expression, row] : [row]))
+    }
     if (slide.type === 'rule') rest.push(...slide.examples)
     if (slide.type === 'practice') rest.push(slide.phrase)
     if (slide.type === 'compare') rest.push(...slide.left.items, ...slide.right.items)
@@ -396,12 +404,13 @@ function renderOutcome(lesson: LessonSource): string {
   if (!final || final.bullets.length === 0) return ''
   const bullets = final.bullets.map((b) => `<li>${escape(b)}</li>`).join('')
   const nextText = lesson.kind === 'practice' ? final.nextText : final.nextText.replace(
-    /^Урок (\d+):/,
-    (label, value: string) => {
+    /^Урок (\d+)(?:\.([1-9]\d*))?:/,
+    (label, value: string, part?: string) => {
       const number = Number(value)
       for (const [level, range] of Object.entries(LEVEL_RANGES)) {
         if (range && number >= range.first && number <= range.last) {
-          return `Урок ${number - range.first + 1}${level === 'A0' ? '' : ` (${level})`}:`
+          const planNumber = numberWithPart(number - range.first + 1, part === undefined ? undefined : Number(part))
+          return `Урок ${planNumber}${level === 'A0' ? '' : ` (${level})`}:`
         }
       }
       return label
@@ -474,7 +483,7 @@ ${renderStories(practice)}`,
 
 function renderHandout(lesson: LessonSource, all: LessonSource[]): string {
   const grammar = lesson.newGrammar ?? []
-  const meta = `Уровень ${lesson.level}, урок ${lesson.planLesson}${grammar.length > 0 ? ` · Грамматика: ${grammar.map(escape).join(', ')}` : ''}`
+  const meta = `Уровень ${lesson.level}, урок ${numberWithPart(lesson.planLesson, lesson.part)}${grammar.length > 0 ? ` · Грамматика: ${grammar.map(escape).join(', ')}` : ''}`
   return htmlPage(
     lesson,
     palette,

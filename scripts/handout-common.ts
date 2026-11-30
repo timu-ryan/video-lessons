@@ -6,6 +6,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import type { Browser } from 'playwright'
+import { numberWithPart } from '../src/features/lessons/numbering.ts'
 import type { CompareSideSource, LessonSource } from '../src/features/lessons/source.ts'
 import {
   cssVars,
@@ -93,7 +94,7 @@ export function renderCompare(title: string, left: CompareSideSource, right: Com
 export const lessonLabel = (lesson: LessonSource): string =>
   lesson.kind === 'practice'
     ? `Практика ${lesson.number}`
-    : `Урок ${lesson.planLesson}${lesson.level === 'A0' ? '' : ` (${lesson.level})`}`
+    : `Урок ${numberWithPart(lesson.planLesson, lesson.part)}${lesson.level === 'A0' ? '' : ` (${lesson.level})`}`
 
 /** Шапка первой страницы: курс, «Урок N. Тема», строка под заголовком. */
 export const renderHeader = (lesson: LessonSource, meta: string): string =>
@@ -177,7 +178,8 @@ const SUFFIX: Record<HandoutKind, string> = { full: '', summary: '-summary', ext
  */
 export function handoutPath(lesson: LessonSource, kind: HandoutKind): string {
   const prefix = lesson.kind === 'practice' ? 'practice' : 'lesson'
-  const name = `${prefix}-${String(lesson.number).padStart(2, '0')}${SUFFIX[kind]}`
+  const number = numberWithPart(String(lesson.number).padStart(2, '0'), lesson.part)
+  const name = `${prefix}-${number}${SUFFIX[kind]}`
   return join(HANDOUTS_DIR, isFree(lesson, kind) ? 'free' : 'paid', `${name}.pdf`)
 }
 

@@ -1,4 +1,5 @@
 import { hasUnclosedMark, plainText } from '../slides/markup'
+import { parseLessonNumber } from './numbering'
 import type {
   DialogueLineSource,
   LessonSource,
@@ -31,6 +32,8 @@ const COMPARE_TONES = ['wrong', 'right']
 
 /** Сколько помещается в холст 1920×1080 — по типам слайдов. */
 const MAX_TABLE_ROWS = 5
+const MAX_TABLE_EXPRESSIONS = 2
+const MAX_TABLE_STANDALONE_EXAMPLES = 2
 const MAX_CONJUGATION_ROWS = 6
 /** Две колонки форм рядом с местоимением — третья в ширину уже не входит. */
 const COMPARED_VERBS = 2
@@ -191,9 +194,22 @@ function slide(file: string, index: number, value: unknown, levelA0: boolean): S
   }
 
   if (type === 'table') {
-    list(where, value, 'rows', MAX_TABLE_ROWS).forEach((row, i) =>
-      phrase(`${where}, строка ${i}`, row, { ipa: true }),
-    )
+    const rows = list(where, value, 'rows', MAX_TABLE_ROWS)
+    let expressions = 0
+    rows.forEach((row, i) => {
+      const at = `${where}, строка ${i}`
+      const { expression } = phrase(at, row, { ipa: true })
+      if (expression === undefined) return
+      phrase(`${at}, expression`, expression, { ipa: true })
+      if (i !== expressions) throw new LessonError(at, 'сочетания с примерами идут перед отдельными предложениями')
+      expressions++
+    })
+    if (expressions > MAX_TABLE_EXPRESSIONS) {
+      throw new LessonError(where, `сочетаний ${expressions}, допустимо до ${MAX_TABLE_EXPRESSIONS}`)
+    }
+    if (expressions > 0 && rows.length - expressions > MAX_TABLE_STANDALONE_EXAMPLES) {
+      throw new LessonError(where, `после сочетаний допустимо до ${MAX_TABLE_STANDALONE_EXAMPLES} отдельных предложений`)
+    }
     if (value.headers !== undefined && !isObject(value.headers)) {
       throw new LessonError(where, 'headers — объект с полями es и/или ru')
     }
@@ -414,9 +430,13 @@ function handoutTables(file: string, raw: Record<string, unknown>): void {
 
 /**
  * @param file имя файла — попадает в текст ошибки
- * @param expectedNumber номер из имени файла: lesson-07.json → 7
  */
-export function parseLesson(file: string, expectedNumber: number, raw: unknown): LessonSource {
+export function parseLesson(file: string, raw: unknown): LessonSource {
+  const name = /^(lesson|practice)-(\d+(?:\.[1-9]\d*)?)\.json$/.exec(file)
+  const expected = parseLessonNumber(name?.[2] ?? '')
+  if (!expected || (name?.[1] === 'practice' && expected.part !== undefined)) {
+    throw new LessonError(file, 'имя не по шаблону lesson-NN.json, lesson-NN.P.json или practice-NN.json')
+  }
   if (!isObject(raw)) throw new LessonError(file, 'на верхнем уровне ожидался объект урока')
 
   if (raw.schemaVersion !== SCHEMA_VERSION) {
@@ -425,11 +445,14 @@ export function parseLesson(file: string, expectedNumber: number, raw: unknown):
       `schemaVersion = ${String(raw.schemaVersion)}, приложение понимает ${SCHEMA_VERSION}`,
     )
   }
-  if (raw.number !== expectedNumber) {
+  if (raw.number !== expected.number) {
     throw new LessonError(
       file,
-      `number = ${String(raw.number)}, а имя файла обещает ${expectedNumber}`,
+      `number = ${String(raw.number)}, а имя файла обещает ${expected.number}`,
     )
+  }
+  if (raw.part !== expected.part) {
+    throw new LessonError(file, `part = ${String(raw.part)}, а имя файла обещает ${expected.part ?? 'урок целиком'}`)
   }
   if (!(LEVELS as readonly string[]).includes(raw.level as string)) {
     throw new LessonError(

@@ -1,5 +1,9 @@
 import { plainText } from './markup'
-import type { Slide } from './types'
+import type { Slide, TableRow } from './types'
+
+export function tableRowStepCount(row: TableRow): number {
+  return row.expression ? 2 : 1
+}
 
 /**
  * Сколько шагов внутри слайда. Шаг 0 — состояние сразу после перехода,
@@ -8,7 +12,7 @@ import type { Slide } from './types'
 export function stepCount(slide: Slide): number {
   switch (slide.type) {
     case 'table':
-      return slide.rows.length // строки открываются по одной, первая — сразу
+      return slide.rows.reduce((count, row) => count + tableRowStepCount(row), 0)
     case 'dialogue':
       return slide.lines.length
     case 'text':

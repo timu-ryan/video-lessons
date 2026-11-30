@@ -1,4 +1,5 @@
 import { lessonList } from '../lessons/registry'
+import { numberWithPart } from '../lessons/numbering'
 import { useSettings } from '../settings/useSettings'
 import { SlideView } from '../slides/SlideView'
 import { Stage } from '../slides/Stage'
@@ -139,7 +140,7 @@ function LessonCard({ lesson }: { lesson: Lesson }) {
           >
             {lesson.kind === 'practice'
               ? `Практика ${lesson.number} · ${lesson.level}, после урока ${lesson.afterLesson}`
-              : `Урок ${lesson.number} · ${lesson.level}, урок ${lesson.planLesson}`}
+              : `Урок ${lesson.id} · ${lesson.level}, урок ${numberWithPart(lesson.planLesson, lesson.part)}`}
           </div>
           <h2
             style={{

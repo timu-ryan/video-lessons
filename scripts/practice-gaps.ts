@@ -18,6 +18,7 @@
  * Неправильную форму, которой не было в спряжении, она не узнает.
  */
 import type { LessonSource, VocabularyEntrySource } from '../src/features/lessons/source.ts'
+import { numberWithPart } from '../src/features/lessons/numbering.ts'
 import { plainText } from '../src/features/slides/markup.ts'
 import { loadLessons, tokenize, withoutArticle } from './lessons.ts'
 
@@ -114,14 +115,15 @@ function speech(lesson: LessonSource): string[] {
   return texts.map((text) => ` ${tokenize(text).join(' ')} `)
 }
 
-const speechByLesson = new Map(lessons.map((lesson) => [lesson.number, speech(lesson)]))
+const speechByLesson = lessons.map((lesson) => [numberWithPart(lesson.number, lesson.part), speech(lesson)] as const)
 
 interface Usage {
   entry: VocabularyEntrySource
   lesson: number
+  part?: number
   total: number
-  /** Номера уроков, где слово звучало. */
-  where: number[]
+  /** Номера уроков или частей, где слово звучало. */
+  where: string[]
 }
 
 const usages: Usage[] = []
@@ -130,13 +132,13 @@ for (const lesson of lessons) {
     if (entry.pos === 'art') continue
     const forms = entryForms(entry).map((form) => ` ${form} `)
     let total = 0
-    const where: number[] = []
+    const where: string[] = []
     for (const [number, lines] of speechByLesson) {
       const hits = lines.filter((line) => forms.some((form) => line.includes(form))).length
       total += hits
       if (hits > 0) where.push(number)
     }
-    usages.push({ entry, lesson: lesson.number, total, where })
+    usages.push({ entry, lesson: lesson.number, part: lesson.part, total, where })
   }
 }
 
@@ -147,13 +149,13 @@ console.log(`Практика: ${range}. Речь — задания, диало
 
 console.log('Грамматика блока:')
 for (const lesson of lessons.filter((l) => l.number >= from)) {
-  console.log(`  ${lesson.number}. ${lesson.title}`)
+  console.log(`  ${numberWithPart(lesson.number, lesson.part)}. ${lesson.title}`)
   for (const line of lesson.newGrammar ?? []) console.log(`     · ${line}`)
 }
 
-const label = ({ entry, lesson, where }: Usage) => {
+const label = ({ entry, lesson, part, where }: Usage) => {
   const heard = where.length > 0 ? `; звучало в ${where.join(', ')}` : ''
-  return `${plainText(entry.es)} — ${entry.ru} (урок ${lesson}${heard})`
+  return `${plainText(entry.es)} — ${entry.ru} (урок ${numberWithPart(lesson, part)}${heard})`
 }
 
 const block = usages.filter((u) => u.lesson >= from)

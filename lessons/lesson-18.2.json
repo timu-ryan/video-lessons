@@ -1,0 +1,874 @@
+{
+  "schemaVersion": 3,
+  "number": 18,
+  "part": 2,
+  "level": "A1",
+  "planLesson": 4,
+  "title": "Что говоришь и что знаешь: decir, saber, conocer",
+  "course": "Испанский с нуля",
+  "newVocabulary": [
+    {
+      "es": "decir",
+      "ru": "говорить, сказать",
+      "pos": "verb"
+    },
+    {
+      "es": "la verdad",
+      "ru": "правда",
+      "pos": "noun"
+    },
+    {
+      "es": "el mensaje",
+      "ru": "сообщение",
+      "pos": "noun"
+    },
+    {
+      "es": "saber",
+      "ru": "знать, уметь",
+      "pos": "verb"
+    },
+    {
+      "es": "conocer",
+      "ru": "быть знакомым, знать",
+      "pos": "verb"
+    },
+    {
+      "es": "el barrio",
+      "ru": "район",
+      "pos": "noun"
+    }
+  ],
+  "newGrammar": [
+    "настоящее время decir: digo, dices, dice, dicen и decimos, decís",
+    "saber + инфинитив для навыка и saber с косвенным вопросом",
+    "conocer a + конкретный человек; conocer + место"
+  ],
+  "speakers": {
+    "ana": "Ana",
+    "carlos": "Carlos"
+  },
+  "tableHeaders": {
+    "es": "Испанский",
+    "ru": "Перевод"
+  },
+  "practiceGroups": [
+    {
+      "name": "Что говоришь"
+    },
+    {
+      "name": "Что знаешь и с кем знаком"
+    },
+    {
+      "name": "Всё вместе"
+    }
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "topic": [
+        "Что говоришь и что знаешь:",
+        "decir, saber, conocer"
+      ],
+      "notes": [
+        "🎥 КАМЕРА",
+        "«Привет! В прошлой части мы договаривались о встрече. Сегодня разберём ещё три частых глагола. С ними можно передать чужие слова и сказать, что вы знаете.»",
+        "«После урока вы сможете сказать, что умеете делать, и спросить, с кем знаком собеседник.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Что ты говоришь?",
+      "hint": "Передаём точные слова",
+      "notes": [
+        "«На встречу договорились. Теперь разберём, как спросить, что человек говорит, и как передать его точные слова.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Сочетания с decir",
+      "rows": [
+        {
+          "es": "**Digo** «hola».",
+          "ru": "Я говорю «привет».",
+          "ipa": "ˈdigo ˈola",
+          "expression": {
+            "es": "decir «hola»",
+            "ru": "сказать «привет»",
+            "ipa": "deˈθiɾ ˈola"
+          }
+        },
+        {
+          "es": "**Digo** la verdad.",
+          "ru": "Я говорю правду.",
+          "ipa": "ˈdigo la beɾˈdad",
+          "expression": {
+            "es": "decir la verdad",
+            "ru": "говорить правду",
+            "ipa": "deˈθiɾ la beɾˈdad"
+          }
+        },
+        {
+          "es": "Quiero **decir** la verdad.",
+          "ru": "Я хочу сказать правду.",
+          "ipa": "ˈkjeɾo deˈθiɾ la beɾˈdad"
+        }
+      ],
+      "notes": [
+        "«Decir — говорить, сказать. Decir «hola» — сказать «привет». 🔊 Для «я» говорим Digo «hola». 🔊»",
+        "«Decir la verdad — говорить правду. 🔊 Ударение в verdad на последнем слоге. Digo la verdad. 🔊»",
+        "«Quiero decir la verdad — я хочу сказать правду. 🔊 После quiero ставим decir, как в первой строке.»",
+        "«Если знаете английский: в Digo «hola» подходит say, а в Hablo español — speak. 🔊 В одном случае приводим слова, в другом называем язык.»"
+      ]
+    },
+    {
+      "type": "conjugation",
+      "verb": "decir",
+      "ru": "говорить",
+      "rows": [
+        {
+          "pronoun": "yo",
+          "stem": "dig",
+          "ending": "o",
+          "ru": "я говорю"
+        },
+        {
+          "pronoun": "tú",
+          "stem": "dic",
+          "ending": "es",
+          "ru": "ты говоришь"
+        },
+        {
+          "pronoun": "él / ella / usted",
+          "stem": "dic",
+          "ending": "e",
+          "ru": "он, она говорит"
+        },
+        {
+          "pronoun": "nosotros / nosotras",
+          "stem": "dec",
+          "ending": "imos",
+          "ru": "мы говорим"
+        },
+        {
+          "pronoun": "vosotros / vosotras",
+          "stem": "dec",
+          "ending": "ís",
+          "ru": "вы говорите"
+        },
+        {
+          "pronoun": "ellos / ellas / ustedes",
+          "stem": "dic",
+          "ending": "en",
+          "ru": "они говорят"
+        }
+      ],
+      "notes": [
+        "🔊 «Digo, dices, dice, decimos, decís, dicen.»",
+        "«В dices, dice, dicen вместо e слышно i. В формах для «мы» и «вы» в основе остаётся e: decimos, decís.»",
+        "«Сравните digo и dices. 🔊 В digo слышим g, а в dices c перед e в кастильском произношении звучит как английское th.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Точные слова",
+      "rows": [
+        {
+          "es": "¿Qué **dices**?",
+          "ru": "Что ты говоришь?",
+          "ipa": "ˈke ˈdiθes"
+        },
+        {
+          "es": "Ana **dice** «hasta luego».",
+          "ru": "Ана говорит «до встречи».",
+          "ipa": "ˈana ˈdiθe ˈasta ˈlwego"
+        },
+        {
+          "es": "**Decimos** la verdad.",
+          "ru": "Мы говорим правду.",
+          "ipa": "deˈθimos la beɾˈdad"
+        },
+        {
+          "es": "¿Qué **decís**?",
+          "ru": "Что вы говорите?",
+          "ipa": "ˈke deˈθis"
+        },
+        {
+          "es": "¿Qué **dicen**?",
+          "ru": "Что они говорят?",
+          "ipa": "ˈke ˈdiθen"
+        }
+      ],
+      "notes": [
+        "«¿Qué dices? 🔊 Например, по телефону плохо слышно и вы просите друга сказать ещё раз. К нескольким друзьям обращаемся ¿Qué decís? 🔊»",
+        "«Ana dice «hasta luego». 🔊 Целиком слышим то, что сказала Ана. А Decimos la verdad значит «Мы говорим правду». 🔊»",
+        "«¿Qué dicen? 🔊 Так можно спросить о людях, которые разговаривают рядом.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Читаем сообщение",
+      "rows": [
+        {
+          "es": "Leo un **mensaje**.",
+          "ru": "Я читаю сообщение.",
+          "ipa": "ˈle.o un menˈsaxe"
+        },
+        {
+          "es": "¿Qué dice el **mensaje**?",
+          "ru": "Что сказано в сообщении?",
+          "ipa": "ˈke ˈdiθe el menˈsaxe"
+        }
+      ],
+      "notes": [
+        "«El mensaje — сообщение. В mensaje букву j читаем примерно как русское х. Leo un mensaje. 🔊»",
+        "«¿Qué dice el mensaje? 🔊 Буквально «Что говорит сообщение?». Так можно спросить, что в нём написано.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Что знаешь и с кем знаком",
+      "hint": "Факты, умения и знакомство",
+      "notes": [
+        "«По-русски можно знать ответ и знать человека. В испанском для этих двух ситуаций часто выбирают разные глаголы.»"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Факт или навык",
+      "pattern": [
+        "saber",
+        "+",
+        "факт / инфинитив"
+      ],
+      "text": "Saber передаёт знание, а с инфинитивом говорит об умении.",
+      "examples": [
+        {
+          "es": "**Sé** la respuesta.",
+          "ru": "Я знаю ответ."
+        },
+        {
+          "es": "**Sé** nadar.",
+          "ru": "Я умею плавать."
+        }
+      ],
+      "notes": [
+        "«Saber — знать или уметь. Для «я» у него короткая форма sé со знаком ударения.»",
+        "«Sé la respuesta. Sé nadar. 🔊 В первом случае вы знаете ответ, во втором умеете плавать. После sé для умения ставим инфинитив.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Начинаем с sé",
+      "rows": [
+        {
+          "es": "**Sé** cocinar.",
+          "ru": "Я умею готовить.",
+          "ipa": "ˈse koθiˈnaɾ",
+          "expression": {
+            "es": "saber cocinar",
+            "ru": "уметь готовить",
+            "ipa": "saˈbeɾ koθiˈnaɾ"
+          }
+        },
+        {
+          "es": "**No sé** dónde está.",
+          "ru": "Я не знаю, где это.",
+          "ipa": "no ˈse ˈdonde esˈta",
+          "expression": {
+            "es": "saber dónde está",
+            "ru": "знать, где это",
+            "ipa": "saˈbeɾ ˈdonde esˈta"
+          }
+        },
+        {
+          "es": "**Sé** dónde está el museo.",
+          "ru": "Я знаю, где музей.",
+          "ipa": "ˈse ˈdonde esˈta el muˈse.o"
+        }
+      ],
+      "notes": [
+        "«Saber cocinar — уметь готовить. 🔊 Для «я» говорим Sé cocinar. 🔊 В уроке 3 было No puedo cocinar — «Я не могу готовить». С sé речь о навыке.»",
+        "«Saber dónde está — знать, где это. 🔊 No sé dónde está. 🔊 Внутри фразы пишем dónde со знаком ударения.»",
+        "«Если называем место, оно идёт после está. Sé dónde está el museo — я знаю, где музей. 🔊»",
+        "«Если знаете английский: sé cocinar — это I know how to cook. По-испански после sé сразу ставим cocinar.»"
+      ]
+    },
+    {
+      "type": "conjugation",
+      "verb": "saber",
+      "ru": "знать, уметь",
+      "rows": [
+        {
+          "pronoun": "yo",
+          "stem": "",
+          "ending": "sé",
+          "ru": "я знаю"
+        },
+        {
+          "pronoun": "tú",
+          "stem": "sab",
+          "ending": "es",
+          "ru": "ты знаешь"
+        },
+        {
+          "pronoun": "él / ella / usted",
+          "stem": "sab",
+          "ending": "e",
+          "ru": "он, она знает"
+        },
+        {
+          "pronoun": "nosotros / nosotras",
+          "stem": "sab",
+          "ending": "emos",
+          "ru": "мы знаем"
+        },
+        {
+          "pronoun": "vosotros / vosotras",
+          "stem": "sab",
+          "ending": "éis",
+          "ru": "вы знаете"
+        },
+        {
+          "pronoun": "ellos / ellas / ustedes",
+          "stem": "sab",
+          "ending": "en",
+          "ru": "они знают"
+        }
+      ],
+      "notes": [
+        "🔊 «Sé, sabes, sabe, sabemos, sabéis, saben.»",
+        "«Запомните короткое sé. В остальных формах оставляем sab- и добавляем знакомые окончания -er.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Ответы и умения",
+      "rows": [
+        {
+          "es": "¿**Sabes** dónde está el piso?",
+          "ru": "Ты знаешь, где квартира?",
+          "ipa": "ˈsabes ˈdonde esˈta el ˈpiso"
+        },
+        {
+          "es": "Carlos **sabe** cocinar.",
+          "ru": "Карлос умеет готовить.",
+          "ipa": "ˈkaɾlos ˈsabe koθiˈnaɾ"
+        },
+        {
+          "es": "**Sabemos** cuándo es la cita.",
+          "ru": "Мы знаем, когда встреча.",
+          "ipa": "saˈbemos ˈkwando ˈes la ˈθita"
+        },
+        {
+          "es": "¿**Sabéis** bailar?",
+          "ru": "Вы умеете танцевать?",
+          "ipa": "saˈbeis bajˈlaɾ"
+        },
+        {
+          "es": "No **saben** la respuesta.",
+          "ru": "Они не знают ответа.",
+          "ipa": "no ˈsaben la resˈpwesta"
+        }
+      ],
+      "notes": [
+        "«¿Sabes dónde está el piso? 🔊 Теперь вся фраза — вопрос, и знаки ставим вокруг неё целиком. У dónde снова есть ударение на письме.»",
+        "«Carlos sabe cocinar. ¿Sabéis bailar? 🔊 И с другими лицами для умения сохраняем инфинитив.»",
+        "«Sabemos cuándo es la cita. 🔊 В прошлом уроке спрашивали о времени встречи. Теперь говорим, что оно нам известно. Знак ударения в cuándo остаётся.»"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Знакомые люди",
+      "pattern": [
+        "conocer",
+        "+",
+        "a",
+        "+",
+        "человек"
+      ],
+      "text": "Перед именем или обозначением конкретного человека ставим a.",
+      "examples": [
+        {
+          "es": "**Conozco a** Carlos.",
+          "ru": "Я знаком с Карлосом."
+        },
+        {
+          "es": "No **conozco a** tu hermana.",
+          "ru": "Я не знаком с твоей сестрой."
+        }
+      ],
+      "notes": [
+        "«Conocer — быть знакомым, знать. Для «я» говорим conozco. В кастильском произношении в zc слышны два звука: сначала межзубный, потом к.»",
+        "«Conozco a Carlos. 🔊 По-русски можно сказать «Я знаю Карлоса». По-испански перед именем здесь нужно a.»",
+        "«С родственниками та же модель, если речь о конкретном человеке. No conozco a tu hermana. 🔊»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Начинаем с conozco",
+      "rows": [
+        {
+          "es": "conocer — **Conozco a** Ana.",
+          "ru": "Я знаком с Аной.",
+          "ipa": "konoˈθeɾ · koˈnoθko a ˈana"
+        },
+        {
+          "es": "**Conozco** el **barrio**.",
+          "ru": "Я знаю этот район.",
+          "ipa": "koˈnoθko el ˈbarjo"
+        },
+        {
+          "es": "No **conozco** Madrid.",
+          "ru": "Я не знаю Мадрид.",
+          "ipa": "no koˈnoθko maˈdɾid"
+        }
+      ],
+      "notes": [
+        "«Начнём с одной формы — conozco. Conozco a Ana. 🔊 Если вы знакомы с человеком лично, можно сказать так.»",
+        "«El barrio — район города. Conozco el barrio. 🔊 Здесь говорим, что вы знаете район и, например, ориентируетесь в нём.»",
+        "«Сравните a Ana, el barrio и Madrid. 🔊 В этих примерах a ставим перед именем человека.»"
+      ]
+    },
+    {
+      "type": "conjugation",
+      "verb": "conocer",
+      "ru": "знать",
+      "rows": [
+        {
+          "pronoun": "yo",
+          "stem": "conozc",
+          "ending": "o",
+          "ru": "я знаю"
+        },
+        {
+          "pronoun": "tú",
+          "stem": "conoc",
+          "ending": "es",
+          "ru": "ты знаешь"
+        },
+        {
+          "pronoun": "él / ella / usted",
+          "stem": "conoc",
+          "ending": "e",
+          "ru": "он, она знает"
+        },
+        {
+          "pronoun": "nosotros / nosotras",
+          "stem": "conoc",
+          "ending": "emos",
+          "ru": "мы знаем"
+        },
+        {
+          "pronoun": "vosotros / vosotras",
+          "stem": "conoc",
+          "ending": "éis",
+          "ru": "вы знаете"
+        },
+        {
+          "pronoun": "ellos / ellas / ustedes",
+          "stem": "conoc",
+          "ending": "en",
+          "ru": "они знают"
+        }
+      ],
+      "notes": [
+        "🔊 «Conozco, conoces, conoce, conocemos, conocéis, conocen.»",
+        "«Сочетание zc есть только в форме «я». В остальных формах основа conoc- с обычными окончаниями -er.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Люди и места",
+      "rows": [
+        {
+          "es": "¿**Conoces a** mi padre?",
+          "ru": "Ты знаком с моим отцом?",
+          "ipa": "koˈnoθes a mi ˈpadɾe"
+        },
+        {
+          "es": "Ana **conoce** el centro.",
+          "ru": "Ана знает центр города.",
+          "ipa": "ˈana koˈnoθe el ˈθentɾo"
+        },
+        {
+          "es": "**Conocemos a** Carlos.",
+          "ru": "Мы знакомы с Карлосом.",
+          "ipa": "konoˈθemos a ˈkaɾlos"
+        },
+        {
+          "es": "¿**Conocéis** Madrid?",
+          "ru": "Вы знаете Мадрид?",
+          "ipa": "konoˈθeis maˈdɾid"
+        },
+        {
+          "es": "No **conocen a** Ana.",
+          "ru": "Они не знакомы с Аной.",
+          "ipa": "no koˈnoθen a ˈana"
+        }
+      ],
+      "notes": [
+        "«¿Conoces a mi padre? Conocemos a Carlos. No conocen a Ana. 🔊 Форма глагола меняется, а a перед конкретным человеком остаётся.»",
+        "«Ana conoce el centro. ¿Conocéis Madrid? 🔊 И район, и целый город можно знать по собственному опыту.»",
+        "«А чтобы спросить «С кем ты знаком?», поставьте a перед quién: ¿A quién conoces? 🔊»"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Что именно знаешь?",
+      "left": {
+        "label": "saber: факт или навык",
+        "items": [
+          {
+            "es": "**Sé** dónde está."
+          },
+          {
+            "es": "**Sé** dónde vive Ana."
+          }
+        ]
+      },
+      "right": {
+        "label": "conocer: знакомство",
+        "items": [
+          {
+            "es": "**Conozco** el barrio."
+          },
+          {
+            "es": "**Conozco a** Ana."
+          }
+        ]
+      },
+      "notes": [
+        "«Sé dónde está. Conozco el barrio. 🔊 В первой фразе я знаю, где нужное место. Во второй говорю, что знаком с районом и ориентируюсь в нём.»",
+        "«Сравните: Sé dónde vive Ana. Conozco a Ana. 🔊 В первом случае известно, где Ана живёт, во втором мы говорим о знакомстве с ней.»"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Типичная ошибка",
+      "left": {
+        "label": "так не говорят",
+        "tone": "wrong",
+        "items": [
+          {
+            "es": "Conozco Ana."
+          }
+        ]
+      },
+      "right": {
+        "label": "так говорят",
+        "tone": "right",
+        "items": [
+          {
+            "es": "Conozco **a** Ana.",
+            "ru": "Я знаком с Аной."
+          }
+        ]
+      },
+      "notes": [
+        "«По-русски говорим «знаю Ану» без предлога, поэтому a легко пропустить. В испанской фразе оно нужно: conozco a Ana. 🔊»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Практика",
+      "hint": "Фраза по-русски → пауза → скажите вслух по-испански",
+      "notes": [
+        "«Теперь практика. Вы видите фразу по-русски — пока идёт полоска, скажите её вслух по-испански. Потом появится ответ. Не бойтесь ошибиться: главное — говорить.»"
+      ]
+    },
+    {
+      "type": "practice",
+      "group": "Что говоришь",
+      "phrase": {
+        "ru": "Они говорят «привет».",
+        "es": "Dicen «hola»."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что говоришь",
+      "phrase": {
+        "ru": "Ты говоришь правду?",
+        "es": "¿Dices la verdad?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что говоришь",
+      "phrase": {
+        "ru": "Мы говорим правду.",
+        "es": "Decimos la verdad."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что говоришь",
+      "phrase": {
+        "ru": "Я хочу сказать правду.",
+        "es": "Quiero decir la verdad."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что говоришь",
+      "phrase": {
+        "ru": "Что говорит Ана?",
+        "es": "¿Qué dice Ana?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что говоришь",
+      "phrase": {
+        "ru": "Вы говорите «до встречи»?",
+        "es": "¿Decís «hasta luego»?",
+        "hint": "к нескольким друзьям"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что говоришь",
+      "phrase": {
+        "ru": "Что сказано в сообщении?",
+        "es": "¿Qué dice el mensaje?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что говоришь",
+      "phrase": {
+        "ru": "Что ты говоришь? — Говорю «до завтра».",
+        "es": "¿Qué dices? — Digo «hasta mañana»."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что знаешь и с кем знаком",
+      "phrase": {
+        "ru": "Я умею готовить.",
+        "es": "Sé cocinar."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что знаешь и с кем знаком",
+      "phrase": {
+        "ru": "Мы умеем танцевать.",
+        "es": "Sabemos bailar."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что знаешь и с кем знаком",
+      "phrase": {
+        "ru": "Я знаком с Аной.",
+        "es": "Conozco a Ana."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что знаешь и с кем знаком",
+      "phrase": {
+        "ru": "Они не знакомы с Аной.",
+        "es": "No conocen a Ana."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что знаешь и с кем знаком",
+      "phrase": {
+        "ru": "Ты знаешь ответ?",
+        "es": "¿Sabes la respuesta?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что знаешь и с кем знаком",
+      "phrase": {
+        "ru": "Я не знаю, где это.",
+        "es": "No sé dónde está."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что знаешь и с кем знаком",
+      "phrase": {
+        "ru": "Ты умеешь плавать?",
+        "es": "¿Sabes nadar?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что знаешь и с кем знаком",
+      "phrase": {
+        "ru": "Мы знаем этот район, но живём в центре.",
+        "es": "Conocemos el barrio, pero vivimos en el centro."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Что знаешь и с кем знаком",
+      "phrase": {
+        "ru": "Вы знакомы с Карлосом?",
+        "es": "¿Conocéis a Carlos?",
+        "hint": "к нескольким друзьям"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Где музей?",
+        "es": "¿Dónde está el museo?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Район рядом.",
+        "es": "El barrio está cerca."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Сколько стоят книги?",
+        "es": "¿Cuánto cuestan los libros?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Мне нужно сказать правду.",
+        "es": "Tengo que decir la verdad.",
+        "alternatives": [
+          "Necesito decir la verdad."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Я знаю этот район. Мы живём рядом.",
+        "es": "Conozco el barrio. Vivimos cerca."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Я говорю по-испански, но не знаю ответа.",
+        "es": "Hablo español, pero no sé la respuesta."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "У меня есть адрес, но я не знаю район.",
+        "es": "Tengo la dirección, pero no conozco el barrio."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Я не знаю, во сколько встреча.",
+        "es": "No sé a qué hora es la cita."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Я умею готовить, но сегодня не могу.",
+        "es": "Sé cocinar, pero hoy no puedo."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Который час? — Сейчас половина первого.",
+        "es": "¿Qué hora es? — Son las doce y media."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "У тебя занятие в четверть второго? — Нет, в половине второго.",
+        "es": "¿Tienes clase a la una y cuarto? — No, a la una y media."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Ты знаешь, где библиотека? — Да, она рядом.",
+        "es": "¿Sabes dónde está la biblioteca? — Sí, está cerca."
+      }
+    },
+    {
+      "type": "section",
+      "title": "Мини-диалог",
+      "notes": [
+        "«В прошлой части Ана и Карлос встретились на площади Майор и решили сфотографировать квартиру. Теперь Карлос спрашивает, где она.»",
+        "«Calle Mayor — название улицы рядом с площадью.»"
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "Где квартира?",
+      "lines": [
+        {
+          "speaker": "carlos",
+          "es": "¿**Sabes** dónde está el piso?",
+          "ru": "Ты знаешь, где квартира?"
+        },
+        {
+          "speaker": "ana",
+          "es": "Sí. **Conozco** el barrio.",
+          "ru": "Да. Я знаю этот район."
+        },
+        {
+          "speaker": "carlos",
+          "es": "¿Está aquí, en la plaza?",
+          "ru": "Она здесь, на площади?"
+        },
+        {
+          "speaker": "ana",
+          "es": "No, está en la calle Mayor. ¿Vamos?",
+          "ru": "Нет, она на улице Майор. Пойдём?"
+        }
+      ],
+      "notes": [
+        "🔊 Проиграть диалог целиком, потом по репликам.",
+        "«¿Sabes dónde está el piso? Conozco el barrio. 🔊 Карлос спрашивает, известно ли Ане, где квартира. Ана говорит, что знакома с районом.»"
+      ]
+    },
+    {
+      "type": "final",
+      "title": "Теперь вы умеете",
+      "bullets": [
+        "Передавать точные слова — digo «hola»",
+        "Говорить, что знаете и что умеете — sé la respuesta, sé cocinar",
+        "Спросить, с кем знаком собеседник — ¿a quién conoces?",
+        "Рассказать, кого или какой район вы знаете — conozco a Ana, conozco el barrio"
+      ],
+      "nextTitle": "Следующий урок",
+      "nextText": "Урок 19: глаголы с чередованием — empezar, volver, pedir, jugar",
+      "outro": "¡Hasta luego!",
+      "notes": [
+        "🎥 КАМЕРА",
+        "«Теперь вы можете сказать, что умеете делать, с кем знакомы и какой район знаете.»",
+        "«Попробуйте рассказать вслух об одном своём умении и об одном знакомом человеке. Начните фразы с Sé и Conozco a.»",
+        "«В следующем уроке разберём, как меняется основа и как попросить собеседника повторить сказанное. ¡Hasta luego!»"
+      ]
+    }
+  ]
+}

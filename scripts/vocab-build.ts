@@ -11,6 +11,7 @@
  */
 import { writeFileSync } from 'node:fs'
 import { join, relative } from 'node:path'
+import { numberWithPart } from '../src/features/lessons/numbering.ts'
 import {
   collator,
   formatRanges,
@@ -35,14 +36,14 @@ const numbers = lessons.map(({ lesson }) => lesson.number)
 const last = Math.max(0, ...numbers)
 const missing = Array.from({ length: last }, (_, i) => i + 1).filter((n) => !numbers.includes(n))
 const words = lessons.flatMap(({ lesson }) =>
-  (lesson.newVocabulary ?? []).map((entry) => ({ ...entry, lesson: lesson.number })),
+  (lesson.newVocabulary ?? []).map((entry) => ({ ...entry, lesson: numberWithPart(lesson.number, lesson.part) })),
 )
 
 const lines = [
   '# Словарь курса',
   '',
   '> Генерируется командой `npm run vocab:build`. Не редактировать вручную.',
-  '> Готовя урок N, считайте изученным только то, что введено в уроках с номером меньше N.',
+  '> Готовя урок, считайте изученным только то, что введено раньше по порядку курса, включая предыдущие части.',
   '',
   [
     `Уроков: ${lessons.length}`,
@@ -53,13 +54,14 @@ const lines = [
 ]
 
 const warnings: string[] = []
-const firstSeen = new Map<string, number>()
+const firstSeen = new Map<string, string>()
 
 for (const { lesson } of lessons) {
   const vocabulary = lesson.newVocabulary ?? []
   const grammar = lesson.newGrammar ?? []
 
-  lines.push(`## Урок ${lesson.number} · ${lesson.level}-${lesson.planLesson} · ${lesson.title}`, '')
+  const number = numberWithPart(lesson.number, lesson.part)
+  lines.push(`## Урок ${number} · ${lesson.level}-${numberWithPart(lesson.planLesson, lesson.part)} · ${lesson.title}`, '')
   lines.push(
     vocabulary.length > 0
       ? `**Слова (${vocabulary.length}):** ${vocabulary.map((e) => `${e.es} — ${e.ru}`).join(' · ')}`
@@ -74,11 +76,11 @@ for (const { lesson } of lessons) {
   for (const entry of vocabulary) {
     const key = vocabularyKey(entry.es)
     const earlier = firstSeen.get(key)
-    if (earlier === undefined) firstSeen.set(key, lesson.number)
-    else if (earlier !== lesson.number) {
-      warnings.push(`${entry.es}: урок ${lesson.number} повторяет урок ${earlier}`)
+    if (earlier === undefined) firstSeen.set(key, number)
+    else if (earlier !== number) {
+      warnings.push(`${entry.es}: урок ${number} повторяет урок ${earlier}`)
     } else {
-      warnings.push(`${entry.es}: дважды в уроке ${lesson.number}`)
+      warnings.push(`${entry.es}: дважды в уроке ${number}`)
     }
   }
 }
@@ -88,7 +90,7 @@ const index = words.toSorted(
   (a, b) =>
     collator.compare(withoutArticle(a.es), withoutArticle(b.es)) ||
     collator.compare(a.es, b.es) ||
-    a.lesson - b.lesson,
+    collator.compare(a.lesson, b.lesson),
 )
 lines.push('## Алфавитный указатель', '', '| es | ru | pos | урок |', '|---|---|---|---|')
 for (const w of index) lines.push(`| ${cell(w.es)} | ${cell(w.ru)} | ${w.pos} | ${w.lesson} |`)

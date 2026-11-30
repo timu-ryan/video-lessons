@@ -9,6 +9,7 @@
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { compareLessonNumbers, matchesLessonNumber, parseLessonNumber } from '../src/features/lessons/numbering.ts'
 import {
   alternatives,
   count,
@@ -31,7 +32,7 @@ import { ROOT } from './lessons.ts'
 export const EXTRAS_DIR = join(ROOT, 'extras')
 
 /** Как у уроков: номер — из имени файла. */
-const FILE_PATTERN = /lesson-(\d+)\.json$/
+const FILE_PATTERN = /^lesson-(\d+(?:\.[1-9]\d*)?)\.json$/
 
 // --- форма файла ---------------------------------------------------------------
 
@@ -368,13 +369,18 @@ export function loadExtras(lessons: LessonSource[]): { extras: ExtraFile[]; erro
   for (const name of files) {
     const file = `extras/${name}`
     const number = FILE_PATTERN.exec(name)?.[1]
-    if (!number) {
-      errors.push(`${file}: имя не по шаблону lesson-NN.json`)
+    const reference = number && parseLessonNumber(number)
+    if (!reference) {
+      errors.push(`${file}: имя не по шаблону lesson-NN.json или lesson-NN.P.json`)
       continue
     }
-    const lesson = lessons.find((l) => l.number === Number.parseInt(number, 10))
+    const lesson = lessons.find((l) => matchesLessonNumber(l, reference))
     if (!lesson) {
-      errors.push(`${file}: нет урока ${Number.parseInt(number, 10)} среди загруженных lessons/*.json`)
+      errors.push(`${file}: нет урока ${number} среди загруженных lessons/*.json`)
+      continue
+    }
+    if (extras.some((extra) => extra.lesson === lesson)) {
+      errors.push(`${file}: у этой части урока уже есть допматериалы`)
       continue
     }
     try {
@@ -386,7 +392,7 @@ export function loadExtras(lessons: LessonSource[]): { extras: ExtraFile[]; erro
     }
   }
 
-  extras.sort((a, b) => a.lesson.number - b.lesson.number)
+  extras.sort((a, b) => compareLessonNumbers(a.lesson, b.lesson))
   return { extras, errors }
 }
 

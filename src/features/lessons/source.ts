@@ -13,7 +13,7 @@
  *   level       уровень: A0, A1, A2, B1, B2
  *   planLesson  номер урока внутри уровня, как в плане курса («A1, урок 3»)
  *
- * Пара level + planLesson не повторяется между файлами — это проверяется
+ * Пара level + planLesson общая для частей, part различает их. Это проверяется
  * при загрузке.
  *
  * Практический урок (lessons/practice-NN.json, kind: "practice") — отдельная
@@ -74,6 +74,11 @@ export interface PhraseSource {
   ipa?: string
 }
 
+export interface TableRowSource extends PhraseSource {
+  /** Сочетание в словарной форме, которое открывается перед примером. */
+  expression?: PhraseSource
+}
+
 export interface DialogueLineSource extends PhraseSource {
   /** Ключ из `speakers` урока. */
   speaker: string
@@ -110,7 +115,7 @@ export interface TableSlideSource extends SlideSourceBase {
   title: string
   /** Переопределение подписей колонок, можно частичное. */
   headers?: { es?: string; ru?: string }
-  rows: PhraseSource[]
+  rows: TableRowSource[]
 }
 
 /**
@@ -353,6 +358,8 @@ export interface LessonSource {
    * (lesson-NN.json / practice-NN.json). Отдельного `id` нет.
    */
   number: number
+  /** Номер части обычного урока, если она вынесена в lesson-NN.P.json. */
+  part?: number
   /** Нет поля — обычный урок; "practice" — практический урок, только в practice-NN.json. */
   kind?: 'practice'
   /** Только у практики: сквозной номер урока, после которого она стоит. */

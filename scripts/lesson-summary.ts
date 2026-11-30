@@ -30,13 +30,14 @@ import {
 } from './handout-common.ts'
 import { HANDOUTS, telegramUrl } from './handouts.config.ts'
 import { loadLessons, ROOT } from './lessons.ts'
+import { matchesLessonNumber, numberWithPart, parseLessonNumber } from '../src/features/lessons/numbering.ts'
 
 const args = process.argv.slice(2)
 const withIpa = args.includes('--ipa')
 const withHtml = args.includes('--html')
 const arg = args.find((a) => !a.startsWith('--'))
-const target = arg === undefined ? undefined : Number(arg)
-if (target !== undefined && (!Number.isInteger(target) || target <= 0)) {
+const target = parseLessonNumber(arg ?? '')
+if (arg !== undefined && !target) {
   console.error(
     'Использование: npm run lessons:summary -- [номер урока] [--ipa] [--html] [--theme=палитра]',
   )
@@ -140,10 +141,10 @@ function pdfToPng(pdf: string): string {
 
 const { lessons, errors } = loadLessons()
 const selected =
-  target === undefined ? lessons : lessons.filter(({ lesson }) => lesson.number === target)
+  target === undefined ? lessons : lessons.filter(({ lesson }) => matchesLessonNumber(lesson, target))
 if (selected.length === 0) {
   for (const error of errors) console.error(`✗ ${error}`)
-  console.error(`\nУрок ${target} не найден или не прошёл проверку (npm run lessons:validate).`)
+  console.error(`\nУрок ${arg} не найден или не прошёл проверку (npm run lessons:validate).`)
   process.exit(1)
 }
 
@@ -151,8 +152,9 @@ const failures: string[] = []
 const browser = await chromium.launch()
 try {
   for (const { lesson } of selected) {
+    const number = numberWithPart(lesson.number, lesson.part)
     if (!lesson.summary) {
-      console.warn(`⚠ урок ${lesson.number}: нет блока summary, выжимка не собрана`)
+      console.warn(`⚠ урок ${number}: нет блока summary, выжимка не собрана`)
       continue
     }
     const out = handoutPath(lesson, 'summary')
@@ -167,9 +169,9 @@ try {
       try {
         console.log(`✓ ${relative(ROOT, pdfToPng(out))}`)
       } catch (error) {
-        failures.push(`урок ${lesson.number}: картинка не собрана — ${(error as Error).message}`)
+        failures.push(`урок ${number}: картинка не собрана — ${(error as Error).message}`)
       }
-    } else failures.push(`урок ${lesson.number}: выжимка заняла ${pages} стр., нужна 1 — сократите summary`)
+    } else failures.push(`урок ${number}: выжимка заняла ${pages} стр., нужна 1 — сократите summary`)
   }
 } finally {
   await browser.close()

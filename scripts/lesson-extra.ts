@@ -36,6 +36,7 @@ import {
   tbody,
 } from './handout-common.ts'
 import { loadLessons, ROOT, tokenize } from './lessons.ts'
+import { matchesLessonNumber, numberWithPart, parseLessonNumber } from '../src/features/lessons/numbering.ts'
 
 /** Обычно 5: 3 страницы заданий, страница интересного, страница ответов. */
 const MAX_PAGES = 5
@@ -46,28 +47,30 @@ const WRITING_LINES = 6
 const args = process.argv.slice(2)
 const withHtml = args.includes('--html')
 const arg = args.find((a) => !a.startsWith('--'))
-const target = Number(arg)
-if (!arg || !Number.isInteger(target) || target <= 0) {
+const target = parseLessonNumber(arg ?? '')
+if (!target) {
   console.error('Использование: npm run lessons:extra -- <номер урока> [--html] [--theme=палитра]')
   process.exit(1)
 }
 const palette = handoutPalette(args)
 
 const { lessons, errors: lessonErrors } = loadLessons()
-const lesson = lessons.find((file) => file.lesson.number === target)?.lesson
+const lesson = lessons.find((file) => matchesLessonNumber(file.lesson, target))?.lesson
 if (!lesson) {
   for (const error of lessonErrors) console.error(`✗ ${error}`)
-  console.error(`\nУрок ${target} не найден или не прошёл проверку (npm run lessons:validate).`)
+  console.error(`\nУрок ${arg} не найден или не прошёл проверку (npm run lessons:validate).`)
   process.exit(1)
 }
 
-const name = `extras/lesson-${String(target).padStart(2, '0')}.json`
+const number = numberWithPart(lesson.number, lesson.part)
+const baseName = `extras/lesson-${String(lesson.number).padStart(2, '0')}.json`
+const name = `extras/lesson-${numberWithPart(String(lesson.number).padStart(2, '0'), lesson.part)}.json`
 const { extras, errors } = loadExtras([lesson])
 const extra = extras.find((file) => file.lesson === lesson)?.extra
 if (!extra) {
-  const own = errors.filter((error) => error.startsWith(name))
+  const own = errors.filter((error) => error.startsWith(name) || (lesson.part === 1 && error.startsWith(baseName)))
   for (const error of own) console.error(`✗ ${error}`)
-  console.error(own.length > 0 ? '\nИсправьте допматериалы.' : `Нет файла ${name} — составьте его: /extra ${target}`)
+  console.error(own.length > 0 ? '\nИсправьте допматериалы.' : `Нет файла ${name} — составьте его: /extra ${number}`)
   process.exit(1)
 }
 
@@ -308,7 +311,9 @@ const phraseKey = (es: string): string => tokenize(es).join(' ')
 function lessonPhrases(lesson: LessonSource): Set<string> {
   const texts: string[] = []
   for (const slide of lesson.slides) {
-    if (slide.type === 'table') texts.push(...slide.rows.map((row) => row.es))
+    if (slide.type === 'table') {
+      texts.push(...slide.rows.flatMap((row) => row.expression ? [row.expression.es, row.es] : [row.es]))
+    }
     if (slide.type === 'rule') texts.push(...slide.examples.map((example) => example.es))
     if (slide.type === 'practice') texts.push(slide.phrase.es, ...(slide.phrase.alternatives ?? []))
     if (slide.type === 'dialogue') texts.push(...slide.lines.map((line) => line.es))

@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef } from 'react'
 import { lessons } from '../lessons/registry'
+import { numberWithPart } from '../lessons/numbering'
 import { LEVELS, type Level } from '../lessons/source'
 import { PAD_TOP, SAFE_X, SAFE_Y } from './canvas'
 import type { Lesson } from './types'
@@ -17,7 +18,7 @@ export function LessonProgress({ lesson, slideIndex }: { lesson: Lesson; slideIn
   const lessonNumber = practice ? linkedNumber : lesson.planLesson
   const total = LESSON_TOTALS[level]
   const progress = total && lessonNumber ? Math.min(1, lessonNumber / total) : 0
-  const counter = practice ? `Практика ${lesson.planLesson}` : `Урок ${lesson.planLesson}`
+  const counter = practice ? `Практика ${lesson.planLesson}` : `Урок ${numberWithPart(lesson.planLesson, lesson.part)}`
   const denominator = !practice && total && lesson.planLesson <= total ? `/${total}` : ''
 
   const activeSection = lesson.slides[slideIndex]?.type === 'final'

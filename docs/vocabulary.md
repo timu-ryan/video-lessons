@@ -1,9 +1,9 @@
 # Словарь курса
 
 > Генерируется командой `npm run vocab:build`. Не редактировать вручную.
-> Готовя урок N, считайте изученным только то, что введено в уроках с номером меньше N.
+> Готовя урок, считайте изученным только то, что введено раньше по порядку курса, включая предыдущие части.
 
-Уроков: 17 · слов: 324
+Уроков: 19 · слов: 344
 
 ## Урок 1 · A0-1 · Приветствие, знакомство
 
@@ -107,6 +107,18 @@
 
 **Грамматика:** время на часах — es la una, son las dos · минуты после часа с y и до следующего часа с menos · время события — a la una, a las dos · части дня — por la mañana и a las ocho de la mañana · дни недели — hoy es lunes, el lunes, los lunes
 
+## Урок 18.1 · A1-4.1 · Дела и встречи: hacer, salir, venir
+
+**Слова (14):** hacer — делать · los deberes — домашнее задание · hacer la compra — покупать продукты · la foto — фотография · salir — выходить, уходить · de paseo — на прогулку · poner — класть, ставить · traer — приносить, привозить · la llave — ключ · el bolso — сумка · el móvil — мобильный телефон · la dirección — адрес · venir — приходить, приезжать · cerca — близко, рядом
+
+**Грамматика:** вопрос ¿qué haces…? и настоящее время hacer · формы «я» на -go: hago, salgo, pongo, traigo, vengo · настоящее время venir: vienes, viene, vienen и venimos, venís
+
+## Урок 18.2 · A1-4.2 · Что говоришь и что знаешь: decir, saber, conocer
+
+**Слова (6):** decir — говорить, сказать · la verdad — правда · el mensaje — сообщение · saber — знать, уметь · conocer — быть знакомым, знать · el barrio — район
+
+**Грамматика:** настоящее время decir: digo, dices, dice, dicen и decimos, decís · saber + инфинитив для навыка и saber с косвенным вопросом · conocer a + конкретный человек; conocer + место
+
 ## Алфавитный указатель
 
 | es | ru | pos | урок |
@@ -140,10 +152,12 @@
 | el baño | туалет, ванная | noun | 12 |
 | el bar | бар | noun | 12 |
 | barato | дешёвый | adj | 9 |
+| el barrio | район | noun | 18.2 |
 | beber | пить | verb | 10 |
 | la biblioteca | библиотека | noun | 11 |
 | bien | хорошо | adv | 7 |
 | el bolígrafo | ручка | noun | 8 |
+| el bolso | сумка | noun | 18.1 |
 | bonito | красивый | adj | 9 |
 | buenas noches | добрый вечер, спокойной ночи | phrase | 1 |
 | buenas tardes | добрый день, добрый вечер | phrase | 1 |
@@ -163,6 +177,7 @@
 | catorce | четырнадцать | num | 13 |
 | cenar | ужинать | verb | 4 |
 | el centro | центр | noun | 10 |
+| cerca | близко, рядом | adv | 18.1 |
 | cero | ноль | num | 13 |
 | la cerveza | пиво | noun | 10 |
 | el chino | китайский язык | noun | 2 |
@@ -183,6 +198,7 @@
 | comprar | покупать | verb | 4 |
 | comprender | понимать | verb | 10 |
 | con | с | prep | 12 |
+| conocer | быть знакомым, знать | verb | 18.2 |
 | contento | довольный | adj | 12 |
 | contestar | отвечать | verb | 5 |
 | correr | бегать | verb | 10 |
@@ -194,6 +210,9 @@
 | cuatrocientos | четыреста | num | 16 |
 | de | из | prep | 9 |
 | de nada | не за что | phrase | 1 |
+| de paseo | на прогулку | phrase | 18.1 |
+| los deberes | домашнее задание | noun | 18.1 |
+| decir | говорить, сказать | verb | 18.2 |
 | desayunar | завтракать | verb | 4 |
 | descansar | отдыхать | verb | 3 |
 | después | потом, после | adv | 4 |
@@ -205,6 +224,7 @@
 | diez | десять | num | 13 |
 | difícil | трудный | adj | 9 |
 | el dinero | деньги | noun | 8 |
+| la dirección | адрес | noun | 18.1 |
 | doce | двенадцать | num | 13 |
 | el domingo | воскресенье | noun | 17 |
 | dónde | где | adv | 11 |
@@ -236,6 +256,7 @@
 | fatal | ужасно, очень плохо | adv | 12 |
 | el fin de semana | выходные | noun | 17 |
 | la flor | цветок | noun | 8 |
+| la foto | фотография | noun | 18.1 |
 | el francés | французский язык | noun | 2 |
 | ganar | зарабатывать, выигрывать | verb | 6 |
 | el gato | кот, кошка | noun | 8 |
@@ -244,6 +265,8 @@
 | grande | большой | adj | 9 |
 | gustar | нравиться | verb | 7 |
 | hablar | говорить | verb | 2 |
+| hacer | делать | verb | 18.1 |
+| hacer la compra | покупать продукты | phrase | 18.1 |
 | hasta luego | до встречи, пока | phrase | 1 |
 | hay | есть, имеется | verb | 12 |
 | la hermana | сестра | noun | 13 |
@@ -271,6 +294,7 @@
 | limpiar | убирать, убираться | verb | 7 |
 | listo | готовый | adj | 12 |
 | llamar | звонить | verb | 6 |
+| la llave | ключ | noun | 18.1 |
 | llegar | приезжать, приходить | verb | 5 |
 | luego | потом | adv | 4 |
 | el lunes | понедельник | noun | 17 |
@@ -290,6 +314,7 @@
 | el mediodía | полдень | noun | 17 |
 | menos | меньше, менее | adv | 15 |
 | menos cuarto | без четверти | phrase | 17 |
+| el mensaje | сообщение | noun | 18.2 |
 | la mesa | стол | noun | 8 |
 | el metro | метро | noun | 12 |
 | mi | мой, моя | adj | 13 |
@@ -297,6 +322,7 @@
 | mil | тысяча | num | 16 |
 | el minuto | минута | noun | 17 |
 | Moscú | Москва | noun | 9 |
+| el móvil | мобильный телефон | noun | 18.1 |
 | mucho | много | adv | 2 |
 | el museo | музей | noun | 12 |
 | la música | музыка | noun | 8 |
@@ -342,6 +368,7 @@
 | la plaza | площадь | noun | 12 |
 | poco | мало | adv | 2 |
 | poder | мочь | verb | 3 |
+| poner | класть, ставить | verb | 18.1 |
 | por favor | пожалуйста (просьба) | phrase | 1 |
 | por minuto | в минуту | phrase | 16 |
 | por qué | почему | adv | 11 |
@@ -370,6 +397,8 @@
 | Rusia | Россия | noun | 9 |
 | el ruso | русский язык | noun | 2 |
 | el sábado | суббота | noun | 17 |
+| saber | знать, уметь | verb | 18.2 |
+| salir | выходить, уходить | verb | 18.1 |
 | seis | шесть | num | 13 |
 | seiscientos | шестьсот | num | 16 |
 | la semana | неделя | noun | 17 |
@@ -399,6 +428,7 @@
 | todo el día | весь день | phrase | 8 |
 | trabajar | работать | verb | 2 |
 | el trabajo | работа | noun | 8 |
+| traer | приносить, привозить | verb | 18.1 |
 | trece | тринадцать | num | 13 |
 | treinta | тридцать | num | 13 |
 | tres | три | num | 13 |
@@ -421,7 +451,9 @@
 | veintitrés | двадцать три | num | 13 |
 | veintiuno | двадцать один | num | 13 |
 | vender | продавать | verb | 10 |
+| venir | приходить, приезжать | verb | 18.1 |
 | la ventana | окно | noun | 8 |
+| la verdad | правда | noun | 18.2 |
 | viajar | путешествовать | verb | 3 |
 | viejo | старый | adj | 9 |
 | el viernes | пятница | noun | 17 |

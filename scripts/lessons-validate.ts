@@ -8,7 +8,7 @@
  *   - number попадает в диапазон своего уровня (A0 — 1–14, A1 — 15–40,
  *     A2 — 41–65, B1 — 66–85);
  *   - planLesson = number − начало уровня + 1;
- *   - пара level + planLesson не повторяется.
+ *   - номер в плане уникален, части идут подряд с 1.
  *
  * Практические уроки lessons/practice-NN.json:
  *
@@ -26,7 +26,7 @@ import { LEVEL_RANGES, loadLessons, loadPractices } from './lessons.ts'
 
 const { lessons, errors } = loadLessons(deriveLesson)
 
-const byPlan = new Map<string, string>()
+const byPlan = new Map<string, number>()
 for (const { file, lesson } of lessons) {
   const range = LEVEL_RANGES[lesson.level]
   if (!range) {
@@ -45,12 +45,11 @@ for (const { file, lesson } of lessons) {
   }
 
   const key = `${lesson.level}-${lesson.planLesson}`
-  const other = byPlan.get(key)
-  if (other !== undefined) {
-    errors.push(`${file}: ${lesson.level}, урок ${lesson.planLesson} — уже есть в ${other}`)
-  } else {
-    byPlan.set(key, file)
+  const previous = byPlan.get(key)
+  if (lesson.part === undefined ? previous !== undefined : lesson.part !== (previous ?? 0) + 1 || previous === 0) {
+    errors.push(`${file}: ${key} должен быть одним уроком или частями, пронумерованными подряд с 1`)
   }
+  byPlan.set(key, lesson.part ?? 0)
 }
 
 const { lessons: practices, errors: practiceErrors } = loadPractices(deriveLesson)

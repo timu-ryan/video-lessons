@@ -1,4 +1,5 @@
 import { isObject } from '../lessons/parse'
+import { numberWithPart } from '../lessons/numbering'
 import type { SummarySource } from '../lessons/source'
 import { isThemeName, type ThemeName } from '../settings/palettes'
 import { plainText } from '../slides/markup'
@@ -68,7 +69,7 @@ export function cardRowLimit(kind: CardKind): number {
 }
 
 export function lessonLabel(lesson: CarouselLesson): string {
-  return `${lesson.level} · Урок ${lesson.planLesson}`
+  return `${lesson.level} · Урок ${numberWithPart(lesson.planLesson, lesson.part)}`
 }
 
 export function carouselStamp(source: CarouselSource): string {
@@ -81,7 +82,7 @@ export function carouselSlug(source: CarouselSource): string {
       .replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/gu, '')
     return slug || source.id
   }
-  return `${source.level.toLowerCase()}-${String(source.planLesson).padStart(2, '0')}`
+  return `${source.level.toLowerCase()}-${numberWithPart(String(source.planLesson).padStart(2, '0'), source.part)}`
 }
 
 function sentence(text: string): string {
@@ -290,7 +291,7 @@ export function defaultCaption(source: CarouselSource, coverTitle: string): stri
       ? ['Сохрани карточки, чтобы повторить фразы позже.']
       : [
         'Листай карточки, попробуй ответить и проверь себя.',
-        `Упражнения и конспект — на сайте по ссылке в профиле. ${source.level}, урок ${source.planLesson}.`,
+        `Упражнения и конспект — на сайте по ссылке в профиле. ${source.level}, урок ${numberWithPart(source.planLesson, source.part)}.`,
       ]),
     '#испанский #испанскийснуля #урокииспанского',
   ].filter(Boolean).join('\n\n')

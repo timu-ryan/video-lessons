@@ -5,15 +5,12 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { plainText } from '../src/features/slides/markup.ts'
+import { compareLessonNumbers } from '../src/features/lessons/numbering.ts'
 import { parseLesson } from '../src/features/lessons/parse.ts'
 import type { Level, LessonSource } from '../src/features/lessons/source.ts'
 
 export const ROOT = join(import.meta.dirname, '..')
 export const LESSONS_DIR = join(ROOT, 'lessons')
-
-/** Как в registry.ts: glob `lesson-*.json` и `practice-*.json`, номер — из имени файла. */
-const FILE_PATTERN = /lesson-(\d+)\.json$/
-const PRACTICE_PATTERN = /practice-(\d+)\.json$/
 
 /** Сквозные номера уроков по уровням — из docs/course-plan.md. */
 export const LEVEL_RANGES: Partial<Record<Level, { first: number; last: number }>> = {
@@ -43,18 +40,16 @@ export interface LoadResult {
  *   как в registry.ts; её исключение тоже попадёт в errors
  */
 export function loadLessons(check?: (lesson: LessonSource) => void): LoadResult {
-  return loadFiles('lesson-', FILE_PATTERN, 'lesson-NN.json', check)
+  return loadFiles('lesson-', check)
 }
 
 /** Практические уроки practice-NN.json, по возрастанию number. */
 export function loadPractices(check?: (lesson: LessonSource) => void): LoadResult {
-  return loadFiles('practice-', PRACTICE_PATTERN, 'practice-NN.json', check)
+  return loadFiles('practice-', check)
 }
 
 function loadFiles(
   prefix: string,
-  pattern: RegExp,
-  template: string,
   check?: (lesson: LessonSource) => void,
 ): LoadResult {
   const lessons: LessonFile[] = []
@@ -65,14 +60,9 @@ function loadFiles(
     .sort()
 
   for (const file of files) {
-    const number = pattern.exec(file)?.[1]
-    if (!number) {
-      errors.push(`${file}: имя не по шаблону ${template}`)
-      continue
-    }
     try {
       const raw: unknown = JSON.parse(readFileSync(join(LESSONS_DIR, file), 'utf8'))
-      const lesson = parseLesson(file, Number.parseInt(number, 10), raw)
+      const lesson = parseLesson(file, raw)
       check?.(lesson)
       lessons.push({ file, lesson })
     } catch (error) {
@@ -81,7 +71,7 @@ function loadFiles(
     }
   }
 
-  lessons.sort((a, b) => a.lesson.number - b.lesson.number)
+  lessons.sort((a, b) => compareLessonNumbers(a.lesson, b.lesson))
   return { lessons, errors }
 }
 
