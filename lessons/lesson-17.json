@@ -1,0 +1,1285 @@
+{
+  "schemaVersion": 3,
+  "number": 17,
+  "level": "A1",
+  "planLesson": 3,
+  "title": "Время и дни недели",
+  "course": "Испанский с нуля",
+  "newVocabulary": [
+    {
+      "es": "la hora",
+      "ru": "час",
+      "pos": "noun"
+    },
+    {
+      "es": "el reloj",
+      "ru": "часы",
+      "pos": "noun"
+    },
+    {
+      "es": "el minuto",
+      "ru": "минута",
+      "pos": "noun"
+    },
+    {
+      "es": "en punto",
+      "ru": "ровно (о времени)",
+      "pos": "phrase"
+    },
+    {
+      "es": "y cuarto",
+      "ru": "с четвертью (о времени)",
+      "pos": "phrase"
+    },
+    {
+      "es": "y media",
+      "ru": "с половиной (о времени)",
+      "pos": "phrase"
+    },
+    {
+      "es": "menos cuarto",
+      "ru": "без четверти",
+      "pos": "phrase"
+    },
+    {
+      "es": "el horario",
+      "ru": "расписание, часы работы",
+      "pos": "noun"
+    },
+    {
+      "es": "la cita",
+      "ru": "встреча по договорённости",
+      "pos": "noun"
+    },
+    {
+      "es": "el mediodía",
+      "ru": "полдень",
+      "pos": "noun"
+    },
+    {
+      "es": "la medianoche",
+      "ru": "полночь",
+      "pos": "noun"
+    },
+    {
+      "es": "la mañana",
+      "ru": "утро",
+      "pos": "noun"
+    },
+    {
+      "es": "la tarde",
+      "ru": "вторая половина дня, вечер",
+      "pos": "noun"
+    },
+    {
+      "es": "la noche",
+      "ru": "вечер, ночь",
+      "pos": "noun"
+    },
+    {
+      "es": "el calendario",
+      "ru": "календарь",
+      "pos": "noun"
+    },
+    {
+      "es": "la semana",
+      "ru": "неделя",
+      "pos": "noun"
+    },
+    {
+      "es": "el lunes",
+      "ru": "понедельник",
+      "pos": "noun"
+    },
+    {
+      "es": "el martes",
+      "ru": "вторник",
+      "pos": "noun"
+    },
+    {
+      "es": "el miércoles",
+      "ru": "среда",
+      "pos": "noun"
+    },
+    {
+      "es": "el jueves",
+      "ru": "четверг",
+      "pos": "noun"
+    },
+    {
+      "es": "el viernes",
+      "ru": "пятница",
+      "pos": "noun"
+    },
+    {
+      "es": "el sábado",
+      "ru": "суббота",
+      "pos": "noun"
+    },
+    {
+      "es": "el domingo",
+      "ru": "воскресенье",
+      "pos": "noun"
+    },
+    {
+      "es": "entre semana",
+      "ru": "в будни",
+      "pos": "phrase"
+    },
+    {
+      "es": "el fin de semana",
+      "ru": "выходные",
+      "pos": "noun"
+    },
+    {
+      "es": "¡hasta mañana!",
+      "ru": "до завтра!",
+      "pos": "phrase"
+    }
+  ],
+  "newGrammar": [
+    "время на часах — es la una, son las dos",
+    "минуты после часа с y и до следующего часа с menos",
+    "время события — a la una, a las dos",
+    "части дня — por la mañana и a las ocho de la mañana",
+    "дни недели — hoy es lunes, el lunes, los lunes"
+  ],
+  "speakers": {
+    "ana": "Ana",
+    "carlos": "Carlos"
+  },
+  "tableHeaders": {
+    "es": "Испанский",
+    "ru": "Перевод"
+  },
+  "practiceGroups": [
+    {
+      "name": "Который час?"
+    },
+    {
+      "name": "Во сколько и когда?"
+    },
+    {
+      "name": "В какой день?"
+    },
+    {
+      "name": "Всё вместе"
+    }
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "notes": [
+        "🎥 КАМЕРА",
+        "«Привет! В прошлом уроке Ана и Карлос нашли квартиру за семьсот пятьдесят евро. Они хотят посмотреть её завтра. Осталось выбрать время.»",
+        "«Представьте, что друг предлагает встретиться в половине четвёртого. Какое число вы ждёте услышать по-испански? Вернёмся к этому через минуту.»",
+        "«После урока вы сможете спросить, который час, назначить встречу и рассказать, чем занимаетесь в разные дни недели.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Который час?",
+      "hint": "Es la una · Son las dos",
+      "notes": [
+        "«Начнём с циферблата. Числа мы знаем, а сегодня к ним понадобятся две знакомые формы глагола ser.»"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Называем час",
+      "pattern": [
+        "¿qué hora es?",
+        "→",
+        "es la una / son las…"
+      ],
+      "text": "Для одного часа нужны es и la, для двух и дальше — son и las.",
+      "examples": [
+        {
+          "es": "¿Qué **hora** es?",
+          "ru": "Который час?"
+        },
+        {
+          "es": "**Es la una**.",
+          "ru": "Сейчас час."
+        },
+        {
+          "es": "**Son las cuatro**.",
+          "ru": "Сейчас четыре часа."
+        }
+      ],
+      "notes": [
+        "«¿Qué hora es? 🔊 Так спрашивают, который час. Hora — час, слово женского рода. Буква h не читается.»",
+        "«Es la una. 🔊 Подразумевается одна hora. Отсюда женская форма una и артикль la.»",
+        "«Son las cuatro. 🔊 Здесь часов несколько. Es меняется на son, а la на las. Само слово horas в ответе обычно опускаем.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Часы, час и минута",
+      "rows": [
+        {
+          "es": "Mi **reloj** está en casa.",
+          "ru": "Мои часы дома.",
+          "ipa": "mi reˈlox esˈta en ˈkasa"
+        },
+        {
+          "es": "¿Qué **hora** es ahora?",
+          "ru": "Сколько сейчас времени?",
+          "ipa": "ˈke ˈoɾa ˈes aˈoɾa"
+        },
+        {
+          "es": "Tengo una **hora**.",
+          "ru": "У меня есть час.",
+          "ipa": "ˈtengo ˈuna ˈoɾa"
+        },
+        {
+          "es": "Solo tengo un **minuto**.",
+          "ru": "У меня всего минута.",
+          "ipa": "ˈsolo ˈtengo un miˈnuto"
+        }
+      ],
+      "notes": [
+        "«Ушли из дома без часов и спрашиваете время. Mi reloj está en casa. ¿Qué hora es ahora? 🔊 Reloj — сами часы, ударение на последний слог.»",
+        "«А если до встречи ещё целый час, скажите tengo una hora. 🔊 Здесь hora называет промежуток времени.»",
+        "«Помните por minuto — в минуту? Отдельно минута — un minuto. Solo tengo un minuto. 🔊»"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Добавляем минуты",
+      "pattern": [
+        "час",
+        "+",
+        "y",
+        "+",
+        "минуты"
+      ],
+      "text": "Сначала называем час, который уже наступил. После y добавляем минуты.",
+      "examples": [
+        {
+          "es": "Es la una **y diez**.",
+          "ru": "Сейчас десять минут второго."
+        },
+        {
+          "es": "Son las seis **y cinco**.",
+          "ru": "Сейчас пять минут седьмого."
+        }
+      ],
+      "notes": [
+        "«На телефоне 1:10. Уже пробил час, и с тех пор прошло десять минут. Es la una y diez. 🔊»",
+        "«Son las seis y cinco. 🔊 На экране 6:05. Ноль перед пятёркой вслух здесь не читаем.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Ровно, четверть, половина",
+      "rows": [
+        {
+          "es": "Son las dos **en punto**.",
+          "ru": "Сейчас ровно два.",
+          "ipa": "ˈson las ˈdos en ˈpunto"
+        },
+        {
+          "es": "Es la una **y cuarto**.",
+          "ru": "Сейчас четверть второго.",
+          "ipa": "ˈes la ˈuna i ˈkwaɾto"
+        },
+        {
+          "es": "Son las tres **y media**.",
+          "ru": "Сейчас половина четвёртого.",
+          "ipa": "ˈson las ˈtɾes i ˈmedja"
+        },
+        {
+          "es": "Son las ocho **y veinte**.",
+          "ru": "Сейчас двадцать минут девятого.",
+          "ipa": "ˈson las ˈotʃo i ˈbejnte"
+        }
+      ],
+      "notes": [
+        "«En punto — ровно. Son las dos en punto. 🔊 Так можно подчеркнуть, что сейчас именно два часа.»",
+        "«Y cuarto — ещё четверть часа, пятнадцать минут. Es la una y cuarto. 🔊 На часах 1:15. Послушайте, как отличаются cuatro и cuarto.»",
+        "«А вот и половина четвёртого. По-русски мы уже называем четвёртый час, а по-испански прибавляем половину к трём. Son las tres y media. 🔊»",
+        "«Если знаете английский: half past three тоже отсчитывает полчаса от трёх.»",
+        "«Теперь взгляните на 8:20. Какой час уже наступил? Восемь. Son las ocho y veinte. 🔊»"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Сколько до целого часа?",
+      "pattern": [
+        "следующий час",
+        "+",
+        "menos",
+        "+",
+        "минуты"
+      ],
+      "text": "С menos называем, сколько минут осталось до следующего часа.",
+      "examples": [
+        {
+          "es": "Son las cinco **menos diez**.",
+          "ru": "Сейчас без десяти пять."
+        },
+        {
+          "es": "Es la una **menos cinco**.",
+          "ru": "Сейчас без пяти час."
+        }
+      ],
+      "notes": [
+        "«На часах 4:50. До пяти осталось десять минут. Son las cinco menos diez. 🔊 Слово menos вы уже знаете по сравнениям.»",
+        "«А на 12:55 ближе всего час. Es la una menos cinco. 🔊 Форму es или son выбираем по тому часу, который называем.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Без четверти",
+      "rows": [
+        {
+          "es": "Son las seis **menos cuarto**.",
+          "ru": "Сейчас без четверти шесть.",
+          "ipa": "ˈson las ˈsejs ˈmenos ˈkwaɾto"
+        },
+        {
+          "es": "**Es la una** menos cuarto.",
+          "ru": "Сейчас без четверти час.",
+          "ipa": "ˈes la ˈuna ˈmenos ˈkwaɾto"
+        },
+        {
+          "es": "Son las doce **menos cinco**.",
+          "ru": "Сейчас без пяти двенадцать.",
+          "ipa": "ˈson las ˈdoθe ˈmenos ˈθinko"
+        }
+      ],
+      "notes": [
+        "«Menos cuarto — без четверти. Son las seis menos cuarto. 🔊 Это 5:45. Можно и прочитать цифры по порядку — son las cinco y cuarenta y cinco.»",
+        "«Es la una menos cuarto. 🔊 Представьте стрелки. Большая на девятке, маленькая вот-вот дойдёт до единицы.»",
+        "«А теперь скажите сами, который час в 11:55. Начните со следующего часа. Son las doce menos cinco. 🔊»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Во сколько?",
+      "hint": "A la una · A las dos",
+      "notes": [
+        "«Вы знаете, что ответить, когда кто-то смотрит на часы. А как узнать, во сколько у нас занятие или когда открывается музей?»"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Время события",
+      "pattern": [
+        "¿a qué hora…?",
+        "→",
+        "a la una / a las…"
+      ],
+      "text": "В вопросе «во сколько?» и в ответе перед временем ставим a.",
+      "examples": [
+        {
+          "es": "¿**A qué hora** es la clase?",
+          "ru": "Во сколько занятие?"
+        },
+        {
+          "es": "La clase es **a la una**.",
+          "ru": "Занятие в час."
+        },
+        {
+          "es": "Termino **a las dos**.",
+          "ru": "Я заканчиваю в два."
+        }
+      ],
+      "notes": [
+        "«¿Qué hora es? — который час? ¿A qué hora es la clase? — во сколько занятие? 🔊 Вопрос про занятие начинается с a.»",
+        "«La clase es a la una. Termino a las dos. 🔊 Тот же артикль, что на часах, а перед ним появилось a. По-русски в этих ответах тоже есть «в».»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Встреча у музея",
+      "rows": [
+        {
+          "es": "El **horario** está en la puerta.",
+          "ru": "Часы работы указаны на двери.",
+          "ipa": "el oˈɾaɾjo esˈta en la ˈpweɾta"
+        },
+        {
+          "es": "¿**A qué hora** abre el museo?",
+          "ru": "Во сколько открывается музей?",
+          "ipa": "a ˈke ˈoɾa ˈabɾe el muˈse.o"
+        },
+        {
+          "es": "Abre **a las diez en punto**.",
+          "ru": "Он открывается ровно в десять.",
+          "ipa": "ˈabɾe a las ˈdjeθ en ˈpunto"
+        },
+        {
+          "es": "Tengo una **cita** a las diez.",
+          "ru": "У меня встреча в десять.",
+          "ipa": "ˈtengo ˈuna ˈθita a las ˈdjeθ"
+        },
+        {
+          "es": "¿Puedes **a las once y media**?",
+          "ru": "Ты можешь в половине двенадцатого?",
+          "ipa": "ˈpwedes a las ˈonθe i ˈmedja"
+        }
+      ],
+      "notes": [
+        "«Horario — расписание. У входа в музей это часы работы. El horario está en la puerta. 🔊 Узнаёте hora? Здесь h тоже не читаем.»",
+        "«¿A qué hora abre el museo? Abre a las diez en punto. 🔊 Знакомый глагол abrir здесь переводим «открываться».»",
+        "«Допустим, вы хотите в музей с другом, но в десять у вас другая встреча. Tengo una cita a las diez. 🔊 Cita — встреча, о которой договорились заранее.»",
+        "«Как предложить время попозже? ¿Puedes a las once y media? 🔊 Буквально «ты можешь в половине двенадцатого?». Из разговора уже ясно, куда вы идёте.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Полдень и полночь",
+      "rows": [
+        {
+          "es": "Es **mediodía**.",
+          "ru": "Сейчас полдень.",
+          "ipa": "ˈes medjoˈdi.a"
+        },
+        {
+          "es": "Es **medianoche**.",
+          "ru": "Сейчас полночь.",
+          "ipa": "ˈes medjaˈnotʃe"
+        },
+        {
+          "es": "Comemos **a mediodía**.",
+          "ru": "Мы обедаем в полдень.",
+          "ipa": "koˈmemos a medjoˈdi.a"
+        },
+        {
+          "es": "Regreso **a medianoche**.",
+          "ru": "Я возвращаюсь в полночь.",
+          "ipa": "reˈgɾeso a medjaˈnotʃe"
+        }
+      ],
+      "notes": [
+        "«У двенадцати дня и двенадцати ночи есть свои названия. Es mediodía. Es medianoche. 🔊 В mediodía знак ударения над í, как в знакомом día.»",
+        "«В ответе на «во сколько?» можно сказать a mediodía, a medianoche. 🔊 Эти два сочетания запомним без артикля.»",
+        "«Comemos a mediodía. Regreso a medianoche. 🔊 Comer вы знаете в значении «есть». Здесь речь о дневном приёме пищи, по-русски «обедаем».»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Части дня",
+      "hint": "Por la mañana · Por la tarde · Por la noche",
+      "notes": [
+        "«Встречу назначили на восемь. Но на какие восемь? Посмотрим, как сказать «утром» и как уточнить «в восемь утра».»"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Когда в течение дня?",
+      "pattern": [
+        "por la",
+        "+",
+        "mañana / tarde / noche"
+      ],
+      "text": "Эти сочетания называют часть дня, в которую что-то происходит.",
+      "examples": [
+        {
+          "es": "**Por la mañana** leo.",
+          "ru": "Утром я читаю."
+        },
+        {
+          "es": "Estudio **por la noche**.",
+          "ru": "Я занимаюсь вечером."
+        }
+      ],
+      "notes": [
+        "«La mañana — утро, la tarde — вторая половина дня, la noche — вечер или ночь. Два из этих слов вы слышали в приветствиях. Buenas tardes. Buenas noches. 🔊»",
+        "«Por la mañana — утром, por la tarde — днём или вечером, por la noche — вечером или ночью. Здесь по-испански перед каждой частью дня ставим por la.»",
+        "«Por la mañana leo. Estudio por la noche. 🔊 Действия могут быть разными, слова про время остаются теми же.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Завтра утром",
+      "rows": [
+        {
+          "es": "**Mañana** trabajo.",
+          "ru": "Завтра я работаю.",
+          "ipa": "maˈɲana tɾaˈbaxo"
+        },
+        {
+          "es": "Trabajo **por la mañana**.",
+          "ru": "Я работаю утром.",
+          "ipa": "tɾaˈbaxo poɾ la maˈɲana"
+        },
+        {
+          "es": "Mañana **por la tarde** estudio.",
+          "ru": "Завтра днём я занимаюсь.",
+          "ipa": "maˈɲana poɾ la ˈtaɾde esˈtudjo"
+        },
+        {
+          "es": "Leo **por la noche**.",
+          "ru": "Я читаю по вечерам.",
+          "ipa": "ˈle.o poɾ la ˈnotʃe"
+        }
+      ],
+      "notes": [
+        "«Mañana trabajo. Trabajo por la mañana. 🔊 Слово mañana вы знаете в значении «завтра». Послушайте, как por la mañana меняет смысл на «утром».»",
+        "«Оба значения можно услышать в одной фразе. Mañana por la mañana trabajo — завтра утром я работаю. 🔊»",
+        "«Mañana por la tarde estudio. Leo por la noche. 🔊 А знакомое наречие tarde само по себе значит «поздно», как в llego tarde.»"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "В восемь утра",
+      "pattern": [
+        "время на часах",
+        "+",
+        "de la",
+        "+",
+        "mañana / tarde / noche"
+      ],
+      "text": "После конкретного часа часть дня присоединяем с de la.",
+      "examples": [
+        {
+          "es": "Son las dos **de la tarde**.",
+          "ru": "Сейчас два часа дня."
+        },
+        {
+          "es": "Desayuno a las siete **de la mañana**.",
+          "ru": "Я завтракаю в семь утра."
+        }
+      ],
+      "notes": [
+        "«Сравните два ответа. Por la mañana — утром. A las siete de la mañana — в семь утра. 🔊 Сначала дали точный час, затем пояснили, о какой части дня речь.»",
+        "«Son las dos de la tarde. 🔊 Это 14:00 в 24-часовом формате.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Уточняем час",
+      "rows": [
+        {
+          "es": "Son las ocho **de la mañana**.",
+          "ru": "Сейчас восемь утра.",
+          "ipa": "ˈson las ˈotʃo de la maˈɲana"
+        },
+        {
+          "es": "Como a las dos **de la tarde**.",
+          "ru": "Я обедаю в два часа дня.",
+          "ipa": "ˈkomo a las ˈdos de la ˈtaɾde"
+        },
+        {
+          "es": "Ceno a las diez **de la noche**.",
+          "ru": "Я ужинаю в десять вечера.",
+          "ipa": "ˈθeno a las ˈdjeθ de la ˈnotʃe"
+        }
+      ],
+      "notes": [
+        "«Son las ocho de la mañana. 🔊 Теперь ясно, какие это восемь. Como a las dos de la tarde. Ceno a las diez de la noche. 🔊»",
+        "«Границы между tarde и noche зависят от ситуации. Поэтому русское «вечером» можно услышать в переводе обоих слов.»",
+        "«А вы во сколько завтракаете? Начните с desayuno a и назовите своё время.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Дни недели",
+      "hint": "El lunes · Los lunes",
+      "notes": [
+        "«Час мы выбрали, теперь откроем календарь. Как сказать, что у нас занятие в понедельник? А если мы занимаемся каждый понедельник?»"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Какой сегодня день?",
+      "pattern": [
+        "hoy / mañana",
+        "+",
+        "es",
+        "+",
+        "lunes / martes…"
+      ],
+      "text": "Когда называем сегодняшний день, после hoy es ставим название дня без артикля.",
+      "examples": [
+        {
+          "es": "¿Qué **día** es hoy?",
+          "ru": "Какой сегодня день недели?"
+        },
+        {
+          "es": "Hoy **es martes**.",
+          "ru": "Сегодня вторник."
+        }
+      ],
+      "notes": [
+        "«¿Qué día es hoy? Hoy es martes. 🔊 День — día, а martes — вторник. По-русски «сегодня вторник», в испанском ответе между этими словами ставим es.»",
+        "«Про завтра начнём с mañana es и назовём следующий день недели.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Начало недели",
+      "rows": [
+        {
+          "es": "¿Dónde está el **calendario**?",
+          "ru": "Где календарь?",
+          "ipa": "ˈdonde esˈta el kalenˈdaɾjo"
+        },
+        {
+          "es": "Una **semana** tiene siete días.",
+          "ru": "В неделе семь дней.",
+          "ipa": "ˈuna seˈmana ˈtjene ˈsjete ˈdi.as"
+        },
+        {
+          "es": "Hoy es **lunes**.",
+          "ru": "Сегодня понедельник.",
+          "ipa": "ˈoj ˈes ˈlunes"
+        },
+        {
+          "es": "Mañana es **martes**.",
+          "ru": "Завтра вторник.",
+          "ipa": "maˈɲana ˈes ˈmaɾtes"
+        },
+        {
+          "es": "Pasado mañana es **miércoles**.",
+          "ru": "Послезавтра среда.",
+          "ipa": "paˈsado maˈɲana ˈes ˈmjeɾkoles"
+        }
+      ],
+      "notes": [
+        "«El calendario — календарь, la semana — неделя. Una semana tiene siete días. 🔊 Буквально «у недели семь дней».»",
+        "«Допустим, сегодня понедельник. Hoy es lunes. 🔊 А завтра и послезавтра? Mañana es martes. Pasado mañana es miércoles. 🔊»",
+        "«В miércoles ударение на miér. Названия дней недели в середине предложения пишем со строчной буквы.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "С четверга по воскресенье",
+      "rows": [
+        {
+          "es": "Hoy es **jueves**.",
+          "ru": "Сегодня четверг.",
+          "ipa": "ˈoj ˈes ˈxwebes"
+        },
+        {
+          "es": "Mañana es **viernes**.",
+          "ru": "Завтра пятница.",
+          "ipa": "maˈɲana ˈes ˈbjeɾnes"
+        },
+        {
+          "es": "¿Hoy es **sábado**?",
+          "ru": "Сегодня суббота?",
+          "ipa": "ˈoj ˈes ˈsabado"
+        },
+        {
+          "es": "No, hoy es **domingo**.",
+          "ru": "Нет, сегодня воскресенье.",
+          "ipa": "ˈno ˈoj ˈes doˈmingo"
+        }
+      ],
+      "notes": [
+        "«Jueves — четверг, viernes — пятница. Hoy es jueves. Mañana es viernes. 🔊 В jueves первая буква звучит похоже на русское х.»",
+        "«Sábado — суббота, domingo — воскресенье. ¿Hoy es sábado? No, hoy es domingo. 🔊 В sábado ударение на первый слог, а в domingo — на второй.»",
+        "«Скажите вслух, какой сегодня день недели. Начните с hoy es.»"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Один раз или регулярно",
+      "pattern": [
+        "el",
+        "+",
+        "день недели",
+        "/",
+        "los",
+        "+",
+        "дни недели"
+      ],
+      "text": "El указывает на конкретный день, los здесь означает «по таким-то дням».",
+      "examples": [
+        {
+          "es": "**El jueves** tenemos clase.",
+          "ru": "В четверг у нас занятие."
+        },
+        {
+          "es": "**Los jueves** tenemos clase.",
+          "ru": "По четвергам у нас занятие."
+        }
+      ],
+      "notes": [
+        "«El jueves tenemos clase. 🔊 Представьте, что мы выбираем день следующего занятия. По-русски «в четверг», по-испански здесь достаточно el jueves.»",
+        "«Los jueves tenemos clase. 🔊 Теперь это наше обычное расписание. Попробуйте добавить время. Los jueves a las tres — по четвергам в три.»",
+        "«Все семь названий дней недели в испанском мужского рода. Поэтому даже для среды или субботы берём el или los.»",
+        "«От lunes до viernes сами названия уже оканчиваются на -s и во множественном числе звучат так же. А у субботы и воскресенья добавится -s.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Занятия и планы",
+      "rows": [
+        {
+          "es": "Trabajo **los lunes**.",
+          "ru": "Я работаю по понедельникам.",
+          "ipa": "tɾaˈbaxo los ˈlunes"
+        },
+        {
+          "es": "La cita es **el martes**.",
+          "ru": "Встреча во вторник.",
+          "ipa": "la ˈθita ˈes el ˈmaɾtes"
+        },
+        {
+          "es": "**El sábado** voy a viajar.",
+          "ru": "В субботу я еду путешествовать.",
+          "ipa": "el ˈsabado ˈboj a bjaˈxaɾ"
+        },
+        {
+          "es": "Descanso **los domingos**.",
+          "ru": "Я отдыхаю по воскресеньям.",
+          "ipa": "desˈkanso los doˈmingos"
+        }
+      ],
+      "notes": [
+        "«Trabajo los lunes. La cita es el martes. 🔊 Понедельников много, а для встречи выделили один вторник.»",
+        "«El sábado voy a viajar. 🔊 Voy a viajar передаёт план, как в уроке 4. Название дня можно поставить в начале фразы.»",
+        "«Descanso los domingos. 🔊 Слышите -s в конце domingos? Получилось «по воскресеньям».»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Будни и выходные",
+      "rows": [
+        {
+          "es": "Trabajo **entre semana**.",
+          "ru": "Я работаю в будни.",
+          "ipa": "tɾaˈbaxo ˈentɾe seˈmana"
+        },
+        {
+          "es": "El **fin de semana** quiero leer.",
+          "ru": "В выходные я хочу почитать.",
+          "ipa": "el ˈfin de seˈmana ˈkjeɾo leˈeɾ"
+        },
+        {
+          "es": "¿Leéis los **fines de semana**?",
+          "ru": "Вы читаете по выходным?",
+          "ipa": "leˈejs los ˈfines de seˈmana"
+        },
+        {
+          "es": "¡**Hasta mañana**, Ana!",
+          "ru": "До завтра, Ана!",
+          "ipa": "ˈasta maˈɲana ˈana"
+        }
+      ],
+      "notes": [
+        "«Entre semana — в будни. А суббота и воскресенье вместе — el fin de semana. El fin de semana quiero leer. 🔊 По-русски «выходные» во множественном числе.»",
+        "«По выходным — los fines de semana. 🔊 Меняется первая часть, fin превращается в fines. ¿Leéis los fines de semana? 🔊 Так спросим нескольких друзей.»",
+        "«А когда договорились на завтра, что сказать на прощание? ¡Hasta mañana, Ana! 🔊 До завтра, Ана! Помните hasta luego — до встречи?»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Практика",
+      "hint": "Фраза по-русски → пауза → скажите вслух по-испански",
+      "notes": [
+        "«Теперь практика. Вы видите фразу по-русски — пока идёт полоска, скажите её вслух по-испански. Потом появится ответ. Не бойтесь ошибиться: главное — говорить.»"
+      ]
+    },
+    {
+      "type": "practice",
+      "group": "Который час?",
+      "phrase": {
+        "ru": "Сейчас час.",
+        "es": "Es la una."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Который час?",
+      "phrase": {
+        "ru": "Сейчас ровно семь.",
+        "es": "Son las siete en punto."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Который час?",
+      "phrase": {
+        "ru": "Сейчас десять минут третьего.",
+        "es": "Son las dos y diez."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Который час?",
+      "phrase": {
+        "ru": "Сейчас четверть второго.",
+        "es": "Es la una y cuarto.",
+        "alternatives": [
+          "Es la una y quince."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Который час?",
+      "phrase": {
+        "ru": "Сейчас половина четвёртого.",
+        "es": "Son las tres y media.",
+        "alternatives": [
+          "Son las tres y treinta."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Который час?",
+      "phrase": {
+        "ru": "Сейчас без десяти пять.",
+        "es": "Son las cinco menos diez.",
+        "alternatives": [
+          "Son las cuatro y cincuenta."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Который час?",
+      "phrase": {
+        "ru": "Сейчас без четверти час.",
+        "es": "Es la una menos cuarto.",
+        "alternatives": [
+          "Son las doce y cuarenta y cinco."
+        ]
+      },
+      "notes": [
+        "«На часах 12:45. Для варианта с menos смотрим вперёд, на час. Поэтому начинаем с es la una.»"
+      ]
+    },
+    {
+      "type": "practice",
+      "group": "Который час?",
+      "phrase": {
+        "ru": "Который час? — Сейчас полдень.",
+        "es": "¿Qué hora es? — Es mediodía."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Во сколько и когда?",
+      "phrase": {
+        "ru": "Я работаю утром.",
+        "es": "Trabajo por la mañana.",
+        "alternatives": [
+          "Por la mañana trabajo."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Во сколько и когда?",
+      "phrase": {
+        "ru": "Я читаю по вечерам.",
+        "es": "Leo por la noche.",
+        "alternatives": [
+          "Leo por la tarde."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Во сколько и когда?",
+      "phrase": {
+        "ru": "Сейчас восемь утра.",
+        "es": "Son las ocho de la mañana."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Во сколько и когда?",
+      "phrase": {
+        "ru": "Я обедаю в два часа дня.",
+        "es": "Como a las dos de la tarde."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Во сколько и когда?",
+      "phrase": {
+        "ru": "У меня встреча в половине второго.",
+        "es": "Tengo una cita a la una y media.",
+        "alternatives": [
+          "Tengo una cita a la una y treinta."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Во сколько и когда?",
+      "phrase": {
+        "ru": "Вечером я учусь в восемь.",
+        "es": "Por la tarde estudio a las ocho.",
+        "alternatives": [
+          "Por la noche estudio a las ocho.",
+          "Estudio a las ocho de la tarde."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Во сколько и когда?",
+      "phrase": {
+        "ru": "Во сколько ты ужинаешь? — В девять.",
+        "es": "¿A qué hora cenas? — A las nueve."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Во сколько и когда?",
+      "phrase": {
+        "ru": "Во сколько открывается музей? — Ровно в десять.",
+        "es": "¿A qué hora abre el museo? — A las diez en punto."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "В какой день?",
+      "phrase": {
+        "ru": "Сегодня среда.",
+        "es": "Hoy es miércoles."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "В какой день?",
+      "phrase": {
+        "ru": "Послезавтра пятница.",
+        "es": "Pasado mañana es viernes."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "В какой день?",
+      "phrase": {
+        "ru": "Я работаю по понедельникам.",
+        "es": "Trabajo los lunes.",
+        "alternatives": [
+          "Los lunes trabajo."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "В какой день?",
+      "phrase": {
+        "ru": "В четверг у нас занятие.",
+        "es": "El jueves tenemos clase.",
+        "alternatives": [
+          "Tenemos clase el jueves."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "В какой день?",
+      "phrase": {
+        "ru": "По субботам я отдыхаю.",
+        "es": "Los sábados descanso.",
+        "alternatives": [
+          "Descanso los sábados."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "В какой день?",
+      "phrase": {
+        "ru": "В субботу я еду путешествовать.",
+        "es": "El sábado voy a viajar.",
+        "alternatives": [
+          "Voy a viajar el sábado."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "В какой день?",
+      "phrase": {
+        "ru": "Вы учитесь по выходным?",
+        "es": "¿Estudiáis los fines de semana?",
+        "hint": "к нескольким друзьям",
+        "alternatives": [
+          "¿Los fines de semana estudiáis?"
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "В какой день?",
+      "phrase": {
+        "ru": "Когда у тебя встреча? — Во вторник в час.",
+        "es": "¿Cuándo tienes la cita? — El martes a la una.",
+        "alternatives": [
+          "¿Cuándo es tu cita? — El martes a la una."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "У меня всего десять минут.",
+        "es": "Solo tengo diez minutos."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Я хочу позавтракать в полдень.",
+        "es": "Quiero desayunar a mediodía."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Завтра утром я собираюсь позвонить.",
+        "es": "Mañana por la mañana voy a llamar.",
+        "alternatives": [
+          "Voy a llamar mañana por la mañana."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Мне нравится гулять по воскресеньям.",
+        "es": "Me gusta pasear los domingos.",
+        "alternatives": [
+          "Los domingos me gusta pasear."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Мне нужно быть дома в шесть.",
+        "es": "Tengo que estar en casa a las seis.",
+        "alternatives": [
+          "Necesito estar en casa a las seis."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "По средам я работаю дома, а по пятницам — в офисе.",
+        "es": "Los miércoles trabajo en casa y los viernes en la oficina."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Мы можем посмотреть квартиру в субботу в три.",
+        "es": "Podemos visitar el piso el sábado a las tres."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "В будни я рано встаю, но по субботам люблю поспать.",
+        "es": "Entre semana madrugo, pero los sábados me gusta dormir."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Почему ты ужинаешь поздно? — Потому что я заканчиваю в девять.",
+        "es": "¿Por qué cenas tarde? — Porque termino a las nueve."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Когда ты собираешься позвонить? — В пятницу утром.",
+        "es": "¿Cuándo vas a llamar? — El viernes por la mañana."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Ты можешь в половине четвёртого? — Да, в субботу.",
+        "es": "¿Puedes a las tres y media? — Sí, el sábado."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Во сколько у нас занятие? — В четверть второго.",
+        "es": "¿A qué hora tenemos clase? — A la una y cuarto.",
+        "alternatives": [
+          "¿A qué hora es nuestra clase? — A la una y cuarto."
+        ]
+      }
+    },
+    {
+      "type": "section",
+      "title": "Мини-диалог",
+      "notes": [
+        "«А теперь послушаем, как Ана и Карлос выбирают время для встречи. Все слова вы уже знаете.»",
+        "«Помните квартиру в центре за семьсот пятьдесят евро? Они договорились посмотреть её завтра. Завтра суббота.»"
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "Встреча на площади",
+      "lines": [
+        {
+          "speaker": "ana",
+          "es": "¿**A qué hora** visitamos el piso mañana?",
+          "ru": "Во сколько мы завтра посмотрим квартиру?"
+        },
+        {
+          "speaker": "carlos",
+          "es": "¿**Por la tarde**? **Los sábados** no me gusta madrugar.",
+          "ru": "Может, после обеда? По субботам я не люблю рано вставать."
+        },
+        {
+          "speaker": "ana",
+          "es": "Por la tarde tengo clase. ¿Y **a las doce y media**?",
+          "ru": "После обеда у меня занятие. А в половине первого?"
+        },
+        {
+          "speaker": "carlos",
+          "es": "Sí, **a las doce y media** puedo.",
+          "ru": "Да, в половине первого я могу."
+        }
+      ],
+      "notes": [
+        "🔊 Проиграть диалог целиком, потом по репликам.",
+        "«Los sábados no me gusta madrugar. 🔊 Карлос рассказывает, как у него обычно бывает по субботам. Поэтому и на этот раз предлагает встретиться после обеда.»",
+        "«Ана может раньше. A las doce y media — в 12:30. На это время Карлос согласен.»"
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "Встреча на площади",
+      "lines": [
+        {
+          "speaker": "ana",
+          "es": "¿Vamos juntos?",
+          "ru": "Пойдём вместе?"
+        },
+        {
+          "speaker": "carlos",
+          "es": "Claro. ¿Dónde? ¿En la plaza Mayor?",
+          "ru": "Конечно. Где? На площади Майор?"
+        },
+        {
+          "speaker": "ana",
+          "es": "Sí, **a las doce y media** en la plaza.",
+          "ru": "Да, в половине первого на площади."
+        },
+        {
+          "speaker": "carlos",
+          "es": "¡**Hasta mañana**, Ana!",
+          "ru": "До завтра, Ана!"
+        }
+      ],
+      "notes": [
+        "«Ана повторяет две вещи, в которых важно не ошибиться, — время и место. A las doce y media en la plaza. 🔊»",
+        "«¡Hasta mañana, Ana! 🔊 Если встречаетесь завтра, теперь вы знаете, как попрощаться.»"
+      ]
+    },
+    {
+      "type": "final",
+      "title": "Теперь вы умеете",
+      "bullets": [
+        "Спрашивать и говорить, который час — ¿qué hora es?, son las tres y media",
+        "Договариваться о времени — ¿a qué hora?, a la una y cuarto",
+        "Уточнять часть дня — por la mañana, a las ocho de la mañana",
+        "Называть день встречи и говорить о привычках — el lunes, los lunes"
+      ],
+      "nextTitle": "Следующий урок",
+      "nextText": "Урок 18: неправильные глаголы — hacer, salir, venir, decir, saber, conocer",
+      "outro": "¡Hasta luego!",
+      "notes": [
+        "🎥 КАМЕРА",
+        "«Сверьте часы с другом. ¿Qué hora es? 🔊 А когда будете назначать встречу, начните с чуть другого вопроса. ¿A qué hora? 🔊»",
+        "«Попробуйте сегодня назвать время на своих часах. Потом предложите другу день и час для встречи. Ответьте за него, подходит ли ему это время.»",
+        "«В следующем уроке разберём частые неправильные глаголы. Вы научитесь говорить, что делаете, что умеете и с кем знакомы. ¡Hasta luego!»"
+      ]
+    }
+  ],
+  "summary": {
+    "phrases": [
+      {
+        "es": "¿Qué **hora** es ahora?",
+        "ru": "Сколько сейчас времени?",
+        "ipa": "ˈke ˈoɾa ˈes aˈoɾa"
+      },
+      {
+        "es": "Es la una **y cuarto**.",
+        "ru": "Сейчас четверть второго.",
+        "ipa": "ˈes la ˈuna i ˈkwaɾto"
+      },
+      {
+        "es": "Son las tres **y media**.",
+        "ru": "Сейчас половина четвёртого.",
+        "ipa": "ˈson las ˈtɾes i ˈmedja"
+      },
+      {
+        "es": "Son las seis **menos cuarto**.",
+        "ru": "Сейчас без четверти шесть.",
+        "ipa": "ˈson las ˈsejs ˈmenos ˈkwaɾto"
+      },
+      {
+        "es": "¿**A qué hora** abre el museo?",
+        "ru": "Во сколько открывается музей?",
+        "ipa": "a ˈke ˈoɾa ˈabɾe el muˈse.o"
+      },
+      {
+        "es": "Trabajo **por la mañana**.",
+        "ru": "Я работаю утром.",
+        "ipa": "tɾaˈbaxo poɾ la maˈɲana"
+      },
+      {
+        "es": "Son las ocho **de la mañana**.",
+        "ru": "Сейчас восемь утра.",
+        "ipa": "ˈson las ˈotʃo de la maˈɲana"
+      },
+      {
+        "es": "Trabajo **los lunes**.",
+        "ru": "Я работаю по понедельникам.",
+        "ipa": "tɾaˈbaxo los ˈlunes"
+      }
+    ],
+    "rule": "Который час? **Es la una / Son las…** Минуты прибавляем с **y**, вычитаем из следующего часа с **menos**. Во сколько? **A la una / a las…** «В понедельник» — **el lunes**, «по понедельникам» — **los lunes**.",
+    "mistake": {
+      "wrong": {
+        "es": "**Es** las tres y media."
+      },
+      "right": {
+        "es": "**Son** las tres y media."
+      }
+    },
+    "practice": [
+      {
+        "ru": "Сейчас ровно семь.",
+        "es": "Son las siete en punto."
+      },
+      {
+        "ru": "Завтра утром я собираюсь позвонить.",
+        "es": "Mañana por la mañana voy a llamar.",
+        "alternatives": [
+          "Voy a llamar mañana por la mañana."
+        ]
+      },
+      {
+        "ru": "Мы можем посмотреть квартиру в субботу в три.",
+        "es": "Podemos visitar el piso el sábado a las tres."
+      }
+    ]
+  }
+}

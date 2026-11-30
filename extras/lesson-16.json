@@ -1,0 +1,264 @@
+{
+  "number": 16,
+  "expressions": [
+    {
+      "es": "¡Está tirado de precio!",
+      "ipa": "esˈta tiˈɾado de ˈpɾeθjo",
+      "ru": "Стоит сущие копейки!",
+      "note": "Разговорная реакция на очень низкую цену. О столе скажем tirado, о кровати — tirada.",
+      "example": {
+        "es": "El ordenador cuesta veinte euros. ¡Está tirado de precio!",
+        "ru": "Компьютер стоит двадцать евро. Сущие копейки!"
+      }
+    },
+    {
+      "es": "¡Es un dineral!",
+      "ipa": "es un dineˈɾal",
+      "ru": "Это целое состояние!",
+      "note": "Так говорят, когда сумма кажется очень большой.",
+      "example": {
+        "es": "¿Quinientos euros por una mesa? ¡Es un dineral!",
+        "ru": "Пятьсот евро за стол? Это целое состояние!"
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "type": "translate",
+      "title": "Переведите на испанский",
+      "tasks": [
+        {
+          "ru": "Нам нужна кухня побольше.",
+          "es": "Necesitamos una cocina más grande."
+        },
+        {
+          "ru": "Дома есть стол, но нет стульев.",
+          "es": "En casa hay una mesa, pero no hay sillas.",
+          "alternatives": ["Hay una mesa en casa, pero no hay sillas."]
+        },
+        {
+          "ru": "Моему отцу шестьдесят четыре года.",
+          "es": "Mi padre tiene sesenta y cuatro años."
+        },
+        {
+          "ru": "Мой телефон стоит триста один евро.",
+          "es": "Mi teléfono cuesta trescientos un euros."
+        },
+        {
+          "ru": "Сколько стоят эти два стула?",
+          "hint": "эти = estas",
+          "es": "¿Cuánto cuestan estas dos sillas?"
+        },
+        {
+          "ru": "Твой компьютер стоит семьсот восемьдесят евро.",
+          "es": "Tu ordenador cuesta setecientos ochenta euros."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Найдите одну ошибку",
+      "tasks": [
+        {
+          "wrong": "La mesa es en la cocina.",
+          "es": "La mesa **está** en la cocina.",
+          "ru": "Стол стоит на кухне.",
+          "why": "Место, где находится предмет, указываем с estar."
+        },
+        {
+          "wrong": "Nuestro hijos viven en Madrid.",
+          "es": "**Nuestros** hijos viven en Madrid.",
+          "ru": "Наши дети живут в Мадриде.",
+          "why": "Hijos во множественном числе, поэтому nuestros."
+        },
+        {
+          "wrong": "La casa de Ana es más bonita de mi casa.",
+          "es": "La casa de Ana es más bonita **que** mi casa.",
+          "ru": "Дом Аны красивее моего дома.",
+          "why": "В сравнении «чем» передаём словом que."
+        },
+        {
+          "wrong": "Mi padre tiene sesenta tres años.",
+          "es": "Mi padre tiene sesenta **y** tres años.",
+          "ru": "Моему отцу шестьдесят три года.",
+          "why": "Между десятками и единицами ставим y."
+        },
+        {
+          "wrong": "Estas sillas cuesta ciento diez euros.",
+          "es": "Estas sillas **cuestan** ciento diez euros.",
+          "ru": "Эти стулья стоят сто десять евро.",
+          "why": "Sillas во множественном числе, поэтому cuestan."
+        },
+        {
+          "wrong": "En el libro hay doscientos preguntas.",
+          "es": "En el libro hay **doscientas** preguntas.",
+          "ru": "В книге двести вопросов.",
+          "why": "Preguntas женского рода, поэтому doscientas."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Cuesta или cuestan?",
+      "options": ["cuesta", "cuestan"],
+      "tasks": [
+        {
+          "es": "La cama ___ ciento cuarenta euros.",
+          "answer": "cuesta"
+        },
+        {
+          "es": "Mis dos ordenadores ___ mil euros.",
+          "answer": "cuestan"
+        },
+        {
+          "es": "¿Cuánto ___ la mesa de la cocina?",
+          "answer": "cuesta"
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Cien или ciento?",
+      "options": ["cien", "ciento"],
+      "tasks": [
+        {
+          "es": "Solo tengo ___ rublos.",
+          "answer": "cien"
+        },
+        {
+          "es": "Las sillas cuestan ___ ochenta euros.",
+          "answer": "ciento"
+        },
+        {
+          "es": "En casa hay ___ libros y tres sillas.",
+          "answer": "cien"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "title": "Переведите на русский",
+      "tasks": [
+        {
+          "es": "Nuestro perro está en tu cocina.",
+          "ru": "Наша собака у тебя на кухне."
+        },
+        {
+          "es": "¿Por qué quieres dos ordenadores?",
+          "ru": "Зачем тебе два компьютера?"
+        },
+        {
+          "es": "La biblioteca del centro es más grande que nuestra biblioteca.",
+          "ru": "Библиотека в центре больше нашей."
+        },
+        {
+          "es": "Mi hermano escribe mucho, pero hoy quiere descansar.",
+          "ru": "Мой брат много пишет, но сегодня хочет отдохнуть."
+        },
+        {
+          "es": "Cuestan ochenta y un euros, pero solo tengo setenta.",
+          "ru": "Они стоят восемьдесят один евро, а у меня только семьдесят."
+        },
+        {
+          "es": "Es el año dos mil veintisiete y mi hermana tiene cuarenta y un años.",
+          "ru": "Сейчас две тысячи двадцать седьмой год, и моей сестре сорок один год."
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Стол в придачу",
+    "lines": [
+      {
+        "speaker": "Carlos",
+        "es": "Mañana voy a visitar un piso. Es pequeño, pero está en el centro.",
+        "ru": "Завтра я иду смотреть квартиру. Она маленькая, зато в центре."
+      },
+      {
+        "speaker": "Abuela",
+        "es": "¿Cuánto cuesta el piso, Carlos?",
+        "ru": "Карлос, сколько стоит квартира?"
+      },
+      {
+        "speaker": "Carlos",
+        "es": "Setecientos cincuenta euros. Tengo ochocientos.",
+        "ru": "Семьсот пятьдесят евро. У меня восемьсот."
+      },
+      {
+        "speaker": "Ana",
+        "es": "¿Y hay una mesa en el piso?",
+        "ru": "А стол в квартире есть?"
+      },
+      {
+        "speaker": "Carlos",
+        "es": "No tengo ni idea. La mesa de mi casa es muy grande.",
+        "ru": "Понятия не имею. У меня дома стол очень большой."
+      },
+      {
+        "speaker": "Abuela",
+        "es": "En mi cocina hay dos mesas. Una es muy pequeña.",
+        "ru": "У меня на кухне два стола. Один совсем маленький."
+      },
+      {
+        "speaker": "Carlos",
+        "es": "¿Cuánto cuesta la mesa pequeña?",
+        "ru": "А сколько стоит маленький стол?"
+      },
+      {
+        "speaker": "Abuela",
+        "es": "Cero euros. Pero tienes que limpiar la mesa.",
+        "ru": "Ноль евро. Только стол придётся отмыть."
+      }
+    ],
+    "questions": [
+      {
+        "question": "¿Cuánto cuesta el piso del centro?",
+        "answer": "Cuesta setecientos cincuenta euros."
+      },
+      {
+        "question": "¿Dónde están las dos mesas?",
+        "answer": "Están en la cocina de la abuela."
+      },
+      {
+        "question": "¿Qué tiene que limpiar Carlos?",
+        "answer": "Tiene que limpiar la mesa pequeña."
+      }
+    ]
+  },
+  "phrases": [
+    {
+      "es": "¿Noventa euros por una silla? Puedo comer en mi cama.",
+      "ru": "Девяносто евро за стул? Я и на кровати могу поесть."
+    },
+    {
+      "es": "Quiero un ordenador de mil euros. Tengo quince.",
+      "ru": "Хочу компьютер за тысячу евро. У меня пятнадцать."
+    },
+    {
+      "es": "Tengo treinta y ocho años, pero quiero dormir como mi gato.",
+      "ru": "Мне тридцать восемь, но спать я хочу как мой кот."
+    },
+    {
+      "es": "Cuesta ciento veinte euros. ¿Y también cocina?",
+      "ru": "Стоит сто двадцать евро. А готовить оно тоже умеет?"
+    }
+  ],
+  "culture": {
+    "kind": "refrán",
+    "title": "Дуро за песету",
+    "es": "Nadie da duros por pesetas.",
+    "ipa": "ˈnadje da ˈduɾos poɾ peˈsetas",
+    "ru": "Никто не отдаёт дуро за песету.",
+    "text": "Дуро в Испании называли монету в пять песет. Пословицу вспоминают, когда цена кажется подозрительно низкой. Если ценную вещь отдают за бесценок, стоит спросить, в чём подвох."
+  },
+  "yourTurn": {
+    "task": "Вы продаёте две вещи: например, компьютер и два стула. Запишите короткий разговор с покупателем. Спросите цену каждого предложения и назовите обе суммы словами.",
+    "template": ["¿Cuánto cuesta…?", "Cuesta…", "¿Cuánto cuestan…?", "Cuestan…"],
+    "model": [
+      { "es": "¿Cuánto cuesta tu ordenador?", "ru": "Сколько стоит твой компьютер?" },
+      { "es": "Cuesta seiscientos treinta euros.", "ru": "Он стоит шестьсот тридцать евро." },
+      { "es": "¿Y cuánto cuestan las dos sillas?", "ru": "А сколько стоят два стула?" },
+      { "es": "Cuestan ciento cincuenta euros.", "ru": "Они стоят сто пятьдесят евро." }
+    ]
+  }
+}

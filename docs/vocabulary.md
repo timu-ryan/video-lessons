@@ -3,7 +3,7 @@
 > Генерируется командой `npm run vocab:build`. Не редактировать вручную.
 > Готовя урок N, считайте изученным только то, что введено в уроках с номером меньше N.
 
-Уроков: 16 · слов: 298
+Уроков: 17 · слов: 324
 
 ## Урок 1 · A0-1 · Приветствие, знакомство
 
@@ -101,10 +101,17 @@
 
 **Грамматика:** десятки и единицы с y: treinta y uno · cien и ciento; сотни до mil · согласование сотен с существительным: doscientos / doscientas · uno перед существительным: treinta y un euros, treinta y una preguntas · годы и чтение номера телефона · вопрос о цене: ¿cuánto cuesta…? / ¿cuánto cuestan…?
 
+## Урок 17 · A1-3 · Время и дни недели
+
+**Слова (26):** la hora — час · el reloj — часы · el minuto — минута · en punto — ровно (о времени) · y cuarto — с четвертью (о времени) · y media — с половиной (о времени) · menos cuarto — без четверти · el horario — расписание, часы работы · la cita — встреча по договорённости · el mediodía — полдень · la medianoche — полночь · la mañana — утро · la tarde — вторая половина дня, вечер · la noche — вечер, ночь · el calendario — календарь · la semana — неделя · el lunes — понедельник · el martes — вторник · el miércoles — среда · el jueves — четверг · el viernes — пятница · el sábado — суббота · el domingo — воскресенье · entre semana — в будни · el fin de semana — выходные · ¡hasta mañana! — до завтра!
+
+**Грамматика:** время на часах — es la una, son las dos · минуты после часа с y и до следующего часа с menos · время события — a la una, a las dos · части дня — por la mañana и a las ocho de la mañana · дни недели — hoy es lunes, el lunes, los lunes
+
 ## Алфавитный указатель
 
 | es | ru | pos | урок |
 |---|---|---|---|
+| ¡hasta mañana! | до завтра! | phrase | 17 |
 | ¡vamos! | пошли!, давай! | interj | 6 |
 | ¿cómo estás? | как ты?, как дела? | phrase | 12 |
 | ¿cómo te llamas? | как тебя зовут? | phrase | 1 |
@@ -142,6 +149,7 @@
 | buenas tardes | добрый день, добрый вечер | phrase | 1 |
 | buenos días | доброе утро, добрый день | phrase | 1 |
 | el café | кофе | noun | 10 |
+| el calendario | календарь | noun | 17 |
 | la calle | улица | noun | 12 |
 | la cama | кровать | noun | 8 |
 | caminar | ходить пешком | verb | 6 |
@@ -162,6 +170,7 @@
 | ciento | сто в составных числах | num | 16 |
 | cinco | пять | num | 13 |
 | cincuenta | пятьдесят | num | 16 |
+| la cita | встреча по договорённости | noun | 17 |
 | claro | конечно | interj | 6 |
 | la clase | занятие, урок | noun | 8 |
 | el coche | машина | noun | 8 |
@@ -197,6 +206,7 @@
 | difícil | трудный | adj | 9 |
 | el dinero | деньги | noun | 8 |
 | doce | двенадцать | num | 13 |
+| el domingo | воскресенье | noun | 17 |
 | dónde | где | adv | 11 |
 | dormir | спать | verb | 3 |
 | dos | два | num | 13 |
@@ -207,9 +217,11 @@
 | ellas | они (о женщинах) | pron | 5 |
 | ellos | они | pron | 5 |
 | en | в, на (где?) | prep | 10 |
+| en punto | ровно (о времени) | phrase | 17 |
 | enfermo | больной | adj | 12 |
 | enseñar | преподавать, учить кого-то | verb | 2 |
 | entrar | входить | verb | 6 |
+| entre semana | в будни | phrase | 17 |
 | escribir | писать | verb | 10 |
 | escuchar | слушать | verb | 3 |
 | España | Испания | noun | 9 |
@@ -222,6 +234,7 @@
 | fácil | лёгкий | adj | 9 |
 | la familia | семья | noun | 13 |
 | fatal | ужасно, очень плохо | adv | 12 |
+| el fin de semana | выходные | noun | 17 |
 | la flor | цветок | noun | 8 |
 | el francés | французский язык | noun | 2 |
 | ganar | зарабатывать, выигрывать | verb | 6 |
@@ -238,6 +251,8 @@
 | la hija | дочь | noun | 13 |
 | el hijo | сын; мн. дети | noun | 13 |
 | hola | привет | interj | 1 |
+| la hora | час | noun | 17 |
+| el horario | расписание, часы работы | noun | 17 |
 | el hospital | больница | noun | 12 |
 | hoy | сегодня | adv | 3 |
 | el idioma | язык | noun | 11 |
@@ -247,6 +262,7 @@
 | ir | идти, ехать | verb | 6 |
 | ir de compras | ходить за покупками | phrase | 6 |
 | el italiano | итальянский язык | noun | 5 |
+| el jueves | четверг | noun | 17 |
 | juntos | вместе | adj | 5 |
 | le gusta | ему, ей нравится; вам нравится (вежливо) | phrase | 7 |
 | leer | читать | verb | 3 |
@@ -257,21 +273,29 @@
 | llamar | звонить | verb | 6 |
 | llegar | приезжать, приходить | verb | 5 |
 | luego | потом | adv | 4 |
+| el lunes | понедельник | noun | 17 |
 | la madre | мать, мама | noun | 13 |
 | Madrid | Мадрид | noun | 9 |
 | madrugar | рано вставать | verb | 7 |
 | mal | плохо | adv | 7 |
+| la mañana | утро | noun | 17 |
 | mañana | завтра | adv | 4 |
+| el martes | вторник | noun | 17 |
 | más | больше | adv | 3 |
 | más tarde | позже | phrase | 4 |
 | me gusta | мне нравится | phrase | 7 |
 | me llamo | меня зовут | phrase | 1 |
+| la medianoche | полночь | noun | 17 |
 | el médico, la médica | врач | noun | 9 |
+| el mediodía | полдень | noun | 17 |
 | menos | меньше, менее | adv | 15 |
+| menos cuarto | без четверти | phrase | 17 |
 | la mesa | стол | noun | 8 |
 | el metro | метро | noun | 12 |
 | mi | мой, моя | adj | 13 |
+| el miércoles | среда | noun | 17 |
 | mil | тысяча | num | 16 |
+| el minuto | минута | noun | 17 |
 | Moscú | Москва | noun | 9 |
 | mucho | много | adv | 2 |
 | el museo | музей | noun | 12 |
@@ -282,6 +306,7 @@
 | la niña | девочка | noun | 8 |
 | el niño | ребёнок, мальчик | noun | 8 |
 | no | не, нет | adv | 2 |
+| la noche | вечер, ночь | noun | 17 |
 | nos gusta | нам нравится | phrase | 7 |
 | nosotras | мы (о женщинах) | pron | 5 |
 | nosotros | мы | pron | 5 |
@@ -338,13 +363,16 @@
 | recibir | получать | verb | 10 |
 | regresar | возвращаться | verb | 6 |
 | regular | так себе | adv | 12 |
+| el reloj | часы | noun | 17 |
 | la respuesta | ответ | noun | 11 |
 | la revista | журнал | noun | 10 |
 | el rublo | рубль | noun | 16 |
 | Rusia | Россия | noun | 9 |
 | el ruso | русский язык | noun | 2 |
+| el sábado | суббота | noun | 17 |
 | seis | шесть | num | 13 |
 | seiscientos | шестьсот | num | 16 |
+| la semana | неделя | noun | 17 |
 | ser | быть | verb | 9 |
 | sesenta | шестьдесят | num | 16 |
 | setecientos | семьсот | num | 16 |
@@ -358,6 +386,7 @@
 | el supermercado | супермаркет | noun | 12 |
 | también | тоже | adv | 7 |
 | tampoco | тоже не | adv | 7 |
+| la tarde | вторая половина дня, вечер | noun | 17 |
 | tarde | поздно | adv | 4 |
 | te gusta | тебе нравится | phrase | 7 |
 | el teléfono | телефон | noun | 8 |
@@ -395,6 +424,7 @@
 | la ventana | окно | noun | 8 |
 | viajar | путешествовать | verb | 3 |
 | viejo | старый | adj | 9 |
+| el viernes | пятница | noun | 17 |
 | visitar | посещать, побывать | verb | 11 |
 | vivir | жить | verb | 10 |
 | vosotras | вы (нескольким женщинам, на «ты») | pron | 5 |
@@ -402,4 +432,6 @@
 | voy a | я собираюсь, я буду | phrase | 4 |
 | vuestro | ваш (нескольким, на «ты») | adj | 13 |
 | y | и | conj | 2 |
+| y cuarto | с четвертью (о времени) | phrase | 17 |
+| y media | с половиной (о времени) | phrase | 17 |
 | yo | я | pron | 2 |

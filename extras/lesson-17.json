@@ -1,0 +1,265 @@
+{
+  "number": 17,
+  "expressions": [
+    {
+      "es": "A primera hora",
+      "ipa": "a pɾiˈmeɾa ˈoɾa",
+      "ru": "С самого утра, в самом начале рабочего дня",
+      "note": "Точного времени выражение не задаёт. В рабочем разговоре это начало дня по расписанию.",
+      "example": {
+        "es": "¿Cuándo llamas a Ana? — Mañana a primera hora.",
+        "ru": "Когда позвонишь Ане? — Завтра с самого утра."
+      }
+    },
+    {
+      "es": "Sobre las ocho",
+      "ipa": "ˈsobɾe las ˈotʃo",
+      "ru": "Около восьми",
+      "note": "Sobre перед временем означает «примерно». Час можно заменить: sobre las nueve — «около девяти».",
+      "example": {
+        "es": "¿Cuándo regresas a casa? — Sobre las ocho.",
+        "ru": "Когда вернёшься домой? — Около восьми."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "type": "translate",
+      "title": "Переведите на испанский",
+      "tasks": [
+        {
+          "ru": "Мой брат живёт в центре, а я живу в маленькой квартире.",
+          "es": "Mi hermano vive en el centro y yo vivo en un piso pequeño."
+        },
+        {
+          "ru": "Книги стоят сорок один евро.",
+          "es": "Los libros cuestan cuarenta y un euros.",
+          "alternatives": ["Cuestan cuarenta y un euros los libros."]
+        },
+        {
+          "ru": "Сейчас четверть десятого. (9:15)",
+          "es": "Son las nueve y cuarto.",
+          "alternatives": ["Son las nueve y quince.", "Ahora son las nueve y cuarto."]
+        },
+        {
+          "ru": "Во сколько открывается библиотека?",
+          "es": "¿A qué hora abre la biblioteca?"
+        },
+        {
+          "ru": "В пятницу я собираюсь поужинать с Аной в половине девятого. (20:30)",
+          "es": "El viernes voy a cenar con Ana a las ocho y media de la noche.",
+          "alternatives": [
+            "El viernes voy a cenar con Ana a las ocho y media de la tarde.",
+            "Voy a cenar con Ana el viernes a las ocho y media de la noche."
+          ]
+        },
+        {
+          "ru": "По вторникам и четвергам мы работаем в офисе.",
+          "es": "Los martes y los jueves trabajamos en la oficina.",
+          "alternatives": [
+            "Los martes y jueves trabajamos en la oficina.",
+            "Trabajamos en la oficina los martes y los jueves."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Найдите одну ошибку",
+      "tasks": [
+        {
+          "wrong": "¿Dónde hay la oficina de Ana?",
+          "es": "¿Dónde **está** la oficina de Ana?",
+          "ru": "Где находится офис Аны?",
+          "why": "Для известного нам офиса спрашиваем dónde está."
+        },
+        {
+          "wrong": "El ordenador cuesta noventa y uno euros.",
+          "es": "El ordenador cuesta noventa y **un** euros.",
+          "ru": "Компьютер стоит девяносто один евро.",
+          "why": "Перед существительным мужского рода uno сокращается до un."
+        },
+        {
+          "wrong": "Mi casa es más pequeña qué tu casa.",
+          "es": "Mi casa es más pequeña **que** tu casa.",
+          "ru": "Мой дом меньше твоего.",
+          "why": "В сравнении que пишется без знака ударения."
+        },
+        {
+          "wrong": "Son la una y veinte.",
+          "es": "**Es** la una y veinte.",
+          "ru": "Сейчас час двадцать.",
+          "why": "С la una употребляем форму es."
+        },
+        {
+          "wrong": "El museo abre en las once.",
+          "es": "El museo abre **a** las once.",
+          "ru": "Музей открывается в одиннадцать.",
+          "why": "Время события указываем с a."
+        },
+        {
+          "wrong": "Hoy es el viernes y hay clase.",
+          "es": "Hoy es **viernes** y hay clase.",
+          "ru": "Сегодня пятница, и у нас есть занятие.",
+          "why": "Когда называем сегодняшний день недели, артикль после es опускаем."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "A, de или por?",
+      "options": ["a", "de", "por"],
+      "tasks": [
+        {
+          "es": "Estudio español ___ la noche.",
+          "answer": "por",
+          "ru": "Я занимаюсь испанским по вечерам."
+        },
+        {
+          "es": "Mi padre desayuna ___ las seis.",
+          "answer": "a",
+          "ru": "Мой отец завтракает в шесть."
+        },
+        {
+          "es": "La clase termina a las cinco ___ la tarde.",
+          "answer": "de",
+          "ru": "Занятие заканчивается в пять вечера."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "El или los? Смотрите на перевод",
+      "options": ["el", "los"],
+      "tasks": [
+        {
+          "es": "Tengo una cita ___ lunes.",
+          "answer": "el",
+          "ru": "В понедельник у меня встреча."
+        },
+        {
+          "es": "Cenamos juntos ___ viernes.",
+          "answer": "los",
+          "ru": "По пятницам мы ужинаем вместе."
+        },
+        {
+          "es": "¿Trabajáis en casa ___ miércoles?",
+          "answer": "los",
+          "ru": "Вы работаете из дома по средам?"
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "title": "Переведите на русский",
+      "tasks": [
+        {
+          "es": "No me gusta esperar en la calle.",
+          "ru": "Я не люблю ждать на улице."
+        },
+        {
+          "es": "Tu mesa es más bonita que mi mesa.",
+          "ru": "Твой стол красивее моего."
+        },
+        {
+          "es": "¿Queréis una cama más grande o dos camas pequeñas?",
+          "ru": "Вы хотите кровать побольше или две маленькие?"
+        },
+        {
+          "es": "El teléfono cuesta ciento noventa y cinco euros.",
+          "ru": "Телефон стоит сто девяносто пять евро."
+        },
+        {
+          "es": "Son las doce menos cuarto y estoy en casa.",
+          "ru": "Без четверти двенадцать, а я дома."
+        },
+        {
+          "es": "No puedo ir al museo el domingo. Trabajo de nueve a cinco.",
+          "ru": "В воскресенье я не могу пойти в музей. Я работаю с девяти до пяти."
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Квартира, стол и четверть часа",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "es": "Carlos, ¿a qué hora vas a visitar el piso?",
+        "ru": "Карлос, во сколько ты идёшь смотреть квартиру?"
+      },
+      {
+        "speaker": "Carlos",
+        "es": "A la una y cuarto. ¿Vamos juntos?",
+        "ru": "В четверть второго. Пойдём вместе?"
+      },
+      {
+        "speaker": "Ana",
+        "es": "Tengo clase a la una. Termino a las dos.",
+        "ru": "У меня занятие в час. Закончу в два."
+      },
+      {
+        "speaker": "Abuela",
+        "es": "¿Y la mesa? El sábado a las tres estoy en casa.",
+        "ru": "А стол? В субботу в три я буду дома."
+      },
+      {
+        "speaker": "Ana",
+        "es": "¡Carlos, ya es la una!",
+        "ru": "Карлос, уже час!"
+      },
+      {
+        "speaker": "Abuela",
+        "es": "¡Vamos! Yo también quiero visitar el piso.",
+        "ru": "Пойдём! Я тоже хочу посмотреть квартиру."
+      },
+      {
+        "speaker": "Carlos",
+        "es": "¡Mucho mejor! ¿Y después vamos a tu casa?",
+        "ru": "Так намного лучше! А потом пойдём к тебе домой?"
+      }
+    ],
+    "questions": [
+      {
+        "question": "¿A qué hora visita Carlos el piso?",
+        "answer": "A la una y cuarto."
+      },
+      {
+        "question": "¿Con quién va Carlos a visitar el piso?",
+        "answer": "Con la abuela."
+      }
+    ]
+  },
+  "phrases": [
+    {
+      "es": "Son las siete y media. Mi gato quiere desayunar y yo quiero dormir.",
+      "ru": "Половина восьмого. Мой кот хочет завтракать, а я хочу спать."
+    },
+    {
+      "es": "Los lunes trabajo. Los domingos trabajo en la cocina.",
+      "ru": "По понедельникам я работаю. По воскресеньям тоже работаю, только на кухне."
+    },
+    {
+      "es": "¿A las nueve en punto? ¡Necesito café!",
+      "ru": "Ровно в девять? Мне нужен кофе!"
+    },
+    {
+      "es": "A medianoche no quiero estudiar. Quiero comer.",
+      "ru": "В полночь мне не хочется заниматься. Хочется есть."
+    }
+  ],
+  "culture": {
+    "kind": "fact",
+    "title": "На Канарах на час меньше",
+    "text": "Когда в Мадриде восемь вечера, на Канарских островах семь. Разница в один час сохраняется и зимой, и летом. Перед звонком на острова удобно уточнить, по чьему времени вы договорились."
+  },
+  "yourTurn": {
+    "task": "Позовите друга в музей. Напишите, в какой день вы обычно заняты, предложите день встречи, назовите точное время и место и уточните, удобно ли другу.",
+    "template": ["Los… trabajo…", "¿Vamos… el…?", "¿Puedes estar… a las…?"],
+    "model": [
+      { "es": "Los miércoles trabajo por la tarde.", "ru": "По средам я работаю после обеда." },
+      { "es": "¿Vamos al museo el jueves?", "ru": "Пойдём в музей в четверг?" },
+      { "es": "¿Puedes estar en la plaza a las seis y cuarto?", "ru": "Сможешь быть на площади в четверть седьмого?" }
+    ]
+  }
+}

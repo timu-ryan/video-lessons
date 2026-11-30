@@ -223,7 +223,7 @@ function renderYourTurn(extra: ExtraSource): string {
   const model = yourTurn.model
     .map((p) => `<li><span class="es">${marked(p.es)}</span> — <span class="ru">${marked(p.ru)}</span></li>`)
     .join('')
-  return `<section><div class="block"><h2>Ваш ход</h2>
+  return `<section class="your-turn"><div class="block"><h2>Ваш ход</h2>
 <p>${escape(yourTurn.task)}</p>${template}<div class="lines">${lines}</div></div>
 <div class="block model"><h3>Образец — загляните, когда напишете своё</h3><ul>${model}</ul></div></section>`
 }
@@ -270,6 +270,7 @@ col.c-task { width: 50%; } col.c-phrase { width: 58%; }
 .culture p { margin: 0 0 1.5mm; }
 .culture .quote .es { font-size: 13pt; }
 .culture .text { margin: 0; }
+.your-turn { break-inside: avoid; }
 .lines div { height: 9mm; border-bottom: 1px solid var(--rule); }
 .answers { break-before: page; }
 .answers h2 { margin-top: 0; }
