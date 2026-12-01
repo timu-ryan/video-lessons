@@ -1019,5 +1019,89 @@
         "«В следующей части научимся передавать точные слова, говорить об умениях и спрашивать, кто с кем знаком. ¡Hasta luego!»"
       ]
     }
-  ]
+  ],
+  "summary": {
+    "phrases": [
+      {
+        "es": "**Hago** una pregunta.",
+        "ru": "Я задаю вопрос.",
+        "ipa": "ˈago ˈuna pɾeˈgunta"
+      },
+      {
+        "es": "Hoy **hago** la compra.",
+        "ru": "Сегодня я покупаю продукты.",
+        "ipa": "ˈoj ˈago la ˈkompɾa"
+      },
+      {
+        "es": "¿Qué **haces** hoy?",
+        "ru": "Что ты делаешь сегодня?",
+        "ipa": "ˈke ˈaθes ˈoj"
+      },
+      {
+        "es": "**Salgo** con amigos.",
+        "ru": "Иду гулять с друзьями.",
+        "ipa": "ˈsalgo kon aˈmigos"
+      },
+      {
+        "es": "Pongo la **llave** en la mesa.",
+        "ru": "Я кладу ключ на стол.",
+        "ipa": "ˈpongo la ˈjabe en la ˈmesa"
+      },
+      {
+        "es": "¿Traes el **móvil**?",
+        "ru": "Ты принесёшь мобильный телефон?",
+        "ipa": "ˈtɾa.es el ˈmobil"
+      },
+      {
+        "es": "Los martes **vengo** por la tarde.",
+        "ru": "По вторникам я прихожу после обеда.",
+        "ipa": "los ˈmaɾtes ˈbengo poɾ la ˈtaɾde"
+      },
+      {
+        "es": "¿**Vienes** a casa a las ocho?",
+        "ru": "Ты придёшь домой в восемь?",
+        "ipa": "ˈbjenes a ˈkasa a las ˈotʃo"
+      }
+    ],
+    "rule": "Для «я» запомните формы **hago, salgo, pongo, traigo, vengo**. У **venir** в **vienes, viene, vienen** появляется **ie**, а в **venimos, venís** остаётся **e**.",
+    "mistake": {
+      "wrong": {
+        "es": "**Vieno** los lunes."
+      },
+      "right": {
+        "es": "**Vengo** los lunes.",
+        "ru": "Я прихожу по понедельникам."
+      }
+    },
+    "practice": [
+      {
+        "ru": "Я покупаю продукты по субботам.",
+        "es": "Hago la compra los sábados.",
+        "alternatives": [
+          "Los sábados hago la compra."
+        ]
+      },
+      {
+        "ru": "Мне нужно принести мобильный телефон.",
+        "es": "Tengo que traer el móvil.",
+        "alternatives": [
+          "Necesito traer el móvil."
+        ]
+      },
+      {
+        "ru": "Мы выходим из офиса в два.",
+        "es": "Salimos de la oficina a las dos.",
+        "alternatives": [
+          "A las dos salimos de la oficina."
+        ]
+      },
+      {
+        "ru": "Почему ты приходишь поздно? — Потому что я работаю.",
+        "es": "¿Por qué vienes tarde? — Porque trabajo.",
+        "alternatives": [
+          "¿Por qué llegas tarde? — Porque trabajo."
+        ]
+      }
+    ]
+  }
 }
