@@ -1,0 +1,124 @@
+{
+  "number": 18,
+  "expressions": [
+    {
+      "es": "¡Ya salgo!",
+      "ipa": "ˈja ˈsalgo",
+      "ru": "Уже выхожу!",
+      "note": "Так можно ответить тому, кто ждёт вас у двери или звонит узнать, когда вы выйдете.",
+      "example": { "es": "Carlos, estoy en la calle. — ¡Ya salgo!", "ru": "Карлос, я на улице. — Уже выхожу!" }
+    },
+    {
+      "es": "Me viene bien.",
+      "ipa": "me ˈbjene ˈbjen",
+      "ru": "Мне подходит. Мне удобно.",
+      "note": "Так отвечают на предложение о времени или дне встречи. Чтобы спросить собеседника, скажите ¿Te viene bien…?",
+      "example": { "es": "¿El sábado a las seis? — Sí, me viene bien.", "ru": "В субботу в шесть? — Да, мне удобно." }
+    },
+    {
+      "es": "¡Hecho!",
+      "ipa": "ˈetʃo",
+      "ru": "Договорились!",
+      "note": "Короткий ответ, когда вы согласны на предложенный план. Hecho — причастие от hacer, подробно — в уроке 34 (A1, урок 20).",
+      "example": { "es": "¿Vamos a la plaza mañana? — ¡Hecho!", "ru": "Пойдём завтра на площадь? — Договорились!" }
+    }
+  ],
+  "exercises": [
+    {
+      "type": "translate",
+      "title": "Переведите на испанский",
+      "tasks": [
+        { "ru": "Мне нужен стул подешевле.", "es": "Necesito una silla más barata." },
+        { "ru": "Часы стоят девяносто один евро.", "es": "El reloj cuesta noventa y un euros.", "hint": "одни часы" },
+        { "ru": "Я приношу хлеб, а ты приносишь кофе.", "es": "Traigo el pan y tú traes el café.", "alternatives": ["Yo traigo el pan y tú traes el café.", "Yo traigo el pan y tú el café."] },
+        { "ru": "Что ты делаешь по средам после обеда?", "es": "¿Qué haces los miércoles por la tarde?" },
+        { "ru": "В четверг я выхожу из офиса в половине седьмого.", "es": "El jueves salgo de la oficina a las seis y media.", "alternatives": ["Salgo de la oficina el jueves a las seis y media."] },
+        { "ru": "В субботу вы будете фотографировать в музее или на площади?", "es": "¿El sábado hacéis fotos en el museo o en la plaza?", "hint": "к нескольким друзьям, используйте настоящее время", "alternatives": ["¿Hacéis fotos en el museo o en la plaza el sábado?"] }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Исправьте одну ошибку",
+      "tasks": [
+        { "wrong": "Yo pono las llaves en el bolso.", "es": "Yo **pongo** las llaves en el bolso.", "ru": "Я кладу ключи в сумку.", "why": "У poner форма «я» — pongo." },
+        { "wrong": "¿Quién vene a comer mañana?", "es": "¿Quién **viene** a comer mañana?", "ru": "Кто завтра придёт поесть?", "why": "В форме для él / ella у venir появляется ie." },
+        { "wrong": "Mi cama es más barato que tu móvil.", "es": "Mi cama es más **barata** que tu móvil.", "ru": "Моя кровать дешевле твоего телефона.", "why": "Cama — женского рода, поэтому barata." },
+        { "wrong": "El móvil cuesta sesenta y uno euros.", "es": "El móvil cuesta sesenta y **un** euros.", "ru": "Телефон стоит шестьдесят один евро.", "why": "Перед существительным мужского рода uno сокращается до un." },
+        { "wrong": "Hago la compra y después salo de paseo.", "es": "Hago la compra y después **salgo** de paseo.", "ru": "Я покупаю продукты, а потом иду на прогулку.", "why": "У salir форма «я» — salgo." }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Выберите форму venir",
+      "options": ["vengo", "viene", "venís"],
+      "tasks": [
+        { "es": "Yo ___ a tu casa los jueves.", "answer": "vengo", "ru": "Я прихожу к тебе домой по четвергам." },
+        { "es": "Mi hermana ___ a la plaza en metro.", "answer": "viene", "ru": "Моя сестра приедет на площадь на метро." },
+        { "es": "¿Vosotros ___ a la oficina a las nueve o a las diez?", "answer": "venís", "ru": "Вы придёте в офис в девять или в десять?" }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "В какое время? Вставьте предлог и артикль",
+      "options": ["a la", "a las"],
+      "tasks": [
+        { "es": "El bar abre ___ una y media.", "answer": "a la", "ru": "Бар открывается в половине второго." },
+        { "es": "La clase de español termina ___ siete en punto.", "answer": "a las", "ru": "Занятие по испанскому заканчивается ровно в семь." },
+        { "es": "El domingo vamos a la biblioteca ___ una menos cuarto.", "answer": "a la", "ru": "В воскресенье мы идём в библиотеку без четверти час." }
+      ]
+    },
+    {
+      "type": "read",
+      "title": "Переведите на русский",
+      "tasks": [
+        { "es": "El sábado el museo abre a las diez y cuarto.", "ru": "В субботу музей открывается в четверть одиннадцатого." },
+        { "es": "El piso está en el centro y cuesta seiscientos ochenta euros, pero es muy pequeño.", "ru": "Квартира в центре и стоит шестьсот восемьдесят евро, но она очень маленькая." },
+        { "es": "¿Ponéis los libros aquí o en la mesa de la cocina?", "ru": "Вы кладёте книги сюда или на кухонный стол?" },
+        { "es": "El sábado Ana y sus amigos salen de paseo después de comer.", "ru": "В субботу Ана и её друзья идут гулять после обеда." },
+        { "es": "Hoy hacemos la compra por la mañana y por la tarde vienen mis padres a casa.", "ru": "Сегодня утром мы покупаем продукты, а после обеда ко мне домой придут мои родители." }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Стол с котом",
+    "lines": [
+      { "speaker": "Abuela", "es": "¿Qué tal el piso, Carlos?", "ru": "Ну как квартира, Карлос?" },
+      { "speaker": "Carlos", "es": "Es pequeño, pero la cocina es grande. Traigo fotos.", "ru": "Маленькая, зато кухня большая. У меня с собой фотографии." },
+      { "speaker": "Ana", "es": "Aquí está la cocina. Tu mesa es pequeña y hay sitio.", "ru": "Вот кухня. Стол у тебя маленький, место найдётся." },
+      { "speaker": "Abuela", "es": "Pongo la mesa cerca de la ventana. ¿Hacemos la foto aquí?", "ru": "Поставлю стол у окна. Здесь и сфотографируем?" },
+      { "speaker": "Ana", "es": "¡Espera! El gato está en la mesa.", "ru": "Подожди! На столе кот." },
+      { "speaker": "Carlos", "es": "¡Qué bien! Hago una foto de la mesa y otra foto con el gato.", "ru": "Отлично! Сделаю один снимок стола, а другой с котом." },
+      { "speaker": "Abuela", "es": "Claro. Y después limpias la mesa, ¿no?", "ru": "Конечно. А потом ты отмоешь стол, правда?" }
+    ],
+    "glossary": [{ "es": "el sitio", "ru": "место" }],
+    "questions": [
+      { "question": "¿Qué trae Carlos?", "answer": "Trae fotos de la cocina." },
+      { "question": "¿Dónde pone la abuela la mesa?", "answer": "Cerca de la ventana." },
+      { "question": "¿Qué tiene que limpiar Carlos después?", "answer": "Tiene que limpiar la mesa." }
+    ]
+  },
+  "phrases": [
+    { "es": "Salgo de casa a las ocho. A las ocho menos cinco estoy en la cama.", "ru": "Я выхожу из дома в восемь. Без пяти восемь я в кровати." },
+    { "es": "Pongo las llaves aquí. ¿Y dónde está mi móvil?", "ru": "Ключи кладу сюда. А где мой телефон?" },
+    { "es": "¿Vienes a cenar o vienes solo a hacer fotos?", "ru": "Ты придёшь ужинать или только фотографировать?" },
+    { "es": "Hoy traigo el café. Hacer la cena es más difícil.", "ru": "Сегодня я приношу кофе. Приготовить ужин сложнее." }
+  ],
+  "culture": {
+    "kind": "refrán",
+    "title": "Не откладывай на завтра",
+    "es": "No dejes para mañana lo que puedas hacer hoy.",
+    "ipa": "no ˈdexes paɾa maˈɲana lo ke ˈpwedas aˈθeɾ ˈoj",
+    "ru": "Не откладывай на завтра то, что можешь сделать сегодня.",
+    "text": "Так напоминают о делах, которые уже пора сделать. Например, если вы третий день собираетесь за продуктами, а холодильник всё ещё пуст, эта пословица может прозвучать как шутливый упрёк."
+  },
+  "yourTurn": {
+    "task": "Представьте, что зовёте друзей поужинать. Спросите, кто придёт и во сколько они могут выйти из дома. Скажите, что вы будете делать перед встречей и что принесёте.",
+    "template": ["¿Quién viene a…?", "¿A qué hora podéis salir…?", "Por la tarde hago…", "Yo traigo…"],
+    "model": [
+      { "es": "¿Quién viene a cenar el viernes?", "ru": "Кто придёт ужинать в пятницу?" },
+      { "es": "¿A qué hora podéis salir de casa?", "ru": "Во сколько вы можете выйти из дома?" },
+      { "es": "Por la tarde hago la compra.", "ru": "После обеда я покупаю продукты." },
+      { "es": "Yo traigo pan y pescado.", "ru": "Я принесу хлеб и рыбу." }
+    ]
+  }
+}
