@@ -406,7 +406,7 @@ tanto como, mejor / peor / mayor / menor и превосходную степе�
 | Я знаком с Аной. | **Conozco a** Ana. |
 | Я умею готовить. | **Sé** cocinar. |
 
-**Словарь.** 6 слов и выражений.
+**Словарь.** 7 слов и выражений.
 
 ### Урок 5. Глаголы с чередованием
 
@@ -464,7 +464,7 @@ tanto como, mejor / peor / mayor / menor и превосходную степе�
 
 ### Урок 8. Частотность и отрицательные слова
 
-**Изучаем.** siempre, normalmente, a menudo, a veces, casi nunca, nunca. nada и nadie. Двойное отрицание, как в русском «никто не пришёл».
+**Изучаем.** Наречия частоты: повторяем siempre из урока 4.2, добавляем normalmente, a menudo, a veces, casi nunca, nunca. Nada и nadie. Двойное отрицание, как в русском «никто не пришёл».
 
 **Конструкции.** `no + глагол + nada / nadie / nunca` · `nunca + глагол`
 

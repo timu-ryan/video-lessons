@@ -10,6 +10,7 @@ speakers:
 newVocabulary:
   - decir — говорить, сказать (verb)
   - la verdad — правда (noun)
+  - siempre — всегда (adv)
   - el mensaje — сообщение (noun)
   - saber — знать, уметь (verb)
   - conocer — быть знакомым, знать (verb)
@@ -34,10 +35,10 @@ hint: Передаём точные слова
 
 ## table: Сочетания с decir
 - decir «hola» — сказать «привет» || **Digo** «hola». — Я говорю «привет».
-- decir la verdad — говорить правду || **Digo** la verdad. — Я говорю правду.
+- decir la verdad — говорить правду || **Siempre** digo la verdad. — Я всегда говорю правду.
 - Quiero **decir** la verdad. — Я хочу сказать правду.
 > «Decir — говорить, сказать. Decir «hola» — сказать «привет». 🔊 Для «я» говорим Digo «hola». 🔊»
-> «Decir la verdad — говорить правду. 🔊 Ударение в verdad на последнем слоге. Digo la verdad. 🔊»
+> «Decir la verdad — говорить правду. 🔊 Ударение в verdad на последнем слоге. Siempre — всегда. Siempre digo la verdad. 🔊»
 > «Quiero decir la verdad — я хочу сказать правду. 🔊 После quiero ставим decir, как в первой строке.»
 > «Если знаете английский: в Digo «hola» подходит say, а в Hablo español — speak. 🔊 В одном случае приводим слова, в другом называем язык.»
 
@@ -65,8 +66,10 @@ hint: Передаём точные слова
 ## table: Читаем сообщение
 - Leo un **mensaje**. — Я читаю сообщение.
 - ¿Qué dice el **mensaje**? — Что сказано в сообщении?
+- El **mensaje** dice: «A las ocho». — В сообщении написано «В восемь».
 > «El mensaje — сообщение. В mensaje букву j читаем примерно как русское х. Leo un mensaje. 🔊»
 > «¿Qué dice el mensaje? 🔊 Буквально «Что говорит сообщение?». Так можно спросить, что в нём написано.»
+> «El mensaje dice: «A las ocho». 🔊 В сообщении так могут ответить на вопрос о времени встречи.»
 
 ## section: Что знаешь и с кем знаком
 hint: Факты, умения и знакомство
@@ -81,12 +84,12 @@ text: Saber передаёт знание, а с инфинитивом гово
 > «Sé la respuesta. Sé nadar. 🔊 В первом случае вы знаете ответ, во втором умеете плавать. После sé для умения ставим инфинитив.»
 
 ## table: Начинаем с sé
-- saber cocinar — уметь готовить || **Sé** cocinar. — Я умею готовить.
-- saber dónde está — знать, где это || **No sé** dónde está. — Я не знаю, где это.
+- saber — **Sé** cocinar. — Я умею готовить.
+- **No sé** dónde está. — Я не знаю, где это.
 - **Sé** dónde está el museo. — Я знаю, где музей.
-> «Saber cocinar — уметь готовить. 🔊 Для «я» говорим Sé cocinar. 🔊 В уроке 3 было No puedo cocinar — «Я не могу готовить». С sé речь о навыке.»
-> «Saber dónde está — знать, где это. 🔊 No sé dónde está. 🔊 Внутри фразы пишем dónde со знаком ударения.»
-> «Если называем место, оно идёт после está. Sé dónde está el museo — я знаю, где музей. 🔊»
+> «Начнём с одной формы — sé. Sé cocinar — я умею готовить. 🔊 Так можно сказать о том, что вы научились делать.»
+> «No sé dónde está — я не знаю, где это. 🔊 Вопрос о месте теперь внутри фразы. На dónde остаётся знак ударения.»
+> «Можно назвать конкретное место. Sé dónde está el museo — я знаю, где музей. 🔊»
 > «Если знаете английский: sé cocinar — это I know how to cook. По-испански после sé сразу ставим cocinar.»
 
 ## conjugation: saber — знать, уметь
@@ -158,7 +161,10 @@ right: conocer: знакомство
 left [wrong]: так не говорят
 right [right]: так говорят
 - Conozco Ana. || Conozco **a** Ana. — Я знаком с Аной.
+- ¿Conoces mi hermano? || ¿Conoces **a** mi hermano? — Ты знаком с моим братом?
+- No conocen mis amigos. || No conocen **a** mis amigos. — Они не знакомы с моими друзьями.
 > «По-русски говорим «знаю Ану» без предлога, поэтому a легко пропустить. В испанской фразе оно нужно: conozco a Ana. 🔊»
+> «И в вопросе, и с несколькими знакомыми сохраняем a. ¿Conoces a mi hermano? No conocen a mis amigos. 🔊»
 
 ## section: Практика
 hint: Фраза по-русски → пауза → скажите вслух по-испански
@@ -194,7 +200,7 @@ hint: Фраза по-русски → пауза → скажите вслух 
 - Я говорю по-испански, но не знаю ответа. → Hablo español, pero no sé la respuesta.
 - У меня есть адрес, но я не знаю район. → Tengo la dirección, pero no conozco el barrio.
 - Я не знаю, во сколько встреча. → No sé a qué hora es la cita.
-- Я умею готовить, но сегодня не могу. → Sé cocinar, pero hoy no puedo.
+- Я умею готовить, но не люблю это делать. → Sé cocinar, pero no me gusta. | Sé cocinar, pero no me gusta cocinar.
 - Который час? — Сейчас половина первого. → ¿Qué hora es? — Son las doce y media.
 - У тебя занятие в четверть второго? — Нет, в половине второго. → ¿Tienes clase a la una y cuarto? — No, a la una y media.
 - Ты знаешь, где библиотека? — Да, она рядом. → ¿Sabes dónde está la biblioteca? — Sí, está cerca.

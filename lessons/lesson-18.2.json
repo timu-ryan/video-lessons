@@ -18,6 +18,11 @@
       "pos": "noun"
     },
     {
+      "es": "siempre",
+      "ru": "всегда",
+      "pos": "adv"
+    },
+    {
       "es": "el mensaje",
       "ru": "сообщение",
       "pos": "noun"
@@ -98,9 +103,9 @@
           }
         },
         {
-          "es": "**Digo** la verdad.",
-          "ru": "Я говорю правду.",
-          "ipa": "ˈdigo la beɾˈdad",
+          "es": "**Siempre** digo la verdad.",
+          "ru": "Я всегда говорю правду.",
+          "ipa": "ˈsjempɾe ˈdigo la beɾˈdad",
           "expression": {
             "es": "decir la verdad",
             "ru": "говорить правду",
@@ -115,7 +120,7 @@
       ],
       "notes": [
         "«Decir — говорить, сказать. Decir «hola» — сказать «привет». 🔊 Для «я» говорим Digo «hola». 🔊»",
-        "«Decir la verdad — говорить правду. 🔊 Ударение в verdad на последнем слоге. Digo la verdad. 🔊»",
+        "«Decir la verdad — говорить правду. 🔊 Ударение в verdad на последнем слоге. Siempre — всегда. Siempre digo la verdad. 🔊»",
         "«Quiero decir la verdad — я хочу сказать правду. 🔊 После quiero ставим decir, как в первой строке.»",
         "«Если знаете английский: в Digo «hola» подходит say, а в Hablo español — speak. 🔊 В одном случае приводим слова, в другом называем язык.»"
       ]
@@ -217,11 +222,17 @@
           "es": "¿Qué dice el **mensaje**?",
           "ru": "Что сказано в сообщении?",
           "ipa": "ˈke ˈdiθe el menˈsaxe"
+        },
+        {
+          "es": "El **mensaje** dice: «A las ocho».",
+          "ru": "В сообщении написано «В восемь».",
+          "ipa": "el menˈsaxe ˈdiθe a las ˈotʃo"
         }
       ],
       "notes": [
         "«El mensaje — сообщение. В mensaje букву j читаем примерно как русское х. Leo un mensaje. 🔊»",
-        "«¿Qué dice el mensaje? 🔊 Буквально «Что говорит сообщение?». Так можно спросить, что в нём написано.»"
+        "«¿Qué dice el mensaje? 🔊 Буквально «Что говорит сообщение?». Так можно спросить, что в нём написано.»",
+        "«El mensaje dice: «A las ocho». 🔊 В сообщении так могут ответить на вопрос о времени встречи.»"
       ]
     },
     {
@@ -261,24 +272,14 @@
       "title": "Начинаем с sé",
       "rows": [
         {
-          "es": "**Sé** cocinar.",
+          "es": "saber — **Sé** cocinar.",
           "ru": "Я умею готовить.",
-          "ipa": "ˈse koθiˈnaɾ",
-          "expression": {
-            "es": "saber cocinar",
-            "ru": "уметь готовить",
-            "ipa": "saˈbeɾ koθiˈnaɾ"
-          }
+          "ipa": "saˈbeɾ · ˈse koθiˈnaɾ"
         },
         {
           "es": "**No sé** dónde está.",
           "ru": "Я не знаю, где это.",
-          "ipa": "no ˈse ˈdonde esˈta",
-          "expression": {
-            "es": "saber dónde está",
-            "ru": "знать, где это",
-            "ipa": "saˈbeɾ ˈdonde esˈta"
-          }
+          "ipa": "no ˈse ˈdonde esˈta"
         },
         {
           "es": "**Sé** dónde está el museo.",
@@ -287,9 +288,9 @@
         }
       ],
       "notes": [
-        "«Saber cocinar — уметь готовить. 🔊 Для «я» говорим Sé cocinar. 🔊 В уроке 3 было No puedo cocinar — «Я не могу готовить». С sé речь о навыке.»",
-        "«Saber dónde está — знать, где это. 🔊 No sé dónde está. 🔊 Внутри фразы пишем dónde со знаком ударения.»",
-        "«Если называем место, оно идёт после está. Sé dónde está el museo — я знаю, где музей. 🔊»",
+        "«Начнём с одной формы — sé. Sé cocinar — я умею готовить. 🔊 Так можно сказать о том, что вы научились делать.»",
+        "«No sé dónde está — я не знаю, где это. 🔊 Вопрос о месте теперь внутри фразы. На dónde остаётся знак ударения.»",
+        "«Можно назвать конкретное место. Sé dónde está el museo — я знаю, где музей. 🔊»",
         "«Если знаете английский: sé cocinar — это I know how to cook. По-испански после sé сразу ставим cocinar.»"
       ]
     },
@@ -551,6 +552,12 @@
         "items": [
           {
             "es": "Conozco Ana."
+          },
+          {
+            "es": "¿Conoces mi hermano?"
+          },
+          {
+            "es": "No conocen mis amigos."
           }
         ]
       },
@@ -561,11 +568,20 @@
           {
             "es": "Conozco **a** Ana.",
             "ru": "Я знаком с Аной."
+          },
+          {
+            "es": "¿Conoces **a** mi hermano?",
+            "ru": "Ты знаком с моим братом?"
+          },
+          {
+            "es": "No conocen **a** mis amigos.",
+            "ru": "Они не знакомы с моими друзьями."
           }
         ]
       },
       "notes": [
-        "«По-русски говорим «знаю Ану» без предлога, поэтому a легко пропустить. В испанской фразе оно нужно: conozco a Ana. 🔊»"
+        "«По-русски говорим «знаю Ану» без предлога, поэтому a легко пропустить. В испанской фразе оно нужно: conozco a Ana. 🔊»",
+        "«И в вопросе, и с несколькими знакомыми сохраняем a. ¿Conoces a mi hermano? No conocen a mis amigos. 🔊»"
       ]
     },
     {
@@ -785,8 +801,11 @@
       "type": "practice",
       "group": "Всё вместе",
       "phrase": {
-        "ru": "Я умею готовить, но сегодня не могу.",
-        "es": "Sé cocinar, pero hoy no puedo."
+        "ru": "Я умею готовить, но не люблю это делать.",
+        "es": "Sé cocinar, pero no me gusta.",
+        "alternatives": [
+          "Sé cocinar, pero no me gusta cocinar."
+        ]
       }
     },
     {
