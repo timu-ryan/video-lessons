@@ -67,6 +67,84 @@
       "name": "Всё вместе"
     }
   ],
+  "summary": {
+    "phrases": [
+      {
+        "es": "**Digo** «hola».",
+        "ru": "Я говорю «привет».",
+        "ipa": "ˈdigo ˈola"
+      },
+      {
+        "es": "**Siempre** digo la verdad.",
+        "ru": "Я всегда говорю правду.",
+        "ipa": "ˈsjempɾe ˈdigo la beɾˈdad"
+      },
+      {
+        "es": "¿Qué dice el **mensaje**?",
+        "ru": "Что сказано в сообщении?",
+        "ipa": "ˈke ˈdiθe el menˈsaxe"
+      },
+      {
+        "es": "**Sé** cocinar.",
+        "ru": "Я умею готовить.",
+        "ipa": "ˈse koθiˈnaɾ"
+      },
+      {
+        "es": "**No sé** dónde está.",
+        "ru": "Я не знаю, где это.",
+        "ipa": "no ˈse ˈdonde esˈta"
+      },
+      {
+        "es": "¿**Sabes** dónde está el piso?",
+        "ru": "Ты знаешь, где квартира?",
+        "ipa": "ˈsabes ˈdonde esˈta el ˈpiso"
+      },
+      {
+        "es": "**Conozco a** Ana.",
+        "ru": "Я знаком с Аной.",
+        "ipa": "koˈnoθko a ˈana"
+      },
+      {
+        "es": "**Conozco** el **barrio**.",
+        "ru": "Я знаю этот район.",
+        "ipa": "koˈnoθko el ˈbarjo"
+      }
+    ],
+    "rule": "Формы «я» — **digo, sé, conozco**. С **decir** передаём слова, с **saber** говорим о фактах и умениях (**sé** + инфинитив). С **conocer** ставим **a** перед конкретным человеком.",
+    "mistake": {
+      "wrong": {
+        "es": "Conozco Ana."
+      },
+      "right": {
+        "es": "Conozco **a** Ana.",
+        "ru": "Я знаком с Аной."
+      }
+    },
+    "practice": [
+      {
+        "ru": "Мне нужно сказать правду.",
+        "es": "Tengo que decir la verdad.",
+        "alternatives": [
+          "Necesito decir la verdad."
+        ]
+      },
+      {
+        "ru": "Я говорю по-испански, но не знаю ответа.",
+        "es": "Hablo español, pero no sé la respuesta."
+      },
+      {
+        "ru": "У меня есть адрес, но я не знаю район.",
+        "es": "Tengo la dirección, pero no conozco el barrio."
+      },
+      {
+        "ru": "Я умею готовить, но не люблю это делать.",
+        "es": "Sé cocinar, pero no me gusta.",
+        "alternatives": [
+          "Sé cocinar, pero no me gusta cocinar."
+        ]
+      }
+    ]
+  },
   "slides": [
     {
       "type": "title",

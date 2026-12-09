@@ -460,8 +460,12 @@ function practiceRange(practice: LessonSource, all: LessonSource[]): string {
   const previous = all
     .filter((other) => other.level === practice.level && other.number < practice.number)
     .at(-1)?.afterLesson
-  const first = previous !== undefined ? previous + 1 : (LEVEL_RANGES[practice.level]?.first ?? last)
-  return first === last ? `урок ${last}` : `уроки ${first}–${last}`
+  const levelStart = LEVEL_RANGES[practice.level]?.first
+  const first = previous !== undefined ? previous + 1 : (levelStart ?? last)
+  const offset = (levelStart ?? 1) - 1
+  const firstInLevel = first - offset
+  const lastInLevel = last - offset
+  return firstInLevel === lastInLevel ? `урок ${lastInLevel}` : `уроки ${firstInLevel}–${lastInLevel}`
 }
 
 function renderPracticeHandout(practice: LessonSource, all: LessonSource[]): string {

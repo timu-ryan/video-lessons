@@ -90,11 +90,13 @@ export function renderCompare(title: string, left: CompareSideSource, right: Com
 <div class="compare">${side(left)}${side(right)}</div></div>`
 }
 
-/** Урок — по номеру внутри уровня; после A0 указываем уровень. У практики своя нумерация. */
-export const lessonLabel = (lesson: LessonSource): string =>
-  lesson.kind === 'practice'
-    ? `Практика ${lesson.number}`
-    : `Урок ${numberWithPart(lesson.planLesson, lesson.part)}${lesson.level === 'A0' ? '' : ` (${lesson.level})`}`
+/** Урок и практика — по номеру внутри уровня; после A0 указываем уровень. */
+export function lessonLabel(lesson: LessonSource): string {
+  const kind = lesson.kind === 'practice' ? 'Практика' : 'Урок'
+  const number = numberWithPart(lesson.planLesson, lesson.part)
+  const level = lesson.level === 'A0' ? '' : ` (${lesson.level})`
+  return `${kind} ${number}${level}`
+}
 
 /** Шапка первой страницы: курс, «Урок N. Тема», строка под заголовком. */
 export const renderHeader = (lesson: LessonSource, meta: string): string =>

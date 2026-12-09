@@ -1,0 +1,120 @@
+{
+  "number": 18,
+  "expressions": [
+    {
+      "es": "¿Qué quiere decir…?",
+      "ipa": "ˈke ˈkjeɾe deˈθiɾ",
+      "ru": "Что значит…?",
+      "note": "Так спрашивают о значении слова или фразы.",
+      "example": { "es": "¿Qué quiere decir «hasta luego»?", "ru": "Что значит «hasta luego»?" }
+    },
+    {
+      "es": "No lo sé.",
+      "ipa": "no lo ˈse",
+      "ru": "Я не знаю.",
+      "note": "Lo заменяет то, о чём уже спросили. Подробно о lo — в уроке 18 уровня A1.",
+      "example": { "es": "¿A qué hora abre el museo? — No lo sé.", "ru": "Во сколько открывается музей? — Я не знаю." }
+    },
+    {
+      "es": "¿En serio?",
+      "ipa": "en ˈseɾjo",
+      "ru": "Серьёзно? Правда?",
+      "note": "Так реагируют, когда услышанное удивляет или в это трудно поверить.",
+      "example": { "es": "La mesa cuesta cero euros. — ¿En serio?", "ru": "Стол стоит ноль евро. — Серьёзно?" }
+    }
+  ],
+  "exercises": [
+    {
+      "type": "translate",
+      "title": "Переведите на испанский",
+      "tasks": [
+        { "ru": "Я говорю «спасибо», а ты говоришь «до завтра».", "es": "Digo «gracias» y tú dices «hasta mañana».", "alternatives": ["Yo digo «gracias» y tú dices «hasta mañana»."] },
+        { "ru": "Вы умеете читать по-русски?", "es": "¿Sabéis leer en ruso?", "hint": "к нескольким друзьям" },
+        { "ru": "Я знаком с твоей сестрой, но не знаю твой район.", "es": "Conozco a tu hermana, pero no conozco tu barrio." },
+        { "ru": "Мы не знаем, во сколько открывается музей.", "es": "No sabemos a qué hora abre el museo." },
+        { "ru": "По четвергам я выхожу из дома в половине восьмого.", "es": "Los jueves salgo de casa a las siete y media.", "alternatives": ["Salgo de casa a las siete y media los jueves."] },
+        { "ru": "Две книги стоят шестьдесят один евро.", "es": "Dos libros cuestan sesenta y un euros." }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Исправьте одну ошибку",
+      "tasks": [
+        { "wrong": "Yo sabo dónde está el museo.", "es": "Yo **sé** dónde está el museo.", "ru": "Я знаю, где музей.", "why": "У saber форма для yo — sé, со знаком ударения." },
+        { "wrong": "¿Conoces mi hermana?", "es": "¿Conoces **a** mi hermana?", "ru": "Ты знаком с моей сестрой?", "why": "Перед конкретным человеком после conocer ставим a." },
+        { "wrong": "Ellas decen «buenos días».", "es": "Ellas **dicen** «buenos días».", "ru": "Они говорят «доброе утро».", "why": "В форме dicen в основе пишем i." },
+        { "wrong": "Los miércoles mi hermano vene a cenar.", "es": "Los miércoles mi hermano **viene** a cenar.", "ru": "По средам мой брат приходит ужинать.", "why": "В форме viene у venir появляется ie." },
+        { "wrong": "La cita es a las una y cuarto.", "es": "La cita es **a la** una y cuarto.", "ru": "Встреча в четверть второго.", "why": "С una говорим a la." },
+        { "wrong": "El ordenador cuesta setecientas cincuenta euros.", "es": "El ordenador cuesta **setecientos** cincuenta euros.", "ru": "Компьютер стоит семьсот пятьдесят евро.", "why": "Euro — мужского рода, поэтому setecientos." }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Вставьте подходящий глагол",
+      "options": ["dice", "sabe", "conoce"],
+      "tasks": [
+        { "es": "¿Qué ___ el mensaje de Ana?", "answer": "dice", "ru": "Что написано в сообщении Аны?" },
+        { "es": "Mi padre ___ cocinar, pero no le gusta.", "answer": "sabe", "ru": "Мой папа умеет готовить, но не любит это делать." },
+        { "es": "Carlos ___ bien el centro de Moscú.", "answer": "conoce", "ru": "Карлос хорошо знает центр Москвы." },
+        { "es": "Mi hermana ___ dónde está mi bolso.", "answer": "sabe", "ru": "Моя сестра знает, где моя сумка." },
+        { "es": "¿Usted ___ a los profesores de español?", "answer": "conoce", "ru": "Вы знакомы с преподавателями испанского?" },
+        { "es": "El médico ___: «Hasta el jueves».", "answer": "dice", "ru": "Врач говорит: «До четверга»." }
+      ]
+    },
+    {
+      "type": "read",
+      "title": "Переведите на русский",
+      "tasks": [
+        { "es": "¿Sabéis a qué hora llega vuestro padre?", "ru": "Вы знаете, во сколько придёт ваш отец?" },
+        { "es": "Digo «buenos días» y la profesora dice «buenas tardes».", "ru": "Я говорю «доброе утро», а учительница говорит «добрый день»." },
+        { "es": "Los domingos pongo el móvil en el bolso y salgo de paseo.", "ru": "По воскресеньям я кладу телефон в сумку и иду гулять." },
+        { "es": "Mi hermana trae el café y yo hago la cena.", "ru": "Моя сестра приносит кофе, а я готовлю ужин." },
+        { "es": "¿Cuánto cuestan las sillas? — Ciento treinta euros.", "ru": "Сколько стоят стулья? — Сто тридцать евро." },
+        { "es": "El jueves la clase es a la una menos cuarto.", "ru": "Занятие в четверг начинается без четверти час." }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Ключи по соседству",
+    "lines": [
+      { "speaker": "Carlos", "es": "Abuela, ¿a qué hora vamos a tu casa? Tengo que limpiar la mesa.", "ru": "Бабушка, во сколько идём к тебе домой? Мне нужно отмыть стол." },
+      { "speaker": "Abuela", "es": "No lo sé. No tengo las llaves de casa.", "ru": "Не знаю. У меня нет ключей от дома." },
+      { "speaker": "Ana", "es": "¿Sabes dónde están?", "ru": "Знаешь, где они?" },
+      { "speaker": "Abuela", "es": "Tengo un mensaje de la vecina. Dice: «Tengo tus llaves. ¿Café a las tres?».", "ru": "У меня сообщение от соседки. Пишет: «У меня твои ключи. Кофе в три?»" },
+      { "speaker": "Carlos", "es": "¿Conoces a la vecina, Ana?", "ru": "Ана, ты знакома с соседкой?" },
+      { "speaker": "Ana", "es": "Sí. Sabe hacer café muy bien. ¿Vamos los tres?", "ru": "Да. Она отлично варит кофе. Пойдём втроём?" },
+      { "speaker": "Abuela", "es": "¡Hecho! Y tú, Carlos, ¿sabes qué vas a hacer después de beber café?", "ru": "Договорились! А ты, Карлос, знаешь, что будешь делать после кофе?" },
+      { "speaker": "Carlos", "es": "Ya lo sé. Voy a limpiar la mesa.", "ru": "Знаю, знаю. Отмывать стол." }
+    ],
+    "glossary": [{ "es": "la vecina", "ru": "соседка" }],
+    "questions": [
+      { "question": "¿Quién tiene las llaves de la abuela?", "answer": "La vecina tiene las llaves." },
+      { "question": "¿A qué hora es el café?", "answer": "A las tres." },
+      { "question": "¿Qué va a hacer Carlos después de beber café?", "answer": "Va a limpiar la mesa." }
+    ]
+  },
+  "phrases": [
+    { "es": "Sé cocinar, pero mi gato siempre quiere pescado.", "ru": "Я умею готовить, но мой кот всегда хочет рыбу." },
+    { "es": "Conozco bien el barrio. Sé dónde hay café a las ocho de la mañana.", "ru": "Я хорошо знаю район. Я знаю, где в восемь утра можно выпить кофе." },
+    { "es": "El mensaje dice: «Solo una foto». Carlos hace cien.", "ru": "В сообщении написано: «Только одно фото». Карлос делает сто." },
+    { "es": "¿Sabéis bailar? — Sí, pero solo en la cocina.", "ru": "Вы умеете танцевать? — Да, но только на кухне." }
+  ],
+  "culture": {
+    "kind": "fact",
+    "title": "Алло по-испански",
+    "es": "¿Diga? / ¿Dígame?",
+    "ipa": "ˈdiga · ˈdigame",
+    "ru": "Алло? / Слушаю.",
+    "text": "В Испании на телефонный звонок можно ответить «¿Diga?» или «¿Dígame?». Обе реплики образованы от decir. В начале звонка они звучат как наше «Алло?» или «Слушаю». В других испаноязычных странах в той же ситуации можно услышать «¿Aló?» или «¿Bueno?»."
+  },
+  "yourTurn": {
+    "task": "Напишите другу четыре фразы. Расскажите, что умеете делать, с кем знакомы в районе, что написано в сообщении о встрече и какой детали вы пока не знаете.",
+    "template": ["Sé…", "Conozco a…", "El mensaje dice…", "No sé…"],
+    "model": [
+      { "es": "Sé cocinar pescado.", "ru": "Я умею готовить рыбу." },
+      { "es": "Conozco a dos amigos de Ana en el barrio.", "ru": "В этом районе я знаком с двумя друзьями Аны." },
+      { "es": "El mensaje dice: «El sábado a las seis».", "ru": "В сообщении написано: «В субботу в шесть»." },
+      { "es": "No sé dónde es la cita.", "ru": "Я не знаю, где встреча." }
+    ]
+  }
+}
