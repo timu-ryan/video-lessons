@@ -1,0 +1,795 @@
+{
+  "schemaVersion": 3,
+  "kind": "practice",
+  "number": 5,
+  "level": "A1",
+  "planLesson": 1,
+  "afterLesson": 18,
+  "title": "Сравниваем цены и договариваемся о встрече",
+  "course": "Испанский с нуля",
+  "speakers": {
+    "ana": "Ana",
+    "carlos": "Carlos"
+  },
+  "tableHeaders": {
+    "es": "Испанский",
+    "ru": "Перевод"
+  },
+  "practiceGroups": [
+    {
+      "name": "Разминка"
+    },
+    {
+      "name": "Сравнения, числа и цены"
+    },
+    {
+      "name": "Который час и когда встречаемся"
+    },
+    {
+      "name": "Дела, слова и знакомые"
+    },
+    {
+      "name": "Вперемешку"
+    },
+    {
+      "name": "Рассказ"
+    }
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "topic": [
+        "Сравниваем цены",
+        "и договариваемся о встрече"
+      ],
+      "notes": [
+        "🎥 КАМЕРА",
+        "«Привет! Сегодня только практика по первым четырём урокам A1. Сравним вещи, назовём цены и договоримся о встрече.»",
+        "«В конце вы сами расскажете, какую квартиру хотите посмотреть, сколько она стоит и когда вы туда пойдёте.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Разминка",
+      "hint": "Фраза по-русски → пауза → скажите вслух по-испански",
+      "notes": [
+        "«Начнём с разминки. Вы видите фразу по-русски — пока идёт полоска, скажите её вслух по-испански. Потом появится ответ. Не бойтесь ошибиться: главное — говорить.»"
+      ]
+    },
+    {
+      "type": "practice",
+      "group": "Разминка",
+      "phrase": {
+        "ru": "Дом подешевле.",
+        "es": "Una casa más barata.",
+        "alternatives": [
+          "Una casa menos cara."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Разминка",
+      "phrase": {
+        "ru": "Сколько стоит журнал?",
+        "es": "¿Cuánto cuesta la revista?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Разминка",
+      "phrase": {
+        "ru": "Пятьдесят шесть.",
+        "es": "Cincuenta y seis."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Разминка",
+      "phrase": {
+        "ru": "Сто евро или сто два?",
+        "es": "¿Cien euros o ciento dos?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Разминка",
+      "phrase": {
+        "ru": "Сейчас ровно час.",
+        "es": "Es la una en punto."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Разминка",
+      "phrase": {
+        "ru": "Завтра четверг.",
+        "es": "Mañana es jueves."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Разминка",
+      "phrase": {
+        "ru": "В час дня.",
+        "es": "A la una de la tarde."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Разминка",
+      "phrase": {
+        "ru": "Кладу ключ сюда.",
+        "es": "Pongo la llave aquí."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Разминка",
+      "phrase": {
+        "ru": "Мы приходим в полдень.",
+        "es": "Venimos a mediodía."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Разминка",
+      "phrase": {
+        "ru": "Я говорю «спасибо».",
+        "es": "Digo «gracias»."
+      }
+    },
+    {
+      "type": "section",
+      "title": "Сравнения, числа и цены",
+      "hint": "Más barato que · ¿Cuánto cuesta? · ¿Cuánto cuestan?",
+      "notes": [
+        "«Сначала сравним цены и потренируем числа. В уроке 2 мы говорили о цене одной вещи с cuesta, а нескольких — с cuestan.»"
+      ]
+    },
+    {
+      "type": "practice",
+      "group": "Сравнения, числа и цены",
+      "phrase": {
+        "ru": "У меня пятьдесят один рубль.",
+        "es": "Tengo cincuenta y un rublos."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Сравнения, числа и цены",
+      "phrase": {
+        "ru": "Я продаю четыреста книг.",
+        "es": "Vendo cuatrocientos libros."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Сравнения, числа и цены",
+      "phrase": {
+        "ru": "У нас триста журналов.",
+        "es": "Tenemos trescientas revistas."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Сравнения, числа и цены",
+      "phrase": {
+        "ru": "Я читаю восемьдесят одно слово в минуту.",
+        "es": "Leo ochenta y una palabras por minuto."
+      },
+      "notes": [
+        "«Palabra — женского рода. Поэтому ochenta y una palabras. 🔊»"
+      ]
+    },
+    {
+      "type": "practice",
+      "group": "Сравнения, числа и цены",
+      "phrase": {
+        "ru": "Стол может стоить семьдесят один евро?",
+        "es": "¿La mesa puede costar setenta y un euros?",
+        "alternatives": [
+          "¿Puede la mesa costar setenta y un euros?"
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Сравнения, числа и цены",
+      "phrase": {
+        "ru": "Сколько стоит стол? — Сто один евро.",
+        "es": "¿Cuánto cuesta la mesa? — Ciento un euros."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Сравнения, числа и цены",
+      "phrase": {
+        "ru": "Телефон дороже компьютера.",
+        "es": "El teléfono es más caro que el ordenador."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Сравнения, числа и цены",
+      "phrase": {
+        "ru": "Я хочу телефон подешевле.",
+        "es": "Quiero un teléfono más barato.",
+        "alternatives": [
+          "Quiero un teléfono menos caro."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Сравнения, числа и цены",
+      "phrase": {
+        "ru": "Сколько стоят ручки? — Двести рублей.",
+        "es": "¿Cuánto cuestan los bolígrafos? — Doscientos rublos."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Сравнения, числа и цены",
+      "phrase": {
+        "ru": "612 20 80 70",
+        "hint": "номер телефона, по группам",
+        "es": "Seiscientos doce, veinte, ochenta, setenta."
+      },
+      "notes": [
+        "«Прочитайте первые три цифры как одно число, а дальше читайте попарно, как в уроке 2.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Который час и когда встречаемся",
+      "hint": "Es la una · A la una · El lunes · Los lunes",
+      "notes": [
+        "«Представьте, что смотрите на часы, а потом предлагаете другу время. Помните урок 3: сейчас час — es la una, встреча в час — a la una.»"
+      ]
+    },
+    {
+      "type": "practice",
+      "group": "Который час и когда встречаемся",
+      "phrase": {
+        "ru": "Календарь на столе.",
+        "es": "El calendario está en la mesa."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Который час и когда встречаемся",
+      "phrase": {
+        "ru": "Мои часы в сумке.",
+        "hint": "одни часы",
+        "es": "Mi reloj está en el bolso."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Который час и когда встречаемся",
+      "phrase": {
+        "ru": "Сейчас без четверти два.",
+        "es": "Son las dos menos cuarto.",
+        "alternatives": [
+          "Es la una y cuarenta y cinco."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Который час и когда встречаемся",
+      "phrase": {
+        "ru": "Сейчас пять минут девятого.",
+        "es": "Son las ocho y cinco."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Который час и когда встречаемся",
+      "phrase": {
+        "ru": "Сейчас половина девятого.",
+        "es": "Son las ocho y media.",
+        "alternatives": [
+          "Son las ocho y treinta."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Который час и когда встречаемся",
+      "phrase": {
+        "ru": "Завтра я приду сюда без четверти час.",
+        "es": "Mañana vengo aquí a la una menos cuarto.",
+        "alternatives": [
+          "Mañana llego aquí a la una menos cuarto."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Который час и когда встречаемся",
+      "phrase": {
+        "ru": "По понедельникам вы приходите утром?",
+        "hint": "к нескольким друзьям",
+        "es": "¿Venís por la mañana los lunes?",
+        "alternatives": [
+          "¿Los lunes venís por la mañana?"
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Который час и когда встречаемся",
+      "phrase": {
+        "ru": "Во вторник у меня встреча в час дня.",
+        "es": "El martes tengo una cita a la una de la tarde.",
+        "alternatives": [
+          "Tengo una cita el martes a la una de la tarde."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Который час и когда встречаемся",
+      "phrase": {
+        "ru": "В будни я рано выхожу из дома.",
+        "es": "Entre semana salgo de casa temprano.",
+        "alternatives": [
+          "Salgo de casa temprano entre semana."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Который час и когда встречаемся",
+      "phrase": {
+        "ru": "В выходные я не хочу возвращаться в полночь.",
+        "es": "El fin de semana no quiero regresar a medianoche.",
+        "alternatives": [
+          "No quiero regresar a medianoche el fin de semana."
+        ]
+      }
+    },
+    {
+      "type": "section",
+      "title": "Дела, слова и знакомые",
+      "hint": "Hago · Traigo · Vengo · Digo · Sé · Conozco",
+      "notes": [
+        "«Вспомним глаголы из обеих частей урока 4. С ними скажем, что делаем, что берём с собой и с кем знакомы.»"
+      ]
+    },
+    {
+      "type": "practice",
+      "group": "Дела, слова и знакомые",
+      "phrase": {
+        "ru": "Я кладу ключ в сумку.",
+        "es": "Pongo la llave en el bolso."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела, слова и знакомые",
+      "phrase": {
+        "ru": "Завтра я принесу мобильный телефон.",
+        "es": "Mañana traigo el móvil.",
+        "alternatives": [
+          "Mañana voy a traer el móvil."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела, слова и знакомые",
+      "phrase": {
+        "ru": "Вы придёте сюда в два?",
+        "hint": "вежливо, одному человеку",
+        "es": "¿Viene usted aquí a las dos?",
+        "alternatives": [
+          "¿Viene aquí a las dos?"
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела, слова и знакомые",
+      "phrase": {
+        "ru": "Мы покупаем продукты в понедельник.",
+        "es": "Hacemos la compra el lunes.",
+        "alternatives": [
+          "El lunes hacemos la compra."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела, слова и знакомые",
+      "phrase": {
+        "ru": "Они всегда делают домашнее задание.",
+        "es": "Siempre hacen los deberes.",
+        "alternatives": [
+          "Hacen siempre los deberes."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела, слова и знакомые",
+      "phrase": {
+        "ru": "Вы всегда говорите правду?",
+        "hint": "к нескольким друзьям",
+        "es": "¿Decís siempre la verdad?",
+        "alternatives": [
+          "¿Siempre decís la verdad?"
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела, слова и знакомые",
+      "phrase": {
+        "ru": "Она умеет плавать?",
+        "es": "¿Ella sabe nadar?",
+        "alternatives": [
+          "¿Sabe nadar?"
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела, слова и знакомые",
+      "phrase": {
+        "ru": "В сообщении написано «В половине шестого».",
+        "es": "El mensaje dice: «A las cinco y media»."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела, слова и знакомые",
+      "phrase": {
+        "ru": "Что ты делаешь в субботу? — Покупаю продукты и иду гулять.",
+        "es": "¿Qué haces el sábado? — Hago la compra y salgo de paseo."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Дела, слова и знакомые",
+      "phrase": {
+        "ru": "Ты знаком с моей мамой? — Да, и с твоим папой тоже.",
+        "es": "¿Conoces a mi madre? — Sí, y a tu padre también."
+      }
+    },
+    {
+      "type": "section",
+      "title": "Вперемешку",
+      "hint": "Цена, время, дела и вопросы из A0",
+      "notes": [
+        "«А теперь всё вперемешку. Иногда нужно будет и спросить, и ответить. Представьте, что у вас настоящий разговор.»"
+      ]
+    },
+    {
+      "type": "practice",
+      "group": "Вперемешку",
+      "phrase": {
+        "ru": "Это 2004 год.",
+        "es": "Es el año dos mil cuatro."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Вперемешку",
+      "phrase": {
+        "ru": "Это 1996 год.",
+        "es": "Es el año mil novecientos noventa y seis."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Вперемешку",
+      "phrase": {
+        "ru": "600 12 05 39",
+        "hint": "номер телефона, по одной цифре",
+        "es": "Seis, cero, cero, uno, dos, cero, cinco, tres, nueve."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Вперемешку",
+      "phrase": {
+        "ru": "Сколько стоят книги? Они дороже журналов?",
+        "es": "¿Cuánto cuestan los libros? ¿Son más caros que las revistas?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Вперемешку",
+      "phrase": {
+        "ru": "Вы приходите в семь утра?",
+        "hint": "вежливо, нескольким",
+        "es": "¿Vienen a las siete de la mañana?",
+        "alternatives": [
+          "¿Vienen ustedes a las siete de la mañana?"
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Вперемешку",
+      "phrase": {
+        "ru": "Вы умеете готовить?",
+        "hint": "вежливо, одному человеку",
+        "es": "¿Sabe usted cocinar?",
+        "alternatives": [
+          "¿Sabe cocinar?"
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Вперемешку",
+      "phrase": {
+        "ru": "Вы хотите книгу попроще?",
+        "hint": "вежливо, нескольким",
+        "es": "¿Quieren un libro más fácil?",
+        "alternatives": [
+          "¿Quieren ustedes un libro más fácil?"
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Вперемешку",
+      "phrase": {
+        "ru": "Ваш дом больше нашего?",
+        "hint": "к нескольким друзьям",
+        "es": "¿Vuestra casa es más grande que nuestra casa?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Вперемешку",
+      "phrase": {
+        "ru": "Они не знают, во сколько открывается библиотека.",
+        "es": "No saben a qué hora abre la biblioteca."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Вперемешку",
+      "phrase": {
+        "ru": "Не знаю номера телефона.",
+        "es": "No sé el número de teléfono."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Вперемешку",
+      "phrase": {
+        "ru": "Твой журнал менее интересный, чем мой.",
+        "es": "Tu revista es menos interesante que mi revista."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Вперемешку",
+      "phrase": {
+        "ru": "Я знаю этот район, но не знаком с твоим братом.",
+        "es": "Conozco el barrio, pero no conozco a tu hermano."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Вперемешку",
+      "phrase": {
+        "ru": "У нас всего минута. Сделаем фото?",
+        "hint": "предложение",
+        "es": "Solo tenemos un minuto. ¿Hacemos una foto?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Вперемешку",
+      "phrase": {
+        "ru": "Вы знаете, где указаны часы работы? — Да, на двери.",
+        "hint": "к нескольким друзьям",
+        "es": "¿Sabéis dónde está el horario? — Sí, en la puerta."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Вперемешку",
+      "phrase": {
+        "ru": "Вы знаете этот район? Я люблю гулять здесь по воскресеньям.",
+        "hint": "к нескольким друзьям",
+        "es": "¿Conocéis el barrio? Me gusta pasear aquí los domingos."
+      }
+    },
+    {
+      "type": "section",
+      "title": "Рассказ",
+      "hint": "Скажите по фразам, потом послушайте целиком",
+      "notes": [
+        "«Представьте, что ищете квартиру в центре. Расскажите, какой вариант вам подходит и когда вы пойдёте его смотреть.»"
+      ]
+    },
+    {
+      "type": "practice",
+      "group": "Рассказ",
+      "phrase": {
+        "ru": "Я хочу жить в центре.",
+        "es": "Quiero vivir en el centro."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Рассказ",
+      "phrase": {
+        "ru": "Моя квартира маленькая, и мне нужна квартира побольше.",
+        "es": "Mi piso es pequeño y necesito un piso más grande."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Рассказ",
+      "phrase": {
+        "ru": "В центре есть квартира подешевле.",
+        "es": "En el centro hay un piso más barato."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Рассказ",
+      "phrase": {
+        "ru": "Она стоит 660 евро, а у меня 800.",
+        "es": "Cuesta seiscientos sesenta euros y tengo ochocientos."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Рассказ",
+      "phrase": {
+        "ru": "Я не знаю этот район, а моя подруга знает.",
+        "es": "No conozco el barrio, pero mi amiga sí."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Рассказ",
+      "phrase": {
+        "ru": "В среду в час мы собираемся посмотреть квартиру.",
+        "es": "Vamos a visitar el piso el miércoles a la una."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Рассказ",
+      "phrase": {
+        "ru": "Моя подруга говорит: «Я принесу адрес».",
+        "es": "Mi amiga dice: «Traigo la dirección»."
+      }
+    },
+    {
+      "type": "text",
+      "title": "Квартира в центре",
+      "sentences": [
+        {
+          "es": "Quiero vivir **en el centro**.",
+          "ru": "Я хочу жить в центре."
+        },
+        {
+          "es": "Mi piso es pequeño **y** necesito **un piso más grande**.",
+          "ru": "Моя квартира маленькая, и мне нужна квартира побольше."
+        },
+        {
+          "es": "En el centro **hay un piso más barato**.",
+          "ru": "В центре есть квартира подешевле."
+        },
+        {
+          "es": "**Cuesta seiscientos sesenta euros** y tengo **ochocientos**.",
+          "ru": "Она стоит 660 евро, а у меня 800."
+        },
+        {
+          "es": "**No conozco** el barrio, pero mi amiga **sí**.",
+          "ru": "Я не знаю этот район, а моя подруга знает."
+        },
+        {
+          "es": "**Vamos a visitar** el piso **el miércoles a la una**.",
+          "ru": "В среду в час мы собираемся посмотреть квартиру."
+        },
+        {
+          "es": "Mi amiga **dice**: «**Traigo** la dirección».",
+          "ru": "Моя подруга говорит: «Я принесу адрес»."
+        }
+      ],
+      "notes": [
+        "«А теперь весь рассказ целиком.»",
+        "🔊 Прочитать рассказ целиком."
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Мини-диалог",
+      "notes": [
+        "«А теперь послушаем, как Ана и Карлос договаривались о просмотре квартиры. Все слова вы уже знаете.»"
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "Квартира и встреча",
+      "lines": [
+        {
+          "speaker": "ana",
+          "es": "Hay un piso **más grande** en el centro.",
+          "ru": "В центре есть квартира побольше."
+        },
+        {
+          "speaker": "carlos",
+          "es": "¿**Cuánto cuesta**?",
+          "ru": "Сколько она стоит?"
+        },
+        {
+          "speaker": "ana",
+          "es": "**Novecientos euros**.",
+          "ru": "Девятьсот евро."
+        },
+        {
+          "speaker": "carlos",
+          "es": "Tengo **ochocientos**. ¿Hay un piso **más barato**?",
+          "ru": "У меня восемьсот. Есть квартира подешевле?"
+        }
+      ],
+      "notes": [
+        "🔊 Проиграть диалог целиком, потом по репликам.",
+        "«Карлос сравнивает цену со своим бюджетом и просит вариант подешевле. Un piso más barato. 🔊»"
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "Квартира и встреча",
+      "lines": [
+        {
+          "speaker": "ana",
+          "es": "Sí, **cuesta setecientos cincuenta euros**.",
+          "ru": "Да, стоит семьсот пятьдесят евро."
+        },
+        {
+          "speaker": "carlos",
+          "es": "¿Podemos visitar el piso **el sábado**?",
+          "ru": "Мы можем посмотреть квартиру в субботу?"
+        },
+        {
+          "speaker": "ana",
+          "es": "Sí. ¿Puedes **a las doce y media**?",
+          "ru": "Да. Можешь в половине первого?"
+        },
+        {
+          "speaker": "carlos",
+          "es": "¡Claro! **A las doce y media** en la plaza Mayor.",
+          "ru": "Конечно! В половине первого на площади Майор."
+        }
+      ],
+      "notes": [
+        "«Карлос подтверждает время и место встречи. A las doce y media en la plaza Mayor. 🔊»"
+      ]
+    },
+    {
+      "type": "final",
+      "title": "Что мы повторили",
+      "bullets": [
+        "Сравнивать вещи и выбирать вариант: más caro que",
+        "Спрашивать цену и называть сумму: ¿cuánto cuestan?, ciento un euros",
+        "Договариваться о встрече: el martes a la una, el sábado a las doce y media",
+        "Говорить о делах, умениях и знакомых: hago, sé, conozco"
+      ],
+      "nextTitle": "Следующий урок",
+      "nextText": "Урок 5: глаголы с чередованием — empezar, volver, pedir, jugar",
+      "outro": "¡Hasta luego!",
+      "notes": [
+        "🎥 КАМЕРА",
+        "«Теперь вы можете сравнить цены, выбрать подходящий вариант и договориться, где и когда встретиться.»",
+        "«Если труднее всего было называть цену или время, вернитесь к уроку 2 или 3 уровня A1 и попробуйте ещё раз.»",
+        "«В следующем уроке разберём глаголы, у которых меняется основа. Научимся говорить, во сколько начинается занятие, и просить повторить фразу. ¡Hasta luego!»"
+      ]
+    }
+  ]
+}
