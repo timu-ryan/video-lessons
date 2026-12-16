@@ -3,7 +3,7 @@
 > Генерируется командой `npm run vocab:build`. Не редактировать вручную.
 > Готовя урок, считайте изученным только то, что введено раньше по порядку курса, включая предыдущие части.
 
-Уроков: 19 · слов: 345
+Уроков: 20 · слов: 369
 
 ## Урок 1 · A0-1 · Приветствие, знакомство
 
@@ -119,6 +119,12 @@
 
 **Грамматика:** настоящее время decir: digo, dices, dice, dicen и decimos, decís · saber + инфинитив для навыка и saber с косвенным вопросом · conocer a + конкретный человек; conocer + место
 
+## Урок 19 · A1-5 · Глаголы с чередованием
+
+**Слова (24):** empezar — начинать, начинаться · pensar — думать · el té — чай · preferir — предпочитать · entender — понимать · la frase — фраза · la reunión — совещание, встреча · el curso — курс · la visita — визит, посещение, просмотр · volver — возвращаться · la siesta — дневной сон · el alquiler — аренда, арендная плата · la habitación — комната · tranquilo — тихий, спокойный · pedir — просить, заказывать · repetir — повторять · despacio — медленно · la cuenta — счёт в кафе или ресторане · la ayuda — помощь · jugar — играть · el fútbol — футбол · el tenis — теннис · el baloncesto — баскетбол · el ajedrez — шахматы
+
+**Грамматика:** e → ie в empezar, pensar, preferir, entender · o → ue в volver, dormir, costar · e → i в pedir, repetir · u → ue в jugar · неизменная основа в формах nosotros и vosotros у глаголов урока
+
 ## Алфавитный указатель
 
 | es | ru | pos | урок |
@@ -141,14 +147,18 @@
 | abrir | открывать | verb | 10 |
 | adiós | до свидания, пока | interj | 1 |
 | ahora | сейчас | adv | 3 |
+| el ajedrez | шахматы | noun | 19 |
 | el alemán | немецкий язык | noun | 2 |
+| el alquiler | аренда, арендная плата | noun | 19 |
 | la amiga | подруга | noun | 8 |
 | el amigo | друг | noun | 8 |
 | el año | год | noun | 13 |
 | aprender | учить, выучить | verb | 3 |
 | aquí | здесь | adv | 12 |
+| la ayuda | помощь | noun | 19 |
 | ayudar | помогать | verb | 4 |
 | bailar | танцевать | verb | 3 |
+| el baloncesto | баскетбол | noun | 19 |
 | el baño | туалет, ванная | noun | 12 |
 | el bar | бар | noun | 12 |
 | barato | дешёвый | adj | 9 |
@@ -208,6 +218,8 @@
 | cuarenta | сорок | num | 16 |
 | cuatro | четыре | num | 13 |
 | cuatrocientos | четыреста | num | 16 |
+| la cuenta | счёт в кафе или ресторане | noun | 19 |
+| el curso | курс | noun | 19 |
 | de | из | prep | 9 |
 | de nada | не за что | phrase | 1 |
 | de paseo | на прогулку | phrase | 18.1 |
@@ -215,6 +227,7 @@
 | decir | говорить, сказать | verb | 18.2 |
 | desayunar | завтракать | verb | 4 |
 | descansar | отдыхать | verb | 3 |
+| despacio | медленно | adv | 19 |
 | después | потом, после | adv | 4 |
 | el día | день | noun | 8 |
 | diecinueve | девятнадцать | num | 13 |
@@ -236,10 +249,12 @@
 | ella | она | pron | 5 |
 | ellas | они (о женщинах) | pron | 5 |
 | ellos | они | pron | 5 |
+| empezar | начинать, начинаться | verb | 19 |
 | en | в, на (где?) | prep | 10 |
 | en punto | ровно (о времени) | phrase | 17 |
 | enfermo | больной | adj | 12 |
 | enseñar | преподавать, учить кого-то | verb | 2 |
+| entender | понимать | verb | 19 |
 | entrar | входить | verb | 6 |
 | entre semana | в будни | phrase | 17 |
 | escribir | писать | verb | 10 |
@@ -258,12 +273,15 @@
 | la flor | цветок | noun | 8 |
 | la foto | фотография | noun | 18.1 |
 | el francés | французский язык | noun | 2 |
+| la frase | фраза | noun | 19 |
+| el fútbol | футбол | noun | 19 |
 | ganar | зарабатывать, выигрывать | verb | 6 |
 | el gato | кот, кошка | noun | 8 |
 | el gimnasio | спортзал | noun | 12 |
 | gracias | спасибо | interj | 1 |
 | grande | большой | adj | 9 |
 | gustar | нравиться | verb | 7 |
+| la habitación | комната | noun | 19 |
 | hablar | говорить | verb | 2 |
 | hacer | делать | verb | 18.1 |
 | hacer la compra | покупать продукты | phrase | 18.1 |
@@ -286,6 +304,7 @@
 | ir de compras | ходить за покупками | phrase | 6 |
 | el italiano | итальянский язык | noun | 5 |
 | el jueves | четверг | noun | 17 |
+| jugar | играть | verb | 19 |
 | juntos | вместе | adj | 5 |
 | le gusta | ему, ей нравится; вам нравится (вежливо) | phrase | 7 |
 | leer | читать | verb | 3 |
@@ -358,6 +377,8 @@
 | el pan | хлеб | noun | 10 |
 | pasado mañana | послезавтра | adv | 4 |
 | pasear | гулять | verb | 4 |
+| pedir | просить, заказывать | verb | 19 |
+| pensar | думать | verb | 19 |
 | pequeño | маленький | adj | 9 |
 | perdón | извините, извини | interj | 1 |
 | el periódico | газета | noun | 10 |
@@ -374,6 +395,7 @@
 | por qué | почему | adv | 11 |
 | porque | потому что | conj | 11 |
 | practicar | практиковать, заниматься | verb | 3 |
+| preferir | предпочитать | verb | 19 |
 | la pregunta | вопрос | noun | 11 |
 | preguntar | спрашивать | verb | 5 |
 | el problema | проблема | noun | 8 |
@@ -391,7 +413,9 @@
 | regresar | возвращаться | verb | 6 |
 | regular | так себе | adv | 12 |
 | el reloj | часы | noun | 17 |
+| repetir | повторять | verb | 19 |
 | la respuesta | ответ | noun | 11 |
+| la reunión | совещание, встреча | noun | 19 |
 | la revista | журнал | noun | 10 |
 | el rublo | рубль | noun | 16 |
 | Rusia | Россия | noun | 9 |
@@ -408,6 +432,7 @@
 | setenta | семьдесят | num | 16 |
 | sí | да | adv | 2 |
 | siempre | всегда | adv | 18.2 |
+| la siesta | дневной сон | noun | 19 |
 | siete | семь | num | 13 |
 | la silla | стул | noun | 8 |
 | solo | только | adv | 6 |
@@ -418,18 +443,21 @@
 | tampoco | тоже не | adv | 7 |
 | la tarde | вторая половина дня, вечер | noun | 17 |
 | tarde | поздно | adv | 4 |
+| el té | чай | noun | 19 |
 | te gusta | тебе нравится | phrase | 7 |
 | el teléfono | телефон | noun | 8 |
 | temprano | рано | adv | 4 |
 | tener | иметь | verb | 13 |
 | tener que | быть должным, приходиться | phrase | 6 |
 | tengo que | я должен, мне нужно | phrase | 4 |
+| el tenis | теннис | noun | 19 |
 | terminar | заканчивать | verb | 5 |
 | tienes que | ты должен, тебе нужно | phrase | 4 |
 | todo el día | весь день | phrase | 8 |
 | trabajar | работать | verb | 2 |
 | el trabajo | работа | noun | 8 |
 | traer | приносить, привозить | verb | 18.1 |
+| tranquilo | тихий, спокойный | adj | 19 |
 | trece | тринадцать | num | 13 |
 | treinta | тридцать | num | 13 |
 | tres | три | num | 13 |
@@ -458,8 +486,10 @@
 | viajar | путешествовать | verb | 3 |
 | viejo | старый | adj | 9 |
 | el viernes | пятница | noun | 17 |
+| la visita | визит, посещение, просмотр | noun | 19 |
 | visitar | посещать, побывать | verb | 11 |
 | vivir | жить | verb | 10 |
+| volver | возвращаться | verb | 19 |
 | vosotras | вы (нескольким женщинам, на «ты») | pron | 5 |
 | vosotros | вы (нескольким, на «ты») | pron | 5 |
 | voy a | я собираюсь, я буду | phrase | 4 |

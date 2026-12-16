@@ -1,0 +1,1315 @@
+{
+  "schemaVersion": 3,
+  "number": 19,
+  "level": "A1",
+  "planLesson": 5,
+  "title": "Глаголы с чередованием",
+  "course": "Испанский с нуля",
+  "newVocabulary": [
+    {
+      "es": "empezar",
+      "ru": "начинать, начинаться",
+      "pos": "verb"
+    },
+    {
+      "es": "pensar",
+      "ru": "думать",
+      "pos": "verb"
+    },
+    {
+      "es": "el té",
+      "ru": "чай",
+      "pos": "noun"
+    },
+    {
+      "es": "preferir",
+      "ru": "предпочитать",
+      "pos": "verb"
+    },
+    {
+      "es": "entender",
+      "ru": "понимать",
+      "pos": "verb"
+    },
+    {
+      "es": "la frase",
+      "ru": "фраза",
+      "pos": "noun"
+    },
+    {
+      "es": "la reunión",
+      "ru": "совещание, встреча",
+      "pos": "noun"
+    },
+    {
+      "es": "el curso",
+      "ru": "курс",
+      "pos": "noun"
+    },
+    {
+      "es": "la visita",
+      "ru": "визит, посещение, просмотр",
+      "pos": "noun"
+    },
+    {
+      "es": "volver",
+      "ru": "возвращаться",
+      "pos": "verb"
+    },
+    {
+      "es": "la siesta",
+      "ru": "дневной сон",
+      "pos": "noun"
+    },
+    {
+      "es": "el alquiler",
+      "ru": "аренда, арендная плата",
+      "pos": "noun"
+    },
+    {
+      "es": "la habitación",
+      "ru": "комната",
+      "pos": "noun"
+    },
+    {
+      "es": "tranquilo",
+      "ru": "тихий, спокойный",
+      "pos": "adj"
+    },
+    {
+      "es": "pedir",
+      "ru": "просить, заказывать",
+      "pos": "verb"
+    },
+    {
+      "es": "repetir",
+      "ru": "повторять",
+      "pos": "verb"
+    },
+    {
+      "es": "despacio",
+      "ru": "медленно",
+      "pos": "adv"
+    },
+    {
+      "es": "la cuenta",
+      "ru": "счёт в кафе или ресторане",
+      "pos": "noun"
+    },
+    {
+      "es": "la ayuda",
+      "ru": "помощь",
+      "pos": "noun"
+    },
+    {
+      "es": "jugar",
+      "ru": "играть",
+      "pos": "verb"
+    },
+    {
+      "es": "el fútbol",
+      "ru": "футбол",
+      "pos": "noun"
+    },
+    {
+      "es": "el tenis",
+      "ru": "теннис",
+      "pos": "noun"
+    },
+    {
+      "es": "el baloncesto",
+      "ru": "баскетбол",
+      "pos": "noun"
+    },
+    {
+      "es": "el ajedrez",
+      "ru": "шахматы",
+      "pos": "noun"
+    }
+  ],
+  "newGrammar": [
+    "e → ie в empezar, pensar, preferir, entender",
+    "o → ue в volver, dormir, costar",
+    "e → i в pedir, repetir",
+    "u → ue в jugar",
+    "неизменная основа в формах nosotros и vosotros у глаголов урока"
+  ],
+  "speakers": {
+    "ana": "Ana",
+    "carlos": "Carlos"
+  },
+  "tableHeaders": {
+    "es": "Испанский",
+    "ru": "Перевод"
+  },
+  "practiceGroups": [
+    {
+      "name": "Начинаем и понимаем"
+    },
+    {
+      "name": "Возвращаемся и спим"
+    },
+    {
+      "name": "Просим и играем"
+    },
+    {
+      "name": "Всё вместе"
+    }
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "notes": [
+        "🎥 КАМЕРА",
+        "«Привет! Помните пару quiero и queremos из урока 6? Гласная в основе менялась. Сегодня посмотрим, какие ещё глаголы ведут себя похоже.»",
+        "«Вы сможете сказать, что не поняли собеседника, попросить его повторить и рассказать, во сколько начинаете работу или когда возвращаетесь домой.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Из e в ie",
+      "hint": "Начинаем занятие и говорим, что понимаем",
+      "notes": [
+        "«На прошлом уроке мы спрашивали, во сколько встреча. А если вас спросят, во сколько вы начинаете работать?»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Начинаем с empiezo",
+      "rows": [
+        {
+          "es": "empezar — **Empiezo** a las nueve.",
+          "ru": "Я начинаю в девять.",
+          "ipa": "empeˈθaɾ · emˈpjeθo a las ˈnwebe"
+        },
+        {
+          "es": "Hoy **empiezo** tarde.",
+          "ru": "Сегодня я начинаю поздно.",
+          "ipa": "ˈoj emˈpjeθo ˈtaɾde"
+        }
+      ],
+      "notes": [
+        "«Empezar — начинать. Если коллега спрашивает, во сколько вы начинаете работать, можно сказать Empiezo a las nueve. 🔊»",
+        "«Hoy empiezo tarde. 🔊 Послушайте empezar и empiezo. 🔊 Во второй форме вместо e на этом месте слышно ie.»"
+      ]
+    },
+    {
+      "type": "conjugation",
+      "verb": "empezar",
+      "ru": "начинать",
+      "rows": [
+        {
+          "pronoun": "yo",
+          "stem": "empiez",
+          "ending": "o",
+          "ru": "я начинаю"
+        },
+        {
+          "pronoun": "tú",
+          "stem": "empiez",
+          "ending": "as",
+          "ru": "ты начинаешь"
+        },
+        {
+          "pronoun": "él / ella / usted",
+          "stem": "empiez",
+          "ending": "a",
+          "ru": "начинает / вы начинаете"
+        },
+        {
+          "pronoun": "nosotros / nosotras",
+          "stem": "empez",
+          "ending": "amos",
+          "ru": "мы начинаем"
+        },
+        {
+          "pronoun": "vosotros / vosotras",
+          "stem": "empez",
+          "ending": "áis",
+          "ru": "вы начинаете"
+        },
+        {
+          "pronoun": "ellos / ellas / ustedes",
+          "stem": "empiez",
+          "ending": "an",
+          "ru": "начинают / вы начинаете"
+        }
+      ],
+      "notes": [
+        "🔊 «Empiezo, empiezas, empieza, empezamos, empezáis, empiezan.»",
+        "«В empiezo ударение падает на слог pie. А в empezamos и empezáis оно уже на окончании. В этих двух формах в основе остаётся e.»",
+        "«К нескольким друзьям обращаемся с empezáis. Вежливо одному человеку скажем empieza, нескольким — empiezan.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Во сколько начинаем?",
+      "rows": [
+        {
+          "es": "¿**Empiezas** a las ocho?",
+          "ru": "Ты начинаешь в восемь?",
+          "ipa": "emˈpjeθas a las ˈotʃo"
+        },
+        {
+          "es": "La clase **empieza** a las nueve.",
+          "ru": "Занятие начинается в девять.",
+          "ipa": "la ˈklase emˈpjeθa a las ˈnwebe"
+        },
+        {
+          "es": "Hoy **empezamos** temprano.",
+          "ru": "Сегодня мы начинаем рано.",
+          "ipa": "ˈoj empeˈθamos temˈpɾano"
+        },
+        {
+          "es": "¿**Empezáis** ahora?",
+          "ru": "Вы сейчас начинаете?",
+          "ipa": "empeˈθajs aˈoɾa"
+        },
+        {
+          "es": "**Empiezan** mañana.",
+          "ru": "Они начинают завтра.",
+          "ipa": "emˈpjeθan maˈɲana"
+        }
+      ],
+      "notes": [
+        "«¿Empiezas a las ocho? 🔊 Так можно спросить коллегу. А если спрашиваем нескольких знакомых, ¿Empezáis ahora? 🔊»",
+        "«La clase empieza a las nueve. 🔊 Здесь по-русски «занятие начинается». По-испански остаётся тот же empezar.»",
+        "«Hoy empezamos temprano. Empiezan mañana. 🔊 Сравните, как звучат «мы начинаем» и «они начинают».»"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Типичная ошибка",
+      "left": {
+        "label": "так не говорят",
+        "tone": "wrong",
+        "items": [
+          {
+            "es": "**Empiezamos** a las ocho."
+          },
+          {
+            "es": "¿**Empiezáis** hoy?"
+          }
+        ]
+      },
+      "right": {
+        "label": "так говорят",
+        "tone": "right",
+        "items": [
+          {
+            "es": "**Empezamos** a las ocho.",
+            "ru": "Мы начинаем в восемь."
+          },
+          {
+            "es": "¿**Empezáis** hoy?",
+            "ru": "Вы сегодня начинаете?"
+          }
+        ]
+      },
+      "notes": [
+        "«Вы запомнили empiezo, и хочется взять empiez- и для «мы». Произнесите Empezamos a las ocho. 🔊 В empezamos гласная основы такая же, как в empezar.»",
+        "«Так же проверяем форму для нескольких друзей. ¿Empezáis hoy? 🔊 Говорим empezáis с e в основе.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Думаю и выбираю",
+      "rows": [
+        {
+          "es": "pensar — **Pienso** en mi familia.",
+          "ru": "Я думаю о своей семье.",
+          "ipa": "penˈsaɾ · ˈpjenso en mi faˈmilja"
+        },
+        {
+          "es": "Quiero un **té**, por favor.",
+          "ru": "Мне чай, пожалуйста.",
+          "ipa": "ˈkjeɾo un ˈte poɾ faˈboɾ"
+        },
+        {
+          "es": "preferir — **Prefiero** el té.",
+          "ru": "Я предпочитаю чай.",
+          "ipa": "pɾefeˈɾiɾ · pɾeˈfjeɾo el ˈte"
+        },
+        {
+          "es": "**Preferimos** comer en casa.",
+          "ru": "Мы предпочитаем есть дома.",
+          "ipa": "pɾefeˈɾimos koˈmeɾ en ˈkasa"
+        }
+      ],
+      "notes": [
+        "«Pensar — думать. Pienso en mi familia. 🔊 По-русски думаем «о» семье, а по-испански здесь ставим en.»",
+        "«El té — чай. Quiero un té, por favor. 🔊 В кафе un té — одна порция чая. У té знак ударения отличает его на письме от знакомого te в te gusta.»",
+        "«Preferir — предпочитать. Prefiero el té. 🔊 Например, когда выбираете между чаем и кофе и чай вам больше по вкусу.»",
+        "«Можно назвать и действие: Preferimos comer en casa. 🔊 После preferimos сразу идёт инфинитив. Сравните prefiero и preferimos. 🔊»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Что вы поняли?",
+      "rows": [
+        {
+          "es": "entender — No **entiendo**.",
+          "ru": "Я не понимаю.",
+          "ipa": "entenˈdeɾ · no enˈtjendo"
+        },
+        {
+          "es": "Leo una **frase**.",
+          "ru": "Я читаю фразу.",
+          "ipa": "ˈle.o ˈuna ˈfɾase"
+        },
+        {
+          "es": "¿**Entiendes** la frase?",
+          "ru": "Ты понимаешь эту фразу?",
+          "ipa": "enˈtjendes la ˈfɾase"
+        },
+        {
+          "es": "No **entendemos** la pregunta.",
+          "ru": "Мы не понимаем вопрос.",
+          "ipa": "no entenˈdemos la pɾeˈgunta"
+        }
+      ],
+      "notes": [
+        "«Entender — понимать. No entiendo. 🔊 Полезно, если вы не поняли, что вам сказали. В entiendo меняется второе e основы.»",
+        "«La frase — фраза. Leo una frase. ¿Entiendes la frase? 🔊 С артиклем la спрашиваем о той фразе, которую только что прочитали.»",
+        "«No entendemos la pregunta. 🔊 Когда говорим за всю группу, в основе entend- обе гласные остаются на месте.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Время начала",
+      "rows": [
+        {
+          "es": "La **reunión** empieza pronto.",
+          "ru": "Совещание скоро начнётся.",
+          "ipa": "la rewˈnjon emˈpjeθa ˈpɾonto"
+        },
+        {
+          "es": "El **curso** empieza mañana.",
+          "ru": "Курс начинается завтра.",
+          "ipa": "el ˈkuɾso emˈpjeθa maˈɲana"
+        },
+        {
+          "es": "La **visita** empieza a la una.",
+          "ru": "Просмотр начинается в час.",
+          "ipa": "la biˈsita emˈpjeθa a la ˈuna"
+        }
+      ],
+      "notes": [
+        "«La reunión — встреча или совещание. La reunión empieza pronto. 🔊 Если встреча рабочая, подойдёт «совещание».»",
+        "«El curso — курс. El curso empieza mañana. 🔊 В curso ударение на первом слоге.»",
+        "«La visita — визит, посещение. Если речь о квартире, la visita может означать просмотр. La visita empieza a la una. 🔊»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Из o в ue",
+      "hint": "Возвращаемся домой и спрашиваем о цене",
+      "notes": [
+        "«В классе теперь можно сказать, что вы чего-то не поняли. А чтобы рассказать, во сколько бываете дома, пригодится глагол volver.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Начинаем с vuelvo",
+      "rows": [
+        {
+          "es": "volver — **Vuelvo** a casa tarde.",
+          "ru": "Я поздно возвращаюсь домой.",
+          "ipa": "bolˈbeɾ · ˈbwelbo a ˈkasa ˈtaɾde"
+        },
+        {
+          "es": "Hoy **vuelvo** a las ocho.",
+          "ru": "Сегодня я возвращаюсь в восемь.",
+          "ipa": "ˈoj ˈbwelbo a las ˈotʃo"
+        }
+      ],
+      "notes": [
+        "«Volver — возвращаться. Vuelvo a casa tarde. 🔊 Вы уже знаете regresar. Когда говорим о возвращении домой, подходят оба глагола.»",
+        "«Volver, vuelvo. 🔊 Здесь вместо o слышно ue. Hoy vuelvo a las ocho. 🔊 В разговоре можно опустить a casa, если и так ясно, куда вы возвращаетесь.»"
+      ]
+    },
+    {
+      "type": "conjugation",
+      "verb": "volver",
+      "ru": "возвращаться",
+      "rows": [
+        {
+          "pronoun": "yo",
+          "stem": "vuelv",
+          "ending": "o",
+          "ru": "я возвращаюсь"
+        },
+        {
+          "pronoun": "tú",
+          "stem": "vuelv",
+          "ending": "es",
+          "ru": "ты возвращаешься"
+        },
+        {
+          "pronoun": "él / ella / usted",
+          "stem": "vuelv",
+          "ending": "e",
+          "ru": "он, она возвращается"
+        },
+        {
+          "pronoun": "nosotros / nosotras",
+          "stem": "volv",
+          "ending": "emos",
+          "ru": "мы возвращаемся"
+        },
+        {
+          "pronoun": "vosotros / vosotras",
+          "stem": "volv",
+          "ending": "éis",
+          "ru": "вы возвращаетесь"
+        },
+        {
+          "pronoun": "ellos / ellas / ustedes",
+          "stem": "vuelv",
+          "ending": "en",
+          "ru": "они возвращаются"
+        }
+      ],
+      "notes": [
+        "🔊 «Vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven.»",
+        "«Как и у empezar, смотрим на две формы в середине таблицы. В volvemos и volvéis ударение на окончании, а в основе сохраняется o.»",
+        "«В вежливом обращении «вы возвращаетесь» прозвучит как vuelve к одному человеку и как vuelven к нескольким.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Когда возвращаемся?",
+      "rows": [
+        {
+          "es": "¿A qué hora **vuelves**?",
+          "ru": "Во сколько ты возвращаешься?",
+          "ipa": "a ˈke ˈoɾa ˈbwelbes"
+        },
+        {
+          "es": "Ana **vuelve** mañana.",
+          "ru": "Ана возвращается завтра.",
+          "ipa": "ˈana ˈbwelbe maˈɲana"
+        },
+        {
+          "es": "**Volvemos** a mediodía.",
+          "ru": "Мы возвращаемся в полдень.",
+          "ipa": "bolˈbemos a medjoˈdi.a"
+        },
+        {
+          "es": "¿**Volvéis** el domingo?",
+          "ru": "Вы возвращаетесь в воскресенье?",
+          "ipa": "bolˈbejs el doˈmingo"
+        },
+        {
+          "es": "**Vuelven** por la noche.",
+          "ru": "Они возвращаются ночью.",
+          "ipa": "ˈbwelben poɾ la ˈnotʃe"
+        }
+      ],
+      "notes": [
+        "«¿A qué hora vuelves? Ana vuelve mañana. 🔊 В вопросе обращаемся к другу, в ответе про Ану уже слышим vuelve, без -s.»",
+        "«Volvemos a mediodía. ¿Volvéis el domingo? 🔊 Ударение слышно на окончаниях -emos и -éis.»",
+        "«Vuelven por la noche. 🔊 Если о возвращении рассказывают от своего имени, та же фраза начнётся с volvemos.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Сон и цены",
+      "rows": [
+        {
+          "es": "**Duermo** poco entre semana.",
+          "ru": "Я мало сплю в будни.",
+          "ipa": "ˈdweɾmo ˈpoko entɾe seˈmana"
+        },
+        {
+          "es": "Hoy duermo la **siesta**.",
+          "ru": "Сегодня я посплю днём.",
+          "ipa": "ˈoj ˈdweɾmo la ˈsjesta"
+        },
+        {
+          "es": "¿Cuánto cuesta el **alquiler**?",
+          "ru": "Сколько стоит аренда?",
+          "ipa": "ˈkwanto ˈkwesta el alkiˈleɾ"
+        },
+        {
+          "es": "Las camas **cuestan** mucho.",
+          "ru": "Кровати стоят дорого.",
+          "ipa": "las ˈkamas ˈkwestan ˈmutʃo"
+        }
+      ],
+      "notes": [
+        "«Dormir — спать. Duermo poco entre semana. 🔊 Та же замена o на ue. А для «мы спим» оставляем o и берём окончание -imos: dormimos.»",
+        "«Если говорите о другом человеке, получится duerme: Carlos duerme poco. 🔊 Сравните с vuelve из таблицы.»",
+        "«La siesta — дневной сон. Hoy duermo la siesta. 🔊 Сочетание dormir la siesta значит «спать днём после обеда».»",
+        "«У costar чередование уже слышали в уроке 16. ¿Cuánto cuesta el alquiler? Las camas cuestan mucho. 🔊 El alquiler здесь — арендная плата.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Смотрим квартиру",
+      "rows": [
+        {
+          "es": "El piso tiene una **habitación**.",
+          "ru": "В квартире одна комната.",
+          "ipa": "el ˈpiso ˈtjene ˈuna abitaˈθjon"
+        },
+        {
+          "es": "La calle es **tranquila**.",
+          "ru": "Улица тихая.",
+          "ipa": "la ˈkaje ˈes tɾanˈkila"
+        },
+        {
+          "es": "El barrio es **tranquilo**.",
+          "ru": "Район тихий.",
+          "ipa": "el ˈbarjo ˈes tɾanˈkilo"
+        }
+      ],
+      "notes": [
+        "«La habitación — комната. El piso tiene una habitación. 🔊 В habitación знак ударения на последнем слоге.»",
+        "«La calle es tranquila. El barrio es tranquilo. 🔊 Окончание меняется вместе с родом, как в уроке 9.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Из e в i",
+      "hint": "Заказываем в кафе и просим повторить",
+      "notes": [
+        "«Вы уже умеете сказать No entiendo. Теперь попросим человека сказать фразу ещё раз. Заодно научимся заказывать в кафе.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Начинаем с pido",
+      "rows": [
+        {
+          "es": "pedir — **Pido** un café.",
+          "ru": "Я заказываю кофе.",
+          "ipa": "peˈdiɾ · ˈpido un kaˈfe"
+        },
+        {
+          "es": "Hoy **pido** el pescado.",
+          "ru": "Сегодня я заказываю рыбу.",
+          "ipa": "ˈoj ˈpido el pesˈkado"
+        }
+      ],
+      "notes": [
+        "«Pedir — просить о чём-то, а в кафе ещё и заказывать. Pido un café. 🔊 В pido вместо e слышим i.»",
+        "«Hoy pido el pescado. 🔊 Так можно сказать другому человеку за столом, когда вы уже выбрали блюдо.»"
+      ]
+    },
+    {
+      "type": "conjugation",
+      "verb": "pedir",
+      "ru": "просить",
+      "rows": [
+        {
+          "pronoun": "yo",
+          "stem": "pid",
+          "ending": "o",
+          "ru": "я прошу"
+        },
+        {
+          "pronoun": "tú",
+          "stem": "pid",
+          "ending": "es",
+          "ru": "ты просишь"
+        },
+        {
+          "pronoun": "él / ella / usted",
+          "stem": "pid",
+          "ending": "e",
+          "ru": "просит / вы просите"
+        },
+        {
+          "pronoun": "nosotros / nosotras",
+          "stem": "ped",
+          "ending": "imos",
+          "ru": "мы просим"
+        },
+        {
+          "pronoun": "vosotros / vosotras",
+          "stem": "ped",
+          "ending": "ís",
+          "ru": "вы просите"
+        },
+        {
+          "pronoun": "ellos / ellas / ustedes",
+          "stem": "pid",
+          "ending": "en",
+          "ru": "они просят / вы просите"
+        }
+      ],
+      "notes": [
+        "🔊 «Pido, pides, pide, pedimos, pedís, piden.»",
+        "«У pedir вместо e появляется одна гласная, i. В pedimos и pedís ударение на окончании и в основе остаётся e.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Что заказываем?",
+      "rows": [
+        {
+          "es": "¿Qué **pides**?",
+          "ru": "Что ты заказываешь?",
+          "ipa": "ˈke ˈpides"
+        },
+        {
+          "es": "Ana **pide** un té.",
+          "ru": "Ана заказывает чай.",
+          "ipa": "ˈana ˈpide un ˈte"
+        },
+        {
+          "es": "**Pedimos** el pescado.",
+          "ru": "Мы заказываем рыбу.",
+          "ipa": "peˈdimos el pesˈkado"
+        },
+        {
+          "es": "¿**Pedís** café?",
+          "ru": "Вы заказываете кофе?",
+          "ipa": "peˈdis kaˈfe"
+        },
+        {
+          "es": "**Piden** dos cafés.",
+          "ru": "Они заказывают два кофе.",
+          "ipa": "ˈpiden ˈdos kaˈfes"
+        }
+      ],
+      "notes": [
+        "«В кафе «Что ты заказываешь?» — ¿Qué pides? 🔊 Друг может ответить за всю компанию: Pedimos el pescado. 🔊»",
+        "«Ana pide un té. Piden dos cafés. 🔊 В первой фразе заказывает один человек, во второй слышно окончание -n, и речь идёт о нескольких людях.»",
+        "«¿Pedís café? 🔊 Так спросим нескольких друзей, заказывают ли они кофе.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Просьбы в классе и кафе",
+      "rows": [
+        {
+          "es": "repetir — **Repito** la frase.",
+          "ru": "Я повторяю фразу.",
+          "ipa": "repeˈtiɾ · reˈpito la ˈfɾase"
+        },
+        {
+          "es": "¿Puedes **repetir**, por favor?",
+          "ru": "Можешь повторить, пожалуйста?",
+          "ipa": "ˈpwedes repeˈtiɾ poɾ faˈboɾ"
+        },
+        {
+          "es": "¿Puedes repetir más **despacio**?",
+          "ru": "Можешь повторить помедленнее?",
+          "ipa": "ˈpwedes repeˈtiɾ ˈmas desˈpaθjo"
+        },
+        {
+          "es": "Pido la **cuenta**.",
+          "ru": "Я прошу счёт.",
+          "ipa": "ˈpido la ˈkwenta"
+        },
+        {
+          "es": "Pido **ayuda**.",
+          "ru": "Я прошу о помощи.",
+          "ipa": "ˈpido aˈjuda"
+        }
+      ],
+      "notes": [
+        "«Repetir — повторять. Repito la frase. 🔊 В repito ударение падает на pi. На месте i в основе repetir было второе e.»",
+        "«¿Puedes repetir, por favor? 🔊 Скажите так, если не расслышали собеседника. После puedes ставим инфинитив repetir.»",
+        "«Despacio — медленно. Если нужно помедленнее, добавляем знакомое más: ¿Puedes repetir más despacio? 🔊»",
+        "«А что ещё можно попросить? La cuenta — счёт. La ayuda — помощь. Pido la cuenta. Pido ayuda. 🔊 Ayuda похоже на знакомое ayudar — помогать.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Из u в ue",
+      "hint": "Говорим, во что играем",
+      "notes": [
+        "«Мы уже можем попросить собеседника говорить помедленнее. Напоследок поговорим о том, во что играем.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Начинаем с juego",
+      "rows": [
+        {
+          "es": "**Juego** al **fútbol**.",
+          "ru": "Я играю в футбол.",
+          "ipa": "ˈxwego al ˈfutbol",
+          "expression": {
+            "es": "jugar al fútbol",
+            "ru": "играть в футбол",
+            "ipa": "xuˈgaɾ al ˈfutbol"
+          }
+        },
+        {
+          "es": "**Juego** al **tenis**.",
+          "ru": "Я играю в теннис.",
+          "ipa": "ˈxwego al ˈtenis",
+          "expression": {
+            "es": "jugar al tenis",
+            "ru": "играть в теннис",
+            "ipa": "xuˈgaɾ al ˈtenis"
+          }
+        },
+        {
+          "es": "**Juego** con mis amigos.",
+          "ru": "Я играю с друзьями.",
+          "ipa": "ˈxwego kon mis aˈmigos"
+        }
+      ],
+      "notes": [
+        "«Jugar — играть. В форме «я» получаем juego. 🔊 В jugar в основе u, а в juego слышится ue.»",
+        "«Jugar al fútbol. Juego al fútbol. 🔊 Fútbol — футбол, ударение на первом слоге. В этой фразе a и el сливаются в al.»",
+        "«С tenis то же сочетание: Juego al tenis. 🔊 А если хотите сказать, с кем играете, добавьте con. Juego con mis amigos. 🔊»"
+      ]
+    },
+    {
+      "type": "conjugation",
+      "verb": "jugar",
+      "ru": "играть",
+      "rows": [
+        {
+          "pronoun": "yo",
+          "stem": "jueg",
+          "ending": "o",
+          "ru": "я играю"
+        },
+        {
+          "pronoun": "tú",
+          "stem": "jueg",
+          "ending": "as",
+          "ru": "ты играешь"
+        },
+        {
+          "pronoun": "él / ella / usted",
+          "stem": "jueg",
+          "ending": "a",
+          "ru": "играет / вы играете"
+        },
+        {
+          "pronoun": "nosotros / nosotras",
+          "stem": "jug",
+          "ending": "amos",
+          "ru": "мы играем"
+        },
+        {
+          "pronoun": "vosotros / vosotras",
+          "stem": "jug",
+          "ending": "áis",
+          "ru": "вы играете"
+        },
+        {
+          "pronoun": "ellos / ellas / ustedes",
+          "stem": "jueg",
+          "ending": "an",
+          "ru": "играют / вы играете"
+        }
+      ],
+      "notes": [
+        "🔊 «Juego, juegas, juega, jugamos, jugáis, juegan.»",
+        "«Проверим две знакомые строки. В jugamos и jugáis ударение на окончании. В основе по-прежнему u.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Во что играем?",
+      "rows": [
+        {
+          "es": "¿**Juegas** al fútbol?",
+          "ru": "Ты играешь в футбол?",
+          "ipa": "ˈxwegas al ˈfutbol"
+        },
+        {
+          "es": "Ana **juega** al tenis.",
+          "ru": "Ана играет в теннис.",
+          "ipa": "ˈana ˈxwega al ˈtenis"
+        },
+        {
+          "es": "**Jugamos** los viernes.",
+          "ru": "Мы играем по пятницам.",
+          "ipa": "xuˈgamos los ˈbjeɾnes"
+        },
+        {
+          "es": "¿**Jugáis** hoy?",
+          "ru": "Вы сегодня играете?",
+          "ipa": "xuˈgajs ˈoj"
+        },
+        {
+          "es": "Los niños **juegan** al fútbol.",
+          "ru": "Дети играют в футбол.",
+          "ipa": "los ˈniɲos ˈxwegan al ˈfutbol"
+        }
+      ],
+      "notes": [
+        "«¿Juegas al fútbol? Ana juega al tenis. 🔊 Слышите разницу на конце глагола? С -s обращаемся к собеседнику, без -s говорим об Ане.»",
+        "«Jugamos los viernes. ¿Jugáis hoy? 🔊 С los viernes говорим о привычке, с hoy — о сегодняшнем дне.»",
+        "«Los niños juegan al fútbol. 🔊 Если хотите добавить время, можно сказать los sábados или por la tarde.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Игры и привычки",
+      "rows": [
+        {
+          "es": "Juego al **baloncesto**.",
+          "ru": "Я играю в баскетбол.",
+          "ipa": "ˈxwego al balonˈθesto"
+        },
+        {
+          "es": "Jugamos al **ajedrez**.",
+          "ru": "Мы играем в шахматы.",
+          "ipa": "xuˈgamos al axeˈdɾeθ"
+        },
+        {
+          "es": "Juego los **sábados**.",
+          "ru": "Я играю по субботам.",
+          "ipa": "ˈxwego los ˈsabados"
+        }
+      ],
+      "notes": [
+        "«El baloncesto — баскетбол, el ajedrez — шахматы. Juego al baloncesto. Jugamos al ajedrez. 🔊 В обоих примерах слышим al.»",
+        "«В ajedrez ударение в конце. В кастильском произношении z звучит как английское th в think.»",
+        "«Juego los sábados. 🔊 Теперь скажите, во что вы играете и в какой день недели. Начните с Juego al и добавьте день с los.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Практика",
+      "hint": "Фраза по-русски → пауза → скажите вслух по-испански",
+      "notes": [
+        "«Теперь практика. Вы видите фразу по-русски — пока идёт полоска, скажите её вслух по-испански. Потом появится ответ. Не бойтесь ошибиться: главное — говорить.»"
+      ]
+    },
+    {
+      "type": "practice",
+      "group": "Начинаем и понимаем",
+      "phrase": {
+        "ru": "Я не понимаю.",
+        "es": "No entiendo.",
+        "alternatives": [
+          "No comprendo."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Начинаем и понимаем",
+      "phrase": {
+        "ru": "Она хочет читать.",
+        "es": "Ella quiere leer.",
+        "alternatives": [
+          "Quiere leer."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Начинаем и понимаем",
+      "phrase": {
+        "ru": "Мы начинаем поздно.",
+        "es": "Empezamos tarde."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Начинаем и понимаем",
+      "phrase": {
+        "ru": "Я предпочитаю читать.",
+        "es": "Prefiero leer."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Начинаем и понимаем",
+      "phrase": {
+        "ru": "Мне нужно учить испанский.",
+        "es": "Necesito estudiar español.",
+        "alternatives": [
+          "Tengo que estudiar español."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Начинаем и понимаем",
+      "phrase": {
+        "ru": "Вам нужно работать в субботу?",
+        "es": "¿Tenéis que trabajar el sábado?",
+        "hint": "к нескольким друзьям"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Начинаем и понимаем",
+      "phrase": {
+        "ru": "Завтра у нас занятие в восемь.",
+        "es": "Mañana tenemos clase a las ocho.",
+        "alternatives": [
+          "Tenemos clase mañana a las ocho."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Начинаем и понимаем",
+      "phrase": {
+        "ru": "Во сколько начинается совещание? — В десять.",
+        "es": "¿A qué hora empieza la reunión? — A las diez."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Возвращаемся и спим",
+      "phrase": {
+        "ru": "Я поздно возвращаюсь домой.",
+        "es": "Vuelvo a casa tarde.",
+        "hint": "volver",
+        "alternatives": [
+          "Vuelvo tarde a casa."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Возвращаемся и спим",
+      "phrase": {
+        "ru": "Он мало спит.",
+        "es": "Duerme poco.",
+        "alternatives": [
+          "Él duerme poco."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Возвращаемся и спим",
+      "phrase": {
+        "ru": "Мы возвращаемся завтра.",
+        "es": "Volvemos mañana.",
+        "hint": "volver",
+        "alternatives": [
+          "Mañana volvemos."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Возвращаемся и спим",
+      "phrase": {
+        "ru": "По воскресеньям я люблю поспать.",
+        "es": "Los domingos me gusta dormir.",
+        "alternatives": [
+          "Me gusta dormir los domingos."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Возвращаемся и спим",
+      "phrase": {
+        "ru": "Ты можешь быть дома в восемь?",
+        "es": "¿Puedes estar en casa a las ocho?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Возвращаемся и спим",
+      "phrase": {
+        "ru": "Нам нужно вернуться в восемь.",
+        "es": "Tenemos que regresar a las ocho.",
+        "hint": "regresar",
+        "alternatives": [
+          "Necesitamos regresar a las ocho."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Возвращаемся и спим",
+      "phrase": {
+        "ru": "Почему ты поздно возвращаешься? — Потому что поздно заканчиваю.",
+        "es": "¿Por qué vuelves tarde? — Porque termino tarde.",
+        "hint": "volver"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Возвращаемся и спим",
+      "phrase": {
+        "ru": "Сколько стоят книги? — Двадцать евро.",
+        "es": "¿Cuánto cuestan los libros? — Veinte euros."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Просим и играем",
+      "phrase": {
+        "ru": "Я заказываю чай.",
+        "es": "Pido un té.",
+        "hint": "в кафе",
+        "alternatives": [
+          "Pido té."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Просим и играем",
+      "phrase": {
+        "ru": "Мы просим счёт.",
+        "es": "Pedimos la cuenta."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Просим и играем",
+      "phrase": {
+        "ru": "Я могу сделать фотографию.",
+        "es": "Puedo hacer una foto."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Просим и играем",
+      "phrase": {
+        "ru": "Ты можешь сказать правду?",
+        "es": "¿Puedes decir la verdad?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Просим и играем",
+      "phrase": {
+        "ru": "Можешь повторить, пожалуйста?",
+        "es": "¿Puedes repetir, por favor?",
+        "alternatives": [
+          "Por favor, ¿puedes repetir?"
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Просим и играем",
+      "phrase": {
+        "ru": "Мы хотим позавтракать в полдень.",
+        "es": "Queremos desayunar a mediodía."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Просим и играем",
+      "phrase": {
+        "ru": "Что написано в сообщении?",
+        "es": "¿Qué dice el mensaje?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Просим и играем",
+      "phrase": {
+        "ru": "Вы играете в баскетбол? — Да, по пятницам.",
+        "es": "¿Jugáis al baloncesto? — Sí, los viernes.",
+        "hint": "к нескольким друзьям"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "У меня есть адрес.",
+        "es": "Tengo la dirección."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "В квартире два окна.",
+        "es": "El piso tiene dos ventanas.",
+        "alternatives": [
+          "Hay dos ventanas en el piso."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Я живу в центре Мадрида.",
+        "es": "Vivo en el centro de Madrid."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Мне нравится готовить по выходным.",
+        "es": "Me gusta cocinar los fines de semana.",
+        "alternatives": [
+          "Los fines de semana me gusta cocinar."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Моя квартира меньше твоей.",
+        "es": "Mi piso es más pequeño que tu piso."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Я не знаю, где мой телефон.",
+        "es": "No sé dónde está mi teléfono.",
+        "alternatives": [
+          "No sé dónde está mi móvil."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Я хочу купить книгу, но она дорогая.",
+        "es": "Quiero comprar un libro, pero es caro.",
+        "alternatives": [
+          "Quiero comprar el libro, pero es caro."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Завтра утром я собираюсь позвонить.",
+        "es": "Mañana por la mañana voy a llamar.",
+        "alternatives": [
+          "Voy a llamar mañana por la mañana."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Мне нужно быть дома в шесть.",
+        "es": "Tengo que estar en casa a las seis.",
+        "alternatives": [
+          "Necesito estar en casa a las seis."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Ты можешь повторить помедленнее?",
+        "es": "¿Puedes repetir más despacio?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Во сколько у нас занятие? — В половине десятого.",
+        "es": "¿A qué hora tenemos clase? — A las nueve y media."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Всё вместе",
+      "phrase": {
+        "ru": "Ты играешь в футбол? — Да, с друзьями.",
+        "es": "¿Juegas al fútbol? — Sí, con mis amigos."
+      }
+    },
+    {
+      "type": "section",
+      "title": "Мини-диалог",
+      "notes": [
+        "«А теперь послушаем, как Ана и Карлос уточняют время просмотра квартиры. Все слова вы уже знаете.»",
+        "«Помните, они пошли на улицу Майор? Теперь они уже у дома и смотрят сообщение о времени просмотра.»"
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "Перед просмотром",
+      "lines": [
+        {
+          "speaker": "ana",
+          "es": "Aquí está el piso. ¿Qué dice el mensaje?",
+          "ru": "Вот и квартира. Что написано в сообщении?"
+        },
+        {
+          "speaker": "carlos",
+          "es": "No **entiendo**. ¿A qué hora es la visita?",
+          "ru": "Я не понимаю. Во сколько просмотр?"
+        },
+        {
+          "speaker": "ana",
+          "es": "La visita **empieza** a la una.",
+          "ru": "Просмотр начинается в час."
+        },
+        {
+          "speaker": "carlos",
+          "es": "¿Puedes **repetir**, por favor?",
+          "ru": "Можешь повторить, пожалуйста?"
+        }
+      ],
+      "notes": [
+        "🔊 Проиграть диалог целиком, потом по репликам.",
+        "«No entiendo. 🔊 Карлос не понял сообщение. Ана называет время, а Карлос просит повторить, чтобы его не перепутать.»"
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "Перед просмотром",
+      "lines": [
+        {
+          "speaker": "ana",
+          "es": "A la una. ¿Vamos al bar?",
+          "ru": "В час. Пойдём в бар?"
+        },
+        {
+          "speaker": "carlos",
+          "es": "Sí. ¿**Pedimos** un café?",
+          "ru": "Да. Закажем кофе?"
+        },
+        {
+          "speaker": "ana",
+          "es": "Yo **prefiero** un té.",
+          "ru": "Я лучше чай."
+        },
+        {
+          "speaker": "carlos",
+          "es": "Bien. **Volvemos** a la una.",
+          "ru": "Хорошо. Вернёмся в час."
+        }
+      ],
+      "notes": [
+        "«¿Pedimos un café? 🔊 Карлос предлагает заказать кофе. Ана отвечает Yo prefiero un té. 🔊 Здесь yo подчёркивает её собственный выбор.»",
+        "«Volvemos a la una. 🔊 Карлос говорит о плане вернуться сюда в час. Слышите o в основе volvemos?»"
+      ]
+    },
+    {
+      "type": "final",
+      "title": "Теперь вы умеете",
+      "bullets": [
+        "Говорить, во сколько что-то начинается: la clase empieza a las nueve",
+        "Сказать, что не поняли, и попросить повторить: no entiendo, ¿puedes repetir?",
+        "Рассказывать, когда возвращаетесь домой: vuelvo a casa tarde",
+        "Говорить о выборе и привычках: prefiero el té, juego al fútbol"
+      ],
+      "nextTitle": "Следующий урок",
+      "nextText": "Урок 6: что вам нравится — gusta и gustan",
+      "outro": "¡Hasta luego!",
+      "notes": [
+        "🎥 КАМЕРА",
+        "«Теперь вы можете сказать, когда начинается занятие, что предпочитаете заказать и во что играете с друзьями.»",
+        "«Попробуйте рассказать, во сколько вы обычно возвращаетесь домой. Начните с Vuelvo a casa, а потом скажите ту же фразу за двоих: Volvemos a casa.»",
+        "«В следующем уроке научимся говорить, какие вещи нам нравятся. Разберём, когда нужно gusta, а когда gustan. ¡Hasta luego!»"
+      ]
+    }
+  ]
+}
