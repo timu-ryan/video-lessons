@@ -104,7 +104,8 @@
     {
       "es": "jugar",
       "ru": "играть",
-      "pos": "verb"
+      "pos": "verb",
+      "ipa": "xuˈgaɾ"
     },
     {
       "es": "el fútbol",
@@ -156,6 +157,87 @@
       "name": "Всё вместе"
     }
   ],
+  "summary": {
+    "phrases": [
+      {
+        "es": "La clase **empieza** a las nueve.",
+        "ru": "Занятие начинается в девять.",
+        "ipa": "la ˈklase emˈpjeθa a las ˈnwebe"
+      },
+      {
+        "es": "Hoy **empezamos** temprano.",
+        "ru": "Сегодня мы начинаем рано.",
+        "ipa": "ˈoj empeˈθamos temˈpɾano"
+      },
+      {
+        "es": "¿**Entiendes** la frase?",
+        "ru": "Ты понимаешь эту фразу?",
+        "ipa": "enˈtjendes la ˈfɾase"
+      },
+      {
+        "es": "¿A qué hora **vuelves**?",
+        "ru": "Во сколько ты возвращаешься?",
+        "ipa": "a ˈke ˈoɾa ˈbwelbes"
+      },
+      {
+        "es": "**Volvemos** a mediodía.",
+        "ru": "Мы возвращаемся в полдень.",
+        "ipa": "bolˈbemos a medjoˈdi.a"
+      },
+      {
+        "es": "Pido la **cuenta**.",
+        "ru": "Я прошу счёт.",
+        "ipa": "ˈpido la ˈkwenta"
+      },
+      {
+        "es": "¿Puedes repetir más **despacio**?",
+        "ru": "Можешь повторить помедленнее?",
+        "ipa": "ˈpwedes repeˈtiɾ ˈmas desˈpaθjo"
+      },
+      {
+        "es": "**Juego** al **fútbol**.",
+        "ru": "Я играю в футбол.",
+        "ipa": "ˈxwego al ˈfutbol"
+      },
+      {
+        "es": "**Jugamos** los viernes.",
+        "ru": "Мы играем по пятницам.",
+        "ipa": "xuˈgamos los ˈbjeɾnes"
+      }
+    ],
+    "rule": "В настоящем времени у глаголов урока меняется гласная основы: **e → ie** (empiezo), **o → ue** (vuelvo), **e → i** (pido), **u → ue** (juego). С **nosotros** и **vosotros** гласная остаётся как в инфинитиве.",
+    "mistake": {
+      "wrong": {
+        "es": "**Empiezamos** a las ocho."
+      },
+      "right": {
+        "es": "**Empezamos** a las ocho.",
+        "ru": "Мы начинаем в восемь."
+      }
+    },
+    "practice": [
+      {
+        "ru": "Мы начинаем поздно.",
+        "es": "Empezamos tarde."
+      },
+      {
+        "ru": "Мы возвращаемся завтра.",
+        "es": "Volvemos mañana.",
+        "hint": "volver",
+        "alternatives": [
+          "Mañana volvemos."
+        ]
+      },
+      {
+        "ru": "Мы просим счёт.",
+        "es": "Pedimos la cuenta."
+      },
+      {
+        "ru": "Ты играешь в футбол? — Да, с друзьями.",
+        "es": "¿Juegas al fútbol? — Sí, con mis amigos."
+      }
+    ]
+  },
   "slides": [
     {
       "type": "title",

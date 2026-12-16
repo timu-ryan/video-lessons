@@ -1,0 +1,116 @@
+{
+  "number": 19,
+  "expressions": [
+    {
+      "es": "No entiendo ni papa.",
+      "ipa": "no enˈtjendo ni ˈpapa",
+      "ru": "Я вообще ничего не понимаю.",
+      "note": "Разговорная фраза. Так можно сказать другу, когда вам совсем непонятно, о чём речь.",
+      "example": { "es": "¿Entiendes el mensaje? — No entiendo ni papa.", "ru": "Понимаешь сообщение? — Вообще ничего не понимаю." }
+    },
+    {
+      "es": "¿Me pones un café?",
+      "ipa": "me ˈpones un kaˈfe",
+      "ru": "Можно мне кофе?",
+      "note": "Так можно заказать кофе у стойки. В форме pones обращаемся на «ты». Для вежливости можно добавить por favor.",
+      "example": { "es": "Buenos días. ¿Me pones un café, por favor?", "ru": "Доброе утро. Можно мне кофе, пожалуйста?" }
+    },
+    {
+      "es": "¿Echamos una partida?",
+      "ipa": "eˈtʃamos ˈuna paɾˈtida",
+      "ru": "Сыграем партию?",
+      "note": "Так можно предложить сыграть одну партию. Чтобы назвать игру, добавьте de и её название.",
+      "example": { "es": "¿Echamos una partida de ajedrez?", "ru": "Сыграем партию в шахматы?" }
+    }
+  ],
+  "exercises": [
+    {
+      "type": "translate",
+      "title": "Переведите на испанский",
+      "tasks": [
+        { "ru": "Во сколько начинается курс испанского?", "es": "¿A qué hora empieza el curso de español?" },
+        { "ru": "По субботам мы играем в теннис в шесть.", "es": "Los sábados jugamos al tenis a las seis.", "alternatives": ["Jugamos al tenis a las seis los sábados."] },
+        { "ru": "Сегодня я заказываю чай, а Карлос заказывает рыбу.", "es": "Hoy yo pido un té y Carlos pide el pescado.", "alternatives": ["Hoy pido un té y Carlos pide el pescado."] },
+        { "ru": "Ты знаешь, во сколько придёт Ана?", "es": "¿Sabes a qué hora viene Ana?", "alternatives": ["¿Sabes a qué hora llega Ana?"] },
+        { "ru": "Моя комната больше, но аренда дороже.", "es": "Mi habitación es más grande, pero el alquiler es más caro." }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Исправьте одну ошибку",
+      "tasks": [
+        { "wrong": "No entendo el mensaje.", "es": "No **entiendo** el mensaje.", "ru": "Я не понимаю сообщение.", "why": "В форме yo у entender гласная e меняется на ie." },
+        { "wrong": "¿Duermís bien en casa?", "es": "¿**Dormís** bien en casa?", "ru": "Вы хорошо спите дома?", "why": "У vosotros сохраняется o из инфинитива dormir." },
+        { "wrong": "Los domingos juegamos al ajedrez.", "es": "Los domingos **jugamos** al ajedrez.", "ru": "По воскресеньям мы играем в шахматы.", "why": "У nosotros сохраняется u из инфинитива jugar." },
+        { "wrong": "La visita es a las una y media.", "es": "La visita es **a la** una y media.", "ru": "Просмотр в половине второго.", "why": "Когда называем время с una, говорим a la." },
+        { "wrong": "Yo trayo las llaves de casa.", "es": "Yo **traigo** las llaves de casa.", "ru": "Я приношу ключи от дома.", "why": "Форма yo у traer — traigo." }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Выберите форму pedir",
+      "options": ["pide", "pedimos", "piden"],
+      "tasks": [
+        { "es": "Mi padre ___ un café y mi madre quiere un té.", "answer": "pide", "ru": "Мой папа заказывает кофе, а мама хочет чай." },
+        { "es": "Ana y yo ___ dos tés.", "answer": "pedimos", "ru": "Мы с Аной заказываем два чая." },
+        { "es": "Mis amigos ___ la cuenta.", "answer": "piden", "ru": "Мои друзья просят счёт." },
+        { "es": "Nosotros ___ ayuda al profesor.", "answer": "pedimos", "ru": "Мы просим преподавателя о помощи." },
+        { "es": "Carlos ___ pescado los viernes.", "answer": "pide", "ru": "Карлос заказывает рыбу по пятницам." }
+      ]
+    },
+    {
+      "type": "read",
+      "title": "Переведите на русский",
+      "tasks": [
+        { "es": "Mi padre vuelve del trabajo a las nueve y duerme poco.", "ru": "Мой папа возвращается с работы в девять и мало спит." },
+        { "es": "No entendemos la pregunta y pedimos ayuda.", "ru": "Мы не понимаем вопрос и просим помощи." },
+        { "es": "El mensaje dice que la visita es a la una y media.", "ru": "В сообщении сказано, что просмотр в половине второго." },
+        { "es": "No conozco a tu hermano, pero sé dónde trabaja.", "ru": "Я не знаком с твоим братом, но знаю, где он работает." },
+        { "es": "El piso del centro es más caro que el piso de Ana.", "ru": "Квартира в центре дороже, чем квартира Аны." }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Партия до просмотра",
+    "lines": [
+      { "speaker": "Ana", "es": "¿Qué pides, Carlos?", "ru": "Что заказываешь, Карлос?" },
+      { "speaker": "Carlos", "es": "¿Me pones un café, por favor? Y un té.", "ru": "Можно мне кофе, пожалуйста? И чай." },
+      { "speaker": "Ana", "es": "Gracias. ¿Entiendes el mensaje de la visita?", "ru": "Спасибо. Ты понимаешь сообщение о просмотре?" },
+      { "speaker": "Carlos", "es": "No entiendo ni papa. ¿A la una o a las dos?", "ru": "Вообще ничего не понимаю. В час или в два?" },
+      { "speaker": "Ana", "es": "A la una. ¿Qué hora es?", "ru": "В час. Который час?" },
+      { "speaker": "Carlos", "es": "Es la una menos cuarto. ¿Echamos una partida de ajedrez?", "ru": "Без четверти час. Сыграем партию в шахматы?" },
+      { "speaker": "Ana", "es": "¿Ahora? Pedimos la cuenta y volvemos al piso.", "ru": "Сейчас? Просим счёт и возвращаемся к квартире." },
+      { "speaker": "Carlos", "es": "¿Y el ajedrez?", "ru": "А шахматы?" },
+      { "speaker": "Ana", "es": "Mañana. La visita empieza en quince minutos.", "ru": "Завтра. Просмотр начинается через пятнадцать минут." }
+    ],
+    "questions": [
+      { "question": "¿Qué pide Carlos en el bar?", "answer": "Pide un café y un té." },
+      { "question": "¿A qué hora empieza la visita?", "answer": "A la una." },
+      { "question": "¿A qué quieren jugar mañana?", "answer": "Al ajedrez." }
+    ]
+  },
+  "phrases": [
+    { "es": "Yo duermo poco. Mi gato duerme por los dos.", "ru": "Я сплю мало. Мой кот спит за двоих." },
+    { "es": "La reunión empieza en cinco minutos y yo estoy en casa.", "ru": "Совещание начинается через пять минут, а я дома." },
+    { "es": "Jugamos al ajedrez en la cocina. Mi gato quiere jugar también.", "ru": "Мы играем в шахматы на кухне. Мой кот тоже хочет играть." },
+    { "es": "Pido dos cafés. Mi madre prefiere el té.", "ru": "Я заказываю два кофе. Мама предпочитает чай." }
+  ],
+  "culture": {
+    "kind": "refrán",
+    "title": "Лучше поздно, чем никогда",
+    "es": "Más vale tarde que nunca.",
+    "ipa": "ˈmas ˈbale ˈtaɾde ke ˈnunka",
+    "ru": "Лучше поздно, чем никогда.",
+    "text": "В испанском есть та же пословица, что и в русском. Ею можно подбодрить друга, который давно хотел начать учить испанский и наконец взялся за уроки. Nunca значит «никогда». Как строить с ним фразы, разберём в уроке 8 уровня A1."
+  },
+  "yourTurn": {
+    "task": "Напишите четыре фразы другу. Скажите, во сколько начинается ваше занятие и когда вы возвращаетесь домой. Затем расскажите, что вы с другом заказываете после занятия и во что играете в выходные.",
+    "template": ["La clase empieza…", "Vuelvo a casa…", "Pedimos…", "Jugamos al…"],
+    "model": [
+      { "es": "La clase empieza a las diez.", "ru": "Занятие начинается в десять." },
+      { "es": "Vuelvo a casa a las dos.", "ru": "Я возвращаюсь домой в два." },
+      { "es": "Pedimos un café y un té después de clase.", "ru": "После занятия мы заказываем кофе и чай." },
+      { "es": "Jugamos al baloncesto los sábados.", "ru": "Мы играем в баскетбол по субботам." }
+    ]
+  }
+}
