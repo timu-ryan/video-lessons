@@ -203,16 +203,16 @@ export interface Speaker {
 }
 
 export interface Lesson {
-  /** Ключ реестра и часть адреса: урок `#/lesson/1/0/0`, практика `#/lesson/p1/0/0`. */
+  /** Ключ реестра и часть адреса: 1, p1 или t1. */
   id: string
-  kind: 'lesson' | 'practice'
-  /** Сквозной номер в курсе — урока или практики, у них своя нумерация. */
+  kind: 'lesson' | 'practice' | 'thematic'
+  /** Сквозной номер в своей серии. */
   number: number
   part?: number
   /** Только у практики: урок, после которого она стоит. */
   afterLesson?: number
   level: Level
-  /** Номер внутри уровня — как в плане курса. */
+  /** Номер внутри уровня по плану курса; для тематических уроков равен number. */
   planLesson: number
   title: string
   summary?: SummarySource

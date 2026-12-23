@@ -18,6 +18,8 @@ export function HomeScreen() {
   useSettings()
 
   const course = titleOf(lessonList[0])?.course
+  const courseLessons = lessonList.filter((lesson) => lesson.kind !== 'thematic')
+  const thematicLessons = lessonList.filter((lesson) => lesson.kind === 'thematic')
 
   return (
     <div
@@ -70,7 +72,13 @@ export function HomeScreen() {
         </header>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-          {lessonList.map((lesson) => (
+          {courseLessons.map((lesson) => (
+            <LessonCard key={lesson.id} lesson={lesson} />
+          ))}
+          {thematicLessons.length > 0 && (
+            <h2 style={{ margin: '32px 0 0', fontSize: 28 }}>Испанский по темам</h2>
+          )}
+          {thematicLessons.map((lesson) => (
             <LessonCard key={lesson.id} lesson={lesson} />
           ))}
         </div>
@@ -138,7 +146,9 @@ function LessonCard({ lesson }: { lesson: Lesson }) {
               color: 'var(--accent)',
             }}
           >
-            {lesson.kind === 'practice'
+            {lesson.kind === 'thematic'
+              ? `Тема ${lesson.number} · ${lesson.level}`
+              : lesson.kind === 'practice'
               ? `Практика ${lesson.number} · ${lesson.level}, после урока ${lesson.afterLesson}`
               : `Урок ${lesson.id} · ${lesson.level}, урок ${numberWithPart(lesson.planLesson, lesson.part)}`}
           </div>
@@ -209,7 +219,7 @@ function LessonCard({ lesson }: { lesson: Lesson }) {
         >
           Окно докладчика
         </button>
-        {lesson.summary && (
+        {lesson.summary && lesson.kind !== 'thematic' && (
           <a
             href={instagramHash(lesson.id)}
             style={{

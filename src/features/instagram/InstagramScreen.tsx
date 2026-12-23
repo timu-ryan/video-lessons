@@ -30,7 +30,7 @@ import {
 import { loadTopics, presetTopics, saveTopic } from './topics'
 import './instagram.css'
 
-const lessons = lessonList.filter((lesson): lesson is CarouselLesson => Boolean(lesson.summary))
+const lessons = lessonList.filter((lesson): lesson is CarouselLesson => lesson.kind !== 'thematic' && Boolean(lesson.summary))
 const cardKinds = Object.keys(CARD_LABELS) as CardKind[]
 
 export function InstagramScreen({ lessonId, topicId }: { lessonId?: string; topicId?: string }) {

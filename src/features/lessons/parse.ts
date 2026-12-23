@@ -321,25 +321,11 @@ function vocabulary(file: string, raw: Record<string, unknown>): void {
 /**
  * Практический урок: имя practice-NN.json ⇔ kind: "practice", есть afterLesson,
  * новых слов и грамматики нет. Типы слайдов проверяются ниже, вместе со слайдами.
- * @returns true, если это практика
  */
-function practiceFields(file: string, raw: Record<string, unknown>): boolean {
-  if (raw.kind !== undefined && raw.kind !== 'practice') {
-    throw new LessonError(file, `kind — только "practice" или нет поля, а не «${String(raw.kind)}»`)
-  }
-  const isPractice = raw.kind === 'practice'
-  const practiceFile = /^practice-\d+\.json$/.test(file)
-  if (isPractice !== practiceFile) {
-    throw new LessonError(
-      file,
-      practiceFile
-        ? 'в файле practice-NN.json нужен kind: "practice"'
-        : 'kind: "practice" — только в файле practice-NN.json',
-    )
-  }
-  if (!isPractice) {
+function practiceFields(file: string, raw: Record<string, unknown>): void {
+  if (raw.kind !== 'practice') {
     if (raw.afterLesson !== undefined) throw new LessonError(file, 'afterLesson бывает только у практики')
-    return false
+    return
   }
 
   if (!Number.isInteger(raw.afterLesson) || (raw.afterLesson as number) <= 0) {
@@ -351,7 +337,6 @@ function practiceFields(file: string, raw: Record<string, unknown>): boolean {
       throw new LessonError(file, `в практике нет нового: ${key} — пустой массив или нет поля`)
     }
   }
-  return true
 }
 
 export function count(where: string, items: unknown[], key: string, range: { min: number; max: number }): void {
@@ -432,12 +417,16 @@ function handoutTables(file: string, raw: Record<string, unknown>): void {
  * @param file имя файла — попадает в текст ошибки
  */
 export function parseLesson(file: string, raw: unknown): LessonSource {
-  const name = /^(lesson|practice)-(\d+(?:\.[1-9]\d*)?)\.json$/.exec(file)
+  const name = /^(lesson|practice|thematic)-(\d+(?:\.[1-9]\d*)?)\.json$/.exec(file)
   const expected = parseLessonNumber(name?.[2] ?? '')
-  if (!expected || (name?.[1] === 'practice' && expected.part !== undefined)) {
-    throw new LessonError(file, 'имя не по шаблону lesson-NN.json, lesson-NN.P.json или practice-NN.json')
+  if (!expected || (name?.[1] !== 'lesson' && expected.part !== undefined)) {
+    throw new LessonError(file, 'имя не по шаблону lesson-NN.json, lesson-NN.P.json, practice-NN.json или thematic-NN.json')
   }
   if (!isObject(raw)) throw new LessonError(file, 'на верхнем уровне ожидался объект урока')
+  const expectedKind = name?.[1] === 'lesson' ? undefined : name?.[1]
+  if (raw.kind !== expectedKind) {
+    throw new LessonError(file, expectedKind ? `нужен kind: "${expectedKind}"` : 'у обычного урока нет поля kind')
+  }
 
   if (raw.schemaVersion !== SCHEMA_VERSION) {
     throw new LessonError(
@@ -463,7 +452,11 @@ export function parseLesson(file: string, raw: unknown): LessonSource {
   if (!Number.isInteger(raw.planLesson) || (raw.planLesson as number) <= 0) {
     throw new LessonError(file, 'planLesson — номер урока внутри уровня, целое больше нуля')
   }
-  const isPractice = practiceFields(file, raw)
+  if (raw.kind === 'thematic' && raw.planLesson !== raw.number) {
+    throw new LessonError(file, 'у тематического урока planLesson равен number')
+  }
+  practiceFields(file, raw)
+  const isPractice = raw.kind === 'practice'
   const levelA0 = raw.level === 'A0'
 
   str(file, raw, 'title')

@@ -22,7 +22,7 @@
  */
 import { deriveLesson } from '../src/features/lessons/derive.ts'
 import { loadExtras } from './extras.ts'
-import { LEVEL_RANGES, loadLessons, loadPractices } from './lessons.ts'
+import { LEVEL_RANGES, loadLessons, loadPractices, loadThematicLessons } from './lessons.ts'
 
 const { lessons, errors } = loadLessons(deriveLesson)
 
@@ -83,6 +83,16 @@ for (const [index, { file, lesson: practice }] of practices.entries()) {
   }
 }
 
+const { lessons: thematic, errors: thematicErrors } = loadThematicLessons(deriveLesson)
+errors.push(...thematicErrors)
+const thematicNumbers = new Set<number>()
+for (const { file, lesson } of thematic) {
+  if (thematicNumbers.has(lesson.number)) {
+    errors.push(`${file}: тематический урок с номером ${lesson.number} уже есть`)
+  }
+  thematicNumbers.add(lesson.number)
+}
+
 const { extras, errors: extraErrors } = loadExtras(lessons.map(({ lesson }) => lesson))
 errors.push(...extraErrors)
 
@@ -92,5 +102,5 @@ if (errors.length > 0) {
   process.exit(1)
 }
 console.log(
-  `✓ Уроков: ${lessons.length}, практик: ${practices.length}, доп. материалов: ${extras.length}, ошибок нет`,
+  `✓ Уроков: ${lessons.length}, практик: ${practices.length}, тематических: ${thematic.length}, доп. материалов: ${extras.length}, ошибок нет`,
 )

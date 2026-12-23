@@ -11,7 +11,7 @@
  * Флаги: --shots — сложить скриншоты слайдов в .shots/
  *        --url=http://localhost:5173 — другой адрес dev-сервера
  *        --lesson=10 — какой урок проверять (по умолчанию — первый в lessons/);
- *          практика — --lesson=p1
+ *          практика — --lesson=p1, тематический урок — --lesson=t1
  */
 import { chromium } from 'playwright'
 import { mkdirSync, readdirSync, readFileSync } from 'node:fs'

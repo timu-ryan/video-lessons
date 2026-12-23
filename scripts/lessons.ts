@@ -48,6 +48,11 @@ export function loadPractices(check?: (lesson: LessonSource) => void): LoadResul
   return loadFiles('practice-', check)
 }
 
+/** Самостоятельные тематические уроки thematic-NN.json. */
+export function loadThematicLessons(check?: (lesson: LessonSource) => void): LoadResult {
+  return loadFiles('thematic-', check)
+}
+
 function loadFiles(
   prefix: string,
   check?: (lesson: LessonSource) => void,

@@ -2,6 +2,7 @@
  * Нет ли в уроке N слов, которые ещё не вводились: `npm run vocab:check -- N`.
  * Практический урок: `npm run vocab:check -- pN` — известно всё из уроков
  * до afterLesson включительно, своих новых слов у практики нет.
+ * Тематический урок: `npm run vocab:check -- tN` — материал только этого урока.
  *
  * Эвристика, поэтому только предупреждения и код выхода 0.
  *
@@ -32,7 +33,7 @@ import { join } from 'node:path'
 import { compareLessonNumbers, matchesLessonNumber, numberWithPart, parseLessonNumber } from '../src/features/lessons/numbering.ts'
 import type { LessonSource, VocabularyEntrySource } from '../src/features/lessons/source.ts'
 import { type ExtraSource, extraTexts, loadExtras } from './extras.ts'
-import { collator, loadLessons, loadPractices, ROOT, tokenize, withoutArticle } from './lessons.ts'
+import { collator, loadLessons, loadPractices, loadThematicLessons, ROOT, tokenize, withoutArticle } from './lessons.ts'
 
 const IGNORE_FILE = join(ROOT, 'tools', 'vocab-ignore.txt')
 
@@ -44,24 +45,26 @@ const ENDINGS = {
 
 const arg = process.argv[2] ?? ''
 const isPractice = /^p\d+$/i.test(arg)
-const target = parseLessonNumber(isPractice ? arg.slice(1) : arg)
+const isThematic = /^t\d+$/i.test(arg)
+const target = parseLessonNumber(isPractice || isThematic ? arg.slice(1) : arg)
 if (!target) {
-  console.error('Использование: npm run vocab:check -- <номер урока> | p<номер практики>')
+  console.error('Использование: npm run vocab:check -- <номер урока> | p<номер практики> | t<номер тематического урока>')
   process.exit(1)
 }
 
-const { lessons, errors } = loadLessons()
+const { lessons, errors } = isThematic ? { lessons: [], errors: [] } : loadLessons()
 for (const error of errors) console.warn(`! пропущен: ${error}`)
 
-const practices = isPractice ? loadPractices() : undefined
-for (const error of practices?.errors ?? []) console.warn(`! пропущен: ${error}`)
-const current = (practices?.lessons ?? lessons).find(({ lesson }) => matchesLessonNumber(lesson, target))?.lesson
+const series = isPractice ? loadPractices() : isThematic ? loadThematicLessons() : undefined
+for (const error of series?.errors ?? []) console.warn(`! пропущен: ${error}`)
+const current = (series?.lessons ?? lessons).find(({ lesson }) => matchesLessonNumber(lesson, target))?.lesson
+const seriesLabel = isPractice ? 'Практика' : isThematic ? 'Тематический урок' : 'Урок'
 if (!current) {
-  console.error(`${isPractice ? 'Практика' : 'Урок'} ${numberWithPart(target.number, target.part)}: нет среди загруженных lessons/*.json`)
+  console.error(`${seriesLabel} ${numberWithPart(target.number, target.part)}: нет среди загруженных lessons/*.json`)
   process.exit(1)
 }
 const number = numberWithPart(current.number, current.part)
-const label = `${isPractice ? 'Практика' : 'Урок'} ${number}`
+const label = `${seriesLabel} ${number}`
 
 const ignored = new Set(
   readFileSync(IGNORE_FILE, 'utf8')
@@ -71,10 +74,14 @@ const ignored = new Set(
 )
 
 const known = new Set<string>()
-for (const { lesson } of lessons) {
-  if (current.afterLesson === undefined
-    ? compareLessonNumbers(lesson, current) <= 0
-    : lesson.number <= current.afterLesson) addKnown(lesson)
+if (isThematic) {
+  addKnown(current)
+} else {
+  for (const { lesson } of lessons) {
+    if (current.afterLesson === undefined
+      ? compareLessonNumbers(lesson, current) <= 0
+      : lesson.number <= current.afterLesson) addKnown(lesson)
+  }
 }
 
 const lessonPhrases: { where: string; texts: string[] }[] = []
@@ -109,9 +116,11 @@ for (const slide of current.slides) {
 }
 report(label, unknownWords(lessonPhrases, known))
 
-const { extras, errors: extraErrors } = loadExtras(lessons.map(({ lesson }) => lesson))
+const { extras, errors: extraErrors } = isThematic
+  ? { extras: [], errors: [] }
+  : loadExtras(lessons.map(({ lesson }) => lesson))
 for (const error of extraErrors) console.warn(`! пропущен: ${error}`)
-const extra = isPractice ? undefined : extras.find(({ lesson }) => lesson === current)?.extra
+const extra = isPractice || isThematic ? undefined : extras.find(({ lesson }) => lesson === current)?.extra
 if (extra) {
   const knownInExtras = new Set(known)
   for (const earlier of extras) {

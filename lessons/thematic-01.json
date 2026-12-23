@@ -1,0 +1,1510 @@
+{
+  "schemaVersion": 3,
+  "kind": "thematic",
+  "number": 1,
+  "level": "A1",
+  "planLesson": 1,
+  "title": "Как говорить о Рождестве на испанском",
+  "speakers": {
+    "lucia": "Lucía",
+    "pablo": "Pablo"
+  },
+  "newVocabulary": [
+    {
+      "es": "la Navidad",
+      "ru": "Рождество",
+      "pos": "noun"
+    },
+    {
+      "es": "la Nochebuena",
+      "ru": "сочельник",
+      "pos": "noun"
+    },
+    {
+      "es": "la Nochevieja",
+      "ru": "канун Нового года",
+      "pos": "noun"
+    },
+    {
+      "es": "el Año Nuevo",
+      "ru": "Новый год",
+      "pos": "noun"
+    },
+    {
+      "es": "el día",
+      "ru": "день",
+      "pos": "noun"
+    },
+    {
+      "es": "diciembre",
+      "ru": "декабрь",
+      "pos": "noun"
+    },
+    {
+      "es": "enero",
+      "ru": "январь",
+      "pos": "noun"
+    },
+    {
+      "es": "en casa",
+      "ru": "дома",
+      "pos": "phrase"
+    },
+    {
+      "es": "sí",
+      "ru": "да",
+      "pos": "adv",
+      "ipa": "ˈsi"
+    },
+    {
+      "es": "tú",
+      "ru": "ты",
+      "pos": "pron",
+      "ipa": "ˈtu"
+    },
+    {
+      "es": "el árbol de Navidad",
+      "ru": "рождественская ёлка",
+      "pos": "phrase"
+    },
+    {
+      "es": "poner",
+      "ru": "ставить",
+      "pos": "verb",
+      "ipa": "poˈneɾ"
+    },
+    {
+      "es": "adornar",
+      "ru": "украшать",
+      "pos": "verb",
+      "ipa": "adoɾˈnaɾ"
+    },
+    {
+      "es": "el adorno",
+      "ru": "украшение",
+      "pos": "noun",
+      "ipa": "el aˈdoɾno"
+    },
+    {
+      "es": "el belén",
+      "ru": "рождественский вертеп",
+      "pos": "noun"
+    },
+    {
+      "es": "el regalo",
+      "ru": "подарок",
+      "pos": "noun",
+      "ipa": "el reˈgalo"
+    },
+    {
+      "es": "comprar",
+      "ru": "покупать",
+      "pos": "verb"
+    },
+    {
+      "es": "envolver",
+      "ru": "заворачивать, упаковывать",
+      "pos": "verb",
+      "ipa": "embolˈbeɾ"
+    },
+    {
+      "es": "regalar",
+      "ru": "дарить",
+      "pos": "verb",
+      "ipa": "regaˈlaɾ"
+    },
+    {
+      "es": "abrir",
+      "ru": "открывать",
+      "pos": "verb",
+      "ipa": "aˈbɾiɾ"
+    },
+    {
+      "es": "celebrar",
+      "ru": "праздновать",
+      "pos": "verb",
+      "ipa": "θeleˈbɾaɾ"
+    },
+    {
+      "es": "cenar",
+      "ru": "ужинать",
+      "pos": "verb"
+    },
+    {
+      "es": "en familia",
+      "ru": "в кругу семьи",
+      "pos": "phrase"
+    },
+    {
+      "es": "la cena",
+      "ru": "ужин",
+      "pos": "noun"
+    },
+    {
+      "es": "preparar",
+      "ru": "готовить",
+      "pos": "verb"
+    },
+    {
+      "es": "comer",
+      "ru": "есть",
+      "pos": "verb"
+    },
+    {
+      "es": "la mesa",
+      "ru": "стол",
+      "pos": "noun"
+    },
+    {
+      "es": "el turrón",
+      "ru": "туррон, испанская рождественская сладость",
+      "pos": "noun"
+    },
+    {
+      "es": "el villancico",
+      "ru": "рождественская песня",
+      "pos": "noun",
+      "ipa": "el bijanˈθiko"
+    },
+    {
+      "es": "cantar",
+      "ru": "петь",
+      "pos": "verb",
+      "ipa": "kanˈtaɾ"
+    },
+    {
+      "es": "Papá Noel",
+      "ru": "Санта-Клаус",
+      "pos": "phrase"
+    },
+    {
+      "es": "los Reyes Magos",
+      "ru": "три волхва",
+      "pos": "phrase"
+    },
+    {
+      "es": "traer",
+      "ru": "приносить",
+      "pos": "verb",
+      "ipa": "tɾaˈeɾ"
+    },
+    {
+      "es": "normalmente",
+      "ru": "обычно",
+      "pos": "adv"
+    },
+    {
+      "es": "hacer",
+      "ru": "делать",
+      "pos": "verb"
+    },
+    {
+      "es": "este año",
+      "ru": "в этом году",
+      "pos": "phrase"
+    },
+    {
+      "es": "pasar la Navidad",
+      "ru": "проводить Рождество",
+      "pos": "phrase"
+    },
+    {
+      "es": "quedarse en casa",
+      "ru": "остаться дома",
+      "pos": "phrase",
+      "ipa": "keˈdaɾse en ˈkasa"
+    },
+    {
+      "es": "¡Feliz Navidad!",
+      "ru": "С Рождеством!",
+      "pos": "phrase"
+    },
+    {
+      "es": "¡Felices fiestas!",
+      "ru": "С праздниками!",
+      "pos": "phrase"
+    },
+    {
+      "es": "¡Igualmente!",
+      "ru": "И вас с праздником!",
+      "pos": "phrase"
+    },
+    {
+      "es": "desear",
+      "ru": "желать",
+      "pos": "verb",
+      "ipa": "deseˈaɾ"
+    },
+    {
+      "es": "próspero",
+      "ru": "благополучный, процветающий",
+      "pos": "adj"
+    },
+    {
+      "es": "reunirse",
+      "ru": "собираться вместе",
+      "pos": "verb",
+      "ipa": "rewˈniɾse"
+    },
+    {
+      "es": "junto",
+      "ru": "вместе, сообща",
+      "pos": "adj",
+      "ipa": "ˈxunto"
+    },
+    {
+      "es": "festivo",
+      "ru": "праздничный, нерабочий",
+      "pos": "adj"
+    },
+    {
+      "es": "la fiesta",
+      "ru": "праздник",
+      "pos": "noun"
+    },
+    {
+      "es": "religioso",
+      "ru": "религиозный",
+      "pos": "adj",
+      "ipa": "reliˈxjoso"
+    },
+    {
+      "es": "cultural",
+      "ru": "культурный",
+      "pos": "adj"
+    },
+    {
+      "es": "la misa del gallo",
+      "ru": "рождественская ночная месса",
+      "pos": "phrase"
+    },
+    {
+      "es": "el sorteo",
+      "ru": "розыгрыш",
+      "pos": "noun"
+    },
+    {
+      "es": "el décimo",
+      "ru": "десятая доля лотерейного билета",
+      "pos": "noun",
+      "ipa": "el ˈdeθimo"
+    },
+    {
+      "es": "el premio principal",
+      "ru": "главный приз",
+      "pos": "phrase"
+    },
+    {
+      "es": "el gordo",
+      "ru": "главный приз рождественской лотереи",
+      "pos": "phrase"
+    },
+    {
+      "es": "la luz",
+      "ru": "свет, огонёк",
+      "pos": "noun",
+      "ipa": "la ˈluθ"
+    },
+    {
+      "es": "la calle",
+      "ru": "улица",
+      "pos": "noun",
+      "ipa": "la ˈkaje"
+    },
+    {
+      "es": "el mercadillo navideño",
+      "ru": "рождественская ярмарка",
+      "pos": "phrase",
+      "ipa": "el meɾkaˈdijo nabiˈdeɲo"
+    },
+    {
+      "es": "visitar",
+      "ru": "посещать",
+      "pos": "verb",
+      "ipa": "bisiˈtaɾ"
+    },
+    {
+      "es": "ver",
+      "ru": "видеть, смотреть",
+      "pos": "verb",
+      "ipa": "ˈbeɾ"
+    },
+    {
+      "es": "el rey",
+      "ru": "король",
+      "pos": "noun"
+    },
+    {
+      "es": "pronunciar",
+      "ru": "произносить",
+      "pos": "verb",
+      "ipa": "pɾonunˈθjaɾ"
+    },
+    {
+      "es": "el mensaje de Navidad",
+      "ru": "рождественское обращение",
+      "pos": "phrase"
+    },
+    {
+      "es": "dirigirse a",
+      "ru": "обращаться к",
+      "pos": "verb",
+      "ipa": "diɾiˈxiɾse a"
+    },
+    {
+      "es": "el español",
+      "ru": "испанец",
+      "pos": "noun",
+      "ipa": "el espaˈɲol"
+    },
+    {
+      "es": "por televisión",
+      "ru": "по телевидению",
+      "pos": "phrase"
+    },
+    {
+      "es": "esa noche",
+      "ru": "в тот вечер",
+      "pos": "phrase",
+      "ipa": "ˈesa ˈnotʃe"
+    },
+    {
+      "es": "para",
+      "ru": "для, чтобы",
+      "pos": "prep",
+      "ipa": "ˈpaɾa"
+    }
+  ],
+  "newGrammar": [
+    "en Navidad, en Nochebuena и el día de Navidad",
+    "настоящее время для привычных действий с normalmente",
+    "ir a + инфинитив для планов; voy a, vas a, vamos a, vais a",
+    "вопросы qué, dónde, con quién",
+    "te deseo + существительное; feliz и felices в поздравлениях",
+    "se reúnen и se dirige a для рассказа о традициях"
+  ],
+  "course": "Испанский по темам",
+  "tableHeaders": {
+    "es": "Испанский",
+    "ru": "Перевод"
+  },
+  "practiceGroups": [
+    {
+      "name": "Подготовка к празднику"
+    },
+    {
+      "name": "Семейные традиции"
+    },
+    {
+      "name": "Планы"
+    },
+    {
+      "name": "Поздравления"
+    },
+    {
+      "name": "Культура Испании"
+    }
+  ],
+  "slides": [
+    {
+      "type": "title",
+      "topic": [
+        "Как говорить о Рождестве",
+        "на испанском"
+      ],
+      "notes": [
+        "🎥 КАМЕРА",
+        "«¡Hola! Как спросить испанца, где он проведёт Рождество? Как рассказать о своих праздничных планах и поздравить близких?»",
+        "«Сегодня разберём самые нужные для этого слова и выражения. Заодно заглянем в испанские рождественские традиции. В конце — практика и живой разговор.»",
+        "«Этот урок самостоятельный. Если вы только начинаете говорить по-испански, я объясню модели фраз, которые понадобятся нам в разговоре.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Рождественские праздники",
+      "hint": "Называем праздники и понимаем даты",
+      "notes": [
+        "«Начнём с самого слова Рождество. И сразу разберём, как называется вечер накануне, потому что в Испании семейный ужин часто устраивают именно тогда.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Navidad y Nochebuena",
+      "rows": [
+        {
+          "es": "la **Navidad**",
+          "ru": "Рождество",
+          "ipa": "la nabiˈdad"
+        },
+        {
+          "es": "la **Nochebuena**",
+          "ru": "сочельник, канун Рождества",
+          "ipa": "la notʃeˈbwena"
+        },
+        {
+          "es": "El 24 de diciembre es Nochebuena.",
+          "ru": "Сочельник приходится на 24 декабря.",
+          "ipa": "el bejntiˈkwatɾo de diˈθjembɾe es notʃeˈbwena"
+        },
+        {
+          "es": "El 25 de diciembre es Navidad.",
+          "ru": "Рождество приходится на 25 декабря.",
+          "ipa": "el bejntiˈθinko de diˈθjembɾe es nabiˈdad"
+        }
+      ],
+      "notes": [
+        "«La Navidad. 🔊 В слове Navidad ударение на последнем слоге. Nochebuena — это рождественский сочельник, вечер 24 декабря.»",
+        "«В Испании самый важный семейный рождественский ужин часто проходит вечером 24 декабря, а сам день Рождества — 25 декабря. Послушайте, как назвать эти даты. 🔊»",
+        "«Veinticuatro de diciembre — двадцать четвёртое декабря; veinticinco de diciembre — двадцать пятое. Когда называем дату, ставим el перед числом и de перед месяцем.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Когда это происходит?",
+      "rows": [
+        {
+          "es": "**En Navidad** ceno en casa.",
+          "ru": "На Рождество я ужинаю дома.",
+          "ipa": "en nabiˈdad ˈθeno en ˈkasa"
+        },
+        {
+          "es": "**En Nochebuena** ceno en familia.",
+          "ru": "В сочельник я ужинаю с семьёй.",
+          "ipa": "en notʃeˈbwena ˈθeno en faˈmilja"
+        },
+        {
+          "es": "El día de Navidad estoy en casa.",
+          "ru": "В день Рождества я дома.",
+          "ipa": "el ˈdi.a de nabiˈdad esˈtoj en ˈkasa"
+        }
+      ],
+      "notes": [
+        "«Когда говорим „на Рождество“, удобно использовать en Navidad. 🔊 Ceno — я ужинаю, estoy en casa — я дома.»",
+        "«En Nochebuena — в сочельник. En familia — в кругу семьи. 🔊 Если имеем в виду непосредственно день Рождества, можно сказать el día de Navidad.»",
+        "«Navidad может означать и праздник, и рождественское время. В выражении en Navidad артикль обычно опускается.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Новый год",
+      "rows": [
+        {
+          "es": "la **Nochevieja**",
+          "ru": "канун Нового года",
+          "ipa": "la notʃeˈbjexa"
+        },
+        {
+          "es": "el **Año Nuevo**",
+          "ru": "Новый год",
+          "ipa": "el ˈaɲo ˈnwebo"
+        },
+        {
+          "es": "El 31 de diciembre es Nochevieja.",
+          "ru": "Канун Нового года приходится на 31 декабря.",
+          "ipa": "el ˈtɾejnta i ˈuno de diˈθjembɾe es notʃeˈbjexa"
+        },
+        {
+          "es": "El 1 de enero es Año Nuevo.",
+          "ru": "Новый год приходится на 1 января.",
+          "ipa": "el ˈuno de eˈneɾo es ˈaɲo ˈnwebo"
+        }
+      ],
+      "notes": [
+        "«Ещё два слова, чтобы не путаться в названиях. Nochevieja — вечер 31 декабря, Año Nuevo — первый день нового года как праздник.»",
+        "«Treinta y uno de diciembre, uno de enero. 🔊 Enero — январь. О новогодней ночи и её традициях мы подробно поговорим в отдельном выпуске.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Готовимся к Рождеству",
+      "hint": "Ёлка, украшения и подарки",
+      "notes": [
+        "«Теперь представим, что до Рождества осталось несколько дней. Что можно рассказать по-испански о подготовке?»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Украшаем дом",
+      "rows": [
+        {
+          "es": "Pongo el **árbol de Navidad**.",
+          "ru": "Я ставлю ёлку.",
+          "ipa": "ˈpongo el ˈaɾbol de nabiˈdad"
+        },
+        {
+          "es": "**Adorno** el árbol.",
+          "ru": "Я украшаю ёлку.",
+          "ipa": "aˈdoɾno el ˈaɾbol"
+        },
+        {
+          "es": "Compro **adornos**.",
+          "ru": "Я покупаю украшения.",
+          "ipa": "ˈkompɾo aˈdoɾnos"
+        },
+        {
+          "es": "Pongo el **belén**.",
+          "ru": "Я ставлю рождественский вертеп.",
+          "ipa": "ˈpongo el beˈlen"
+        }
+      ],
+      "notes": [
+        "«El árbol de Navidad — рождественская ёлка. 🔊 Pongo — я ставлю, от глагола poner. Это удобная фраза, если мы устанавливаем ёлку дома.»",
+        "«Adornar — украшать. Adorno el árbol. 🔊 А существительное el adorno — украшение. Comprar — покупать, compro adornos — я покупаю украшения.»",
+        "«El belén — рождественский вертеп, изображение сцены рождения Иисуса. В Испании такие композиции можно увидеть дома и в общественных местах.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Что делаем с подарками?",
+      "rows": [
+        {
+          "es": "Compro **regalos**.",
+          "ru": "Я покупаю подарки.",
+          "ipa": "ˈkompɾo reˈgalos"
+        },
+        {
+          "es": "**Envuelvo** los regalos.",
+          "ru": "Я упаковываю подарки.",
+          "ipa": "emˈbwelbo los reˈgalos"
+        },
+        {
+          "es": "**Regalo** un libro.",
+          "ru": "Я дарю книгу.",
+          "ipa": "reˈgalo un ˈlibɾo"
+        },
+        {
+          "es": "**Abro** los regalos.",
+          "ru": "Я открываю подарки.",
+          "ipa": "ˈabɾo los reˈgalos"
+        }
+      ],
+      "notes": [
+        "«El regalo — подарок. Comprar — покупать, compro — покупаю. 🔊 Envolver — заворачивать, envuelvo — заворачиваю, упаковываю.»",
+        "«Regalar — дарить. Regalo un libro. 🔊 Здесь regalo уже глагол, а un libro — книга, которую я дарю.»",
+        "«Abrir — открывать. Abro los regalos. 🔊 Представьте себя рядом с ёлкой, открываете подарки. Повторите эту фразу вслух.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Говорим о подготовке",
+      "rows": [
+        {
+          "es": "¿Pones el árbol?",
+          "ru": "Ты ставишь ёлку?",
+          "ipa": "ˈpones el ˈaɾbol"
+        },
+        {
+          "es": "Adornamos el árbol.",
+          "ru": "Мы украшаем ёлку.",
+          "ipa": "adoɾˈnamos el ˈaɾbol"
+        },
+        {
+          "es": "¿Compras regalos?",
+          "ru": "Ты покупаешь подарки?",
+          "ipa": "ˈkompɾas reˈgalos"
+        },
+        {
+          "es": "Compramos regalos.",
+          "ru": "Мы покупаем подарки.",
+          "ipa": "komˈpɾamos reˈgalos"
+        }
+      ],
+      "notes": [
+        "«Когда спрашиваем одного знакомого, pongo превращается в pones, compro — в compras. Вопрос передаём интонацией. 🔊»",
+        "«Если говорим „мы“, adornamos, compramos. У этих двух глаголов общего типа -ar окончания -amos. Сравните: compro, compras, compramos.»",
+        "«А вы обычно ставите ёлку? Sí — да, no — нет. Ответьте себе по-испански: Sí, pongo el árbol. Или No, no pongo el árbol.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Как мы празднуем",
+      "hint": "Рассказываем о семейных традициях",
+      "notes": [
+        "«Подарки готовы, ёлка стоит. Теперь посмотрим, какие фразы нужны, чтобы рассказать о самом празднике.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "В кругу семьи",
+      "rows": [
+        {
+          "es": "**Celebro** la Navidad.",
+          "ru": "Я праздную Рождество.",
+          "ipa": "θeˈlebɾo la nabiˈdad"
+        },
+        {
+          "es": "Celebramos la Navidad en casa.",
+          "ru": "Мы празднуем Рождество дома.",
+          "ipa": "θeleˈbɾamos la nabiˈdad en ˈkasa"
+        },
+        {
+          "es": "**Cenamos en familia**.",
+          "ru": "Мы ужинаем в кругу семьи.",
+          "ipa": "θeˈnamos en faˈmilja"
+        },
+        {
+          "es": "Preparamos la **cena**.",
+          "ru": "Мы готовим ужин.",
+          "ipa": "pɾepaˈɾamos la ˈθena"
+        }
+      ],
+      "notes": [
+        "«Celebrar — праздновать. Celebro — я праздную, celebramos — мы празднуем. 🔊 В этой фразе Navidad употребляется как дополнение с артиклем la.»",
+        "«Cenar — ужинать, cenamos — мы ужинаем. La cena — ужин. Preparamos la cena — мы готовим ужин. 🔊»",
+        "«En familia означает в кругу семьи. Можно сказать и con mi familia — со своей семьёй, например, Ceno con mi familia.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Испанское Рождество",
+      "rows": [
+        {
+          "es": "Ponemos la **mesa**.",
+          "ru": "Мы накрываем на стол.",
+          "ipa": "poˈnemos la ˈmesa"
+        },
+        {
+          "es": "Comemos **turrón**.",
+          "ru": "Мы едим туррон.",
+          "ipa": "koˈmemos tuˈron"
+        },
+        {
+          "es": "Cantamos **villancicos**.",
+          "ru": "Мы поём рождественские песни.",
+          "ipa": "kanˈtamos bijanˈθikos"
+        }
+      ],
+      "notes": [
+        "«Poner la mesa — накрывать на стол. Ponemos la mesa — мы накрываем на стол. 🔊»",
+        "«El turrón — традиционная сладость, часто на основе миндаля, мёда и сахара. Есть разные виды. Comemos turrón — мы едим туррон.»",
+        "«El villancico — рождественская песня. Cantamos villancicos. 🔊 Cantar — петь, cantamos — мы поём.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Кто приносит подарки?",
+      "rows": [
+        {
+          "es": "**Papá Noel** trae regalos.",
+          "ru": "Санта-Клаус приносит подарки.",
+          "ipa": "paˈpa noˈel ˈtɾa.e reˈgalos"
+        },
+        {
+          "es": "Los **Reyes Magos** traen regalos.",
+          "ru": "Три волхва приносят подарки.",
+          "ipa": "los ˈrejes ˈmagos ˈtɾa.en reˈgalos"
+        },
+        {
+          "es": "Abrimos regalos el 6 de enero.",
+          "ru": "Мы открываем подарки 6 января.",
+          "ipa": "aˈbɾimos reˈgalos el ˈsejs de eˈneɾo"
+        }
+      ],
+      "notes": [
+        "«В Испании есть семьи, в которых подарки приносит Papá Noel на Рождество. Есть и традиция подарков от los Reyes Magos — трёх волхвов.»",
+        "«Traer — приносить. Trae — приносит, traen — приносят. Обратите внимание: Papá Noel trae, los Reyes Magos traen. 🔊»",
+        "«В ночь с 5 на 6 января Reyes Magos, по традиции, оставляют детям подарки. В разных семьях обычаи различаются, и некоторые дети получают подарки в оба праздника.»"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Обычно на Рождество",
+      "pattern": [
+        "normalmente",
+        "+",
+        "настоящее время"
+      ],
+      "text": "Так говорим о привычных действиях.",
+      "examples": [
+        {
+          "es": "Normalmente ceno con mi familia.",
+          "ru": "Обычно я ужинаю с семьёй."
+        }
+      ],
+      "notes": [
+        "«Normalmente — обычно. Чтобы рассказать о ежегодной привычке, достаточно настоящего времени. Произнесите normalmente. 🔊»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Наши традиции",
+      "rows": [
+        {
+          "es": "¿Qué haces en Navidad?",
+          "ru": "Что ты делаешь на Рождество?",
+          "ipa": "ˈke ˈaθes en nabiˈdad"
+        },
+        {
+          "es": "Normalmente celebramos en casa.",
+          "ru": "Обычно мы празднуем дома.",
+          "ipa": "noɾmalˈmente θeleˈbɾamos en ˈkasa"
+        },
+        {
+          "es": "¿Dónde celebras la Navidad?",
+          "ru": "Где ты празднуешь Рождество?",
+          "ipa": "ˈdonde θeˈlebɾas la nabiˈdad"
+        },
+        {
+          "es": "Ceno con mi familia.",
+          "ru": "Я ужинаю со своей семьёй.",
+          "ipa": "ˈθeno kon mi faˈmilja"
+        }
+      ],
+      "notes": [
+        "«¿Qué haces en Navidad? 🔊 Qué — что, haces — делаешь, от hacer. А если нас интересует место, спрашиваем dónde — где.»",
+        "«¿Dónde celebras la Navidad? 🔊 Можно ответить коротко: En casa. Или целым предложением: Celebramos en casa.»",
+        "«Скажите вслух одну фразу о себе: Normalmente… Добавьте подходящее действие.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Планы на Рождество",
+      "hint": "Спрашиваем и рассказываем о планах",
+      "notes": [
+        "«Мы уже умеем рассказать, что делаем обычно. Но если праздник впереди и нас спрашивают о планах именно на этот год, нам пригодится очень простая конструкция.»"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Собираюсь + действие",
+      "pattern": [
+        "voy a",
+        "+",
+        "инфинитив"
+      ],
+      "text": "Используем ir a + инфинитив, чтобы сказать о плане.",
+      "examples": [
+        {
+          "es": "Voy a celebrar la Navidad.",
+          "ru": "Я собираюсь праздновать Рождество."
+        }
+      ],
+      "notes": [
+        "«Voy a celebrar la Navidad. 🔊 Voy a — я собираюсь, celebrar — праздновать. После voy a глагол остаётся в инфинитиве, то есть в словарной форме.»",
+        "«Здесь говорим о том, что намерены сделать.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Планы на этот год",
+      "rows": [
+        {
+          "es": "**Este año** voy a cenar en casa.",
+          "ru": "В этом году я буду ужинать дома.",
+          "ipa": "ˈeste ˈaɲo ˈboj a θeˈnaɾ en ˈkasa"
+        },
+        {
+          "es": "Voy a comprar regalos.",
+          "ru": "Я собираюсь купить подарки.",
+          "ipa": "ˈboj a komˈpɾaɾ reˈgalos"
+        },
+        {
+          "es": "Voy a **pasar la Navidad** en casa.",
+          "ru": "Я проведу Рождество дома.",
+          "ipa": "ˈboj a paˈsaɾ la nabiˈdad en ˈkasa"
+        },
+        {
+          "es": "Voy a **quedarme en casa**.",
+          "ru": "Я собираюсь остаться дома.",
+          "ipa": "ˈboj a keˈdaɾme en ˈkasa"
+        }
+      ],
+      "notes": [
+        "«Este año — в этом году. 🔊 Можно перевести voy a и как „собираюсь“, и как будущее время, если это естественнее по-русски.»",
+        "«Pasar la Navidad — проводить Рождество. Voy a pasar la Navidad en casa. 🔊 А quedarse en casa — оставаться дома. Когда говорю о себе, получается quedarme.»",
+        "«Попробуйте начать предложение со слов Este año voy a… и придумать свой план на праздник.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Я, ты, мы и вы",
+      "rows": [
+        {
+          "es": "**Voy a** preparar la cena.",
+          "ru": "Я собираюсь готовить ужин.",
+          "ipa": "ˈboj a pɾepaˈɾaɾ la ˈθena"
+        },
+        {
+          "es": "¿**Vas a** preparar la cena?",
+          "ru": "Ты собираешься готовить ужин?",
+          "ipa": "ˈbas a pɾepaˈɾaɾ la ˈθena"
+        },
+        {
+          "es": "**Vamos a** cenar en familia.",
+          "ru": "Мы будем ужинать с семьёй.",
+          "ipa": "ˈbamos a θeˈnaɾ en faˈmilja"
+        },
+        {
+          "es": "¿**Vais a** comer turrón?",
+          "ru": "Вы будете есть туррон?",
+          "ipa": "ˈbajs a koˈmeɾ tuˈron"
+        }
+      ],
+      "notes": [
+        "«Voy a — я собираюсь, vas a — ты собираешься, vamos a — мы собираемся. 🔊 В Испании к нескольким знакомым можно обратиться с формой vais a.»",
+        "«Предлог a сохраняется, и второй глагол каждый раз в инфинитиве: preparar, cenar, comprar. Обратите внимание на разницу между voy a и vamos a.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Спрашиваем о планах",
+      "rows": [
+        {
+          "es": "¿Qué vas a hacer en Navidad?",
+          "ru": "Что ты будешь делать на Рождество?",
+          "ipa": "ˈke ˈbas a aˈθeɾ en nabiˈdad"
+        },
+        {
+          "es": "¿Dónde vas a cenar?",
+          "ru": "Где ты будешь ужинать?",
+          "ipa": "ˈdonde ˈbas a θeˈnaɾ"
+        },
+        {
+          "es": "¿Con quién vas a cenar?",
+          "ru": "С кем ты будешь ужинать?",
+          "ipa": "kon ˈkjen ˈbas a θeˈnaɾ"
+        },
+        {
+          "es": "¿Dónde vas a pasar la Navidad?",
+          "ru": "Где ты проведёшь Рождество?",
+          "ipa": "ˈdonde ˈbas a paˈsaɾ la nabiˈdad"
+        }
+      ],
+      "notes": [
+        "«¿Qué vas a hacer en Navidad? 🔊 Hacer — делать, vas a hacer — собираешься делать. Такой вопрос можно задать знакомому в декабре.»",
+        "«¿Dónde vas a cenar? Где ты будешь ужинать? ¿Con quién vas a cenar? С кем ты будешь ужинать? 🔊»",
+        "«Con — с, quién — кто. В ответ можно сказать Voy a cenar con mi familia. А ¿Dónde vas a pasar la Navidad? — где ты проведёшь Рождество?»",
+        "«Чтобы вернуть вопрос собеседнику, удобно сказать ¿Y tú? — А ты?»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Поздравления",
+      "hint": "Поздравляем и отвечаем на пожелания",
+      "notes": [
+        "«Когда встреча или разговор заканчивается, самое время поздравить собеседника. Давайте выучим несколько выражений, которые можно использовать и в сообщении, и лично.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Felicitaciones",
+      "rows": [
+        {
+          "es": "¡**Feliz Navidad**!",
+          "ru": "С Рождеством!",
+          "ipa": "feˈliθ nabiˈdad"
+        },
+        {
+          "es": "¡**Felices fiestas**!",
+          "ru": "С праздниками!",
+          "ipa": "feˈliθes ˈfjestas"
+        },
+        {
+          "es": "¡Feliz Año Nuevo!",
+          "ru": "С Новым годом!",
+          "ipa": "feˈliθ ˈaɲo ˈnwebo"
+        },
+        {
+          "es": "¡Gracias! ¡**Igualmente**!",
+          "ru": "Спасибо! И вас с праздником!",
+          "ipa": "ˈgɾaθjas · igwalˈmente"
+        }
+      ],
+      "notes": [
+        "«Feliz Navidad. 🔊 Feliz — счастливый, Navidad — Рождество. Это обычное поздравление с Рождеством.»",
+        "«Felices fiestas. 🔊 La fiesta — праздник, las fiestas — праздники. Feliz во множественном числе превращается в felices. Это хорошее общее поздравление на праздничный период.»",
+        "«Feliz Año Nuevo — с Новым годом. А если вас уже поздравили, ответьте ¡Gracias! ¡Igualmente! — спасибо, и вас с праздником.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Желаем хороших праздников",
+      "rows": [
+        {
+          "es": "Te **deseo** una feliz Navidad.",
+          "ru": "Желаю тебе счастливого Рождества.",
+          "ipa": "te deˈse.o ˈuna feˈliθ nabiˈdad"
+        },
+        {
+          "es": "Te deseo unas felices fiestas.",
+          "ru": "Желаю тебе счастливых праздников.",
+          "ipa": "te deˈse.o ˈunas feˈliθes ˈfjestas"
+        },
+        {
+          "es": "¡Feliz Navidad y **próspero** Año Nuevo!",
+          "ru": "С Рождеством и счастливым Новым годом!",
+          "ipa": "feˈliθ nabiˈdad i ˈpɾospeɾo ˈaɲo ˈnwebo"
+        }
+      ],
+      "notes": [
+        "«Desear — желать. Deseo — я желаю, te — тебе. Te deseo una feliz Navidad. 🔊 Можно написать это в поздравительной открытке.»",
+        "«Unas felices fiestas — счастливых праздников. А ещё есть традиционное сочетание Feliz Navidad y próspero Año Nuevo. Próspero буквально значит благополучный.»",
+        "«Названия праздников Navidad и Año Nuevo пишем с заглавных букв. Слова feliz и próspero внутри поздравления пишем со строчной, если они не стоят в начале.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Рождество в Испании",
+      "hint": "Культурные традиции и праздничные даты",
+      "notes": [
+        "«Теперь соберём небольшой рассказ о Рождестве в Испании. Представьте, что хотите объяснить знакомому, чем особенное это время года для испанцев.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "24 и 25 декабря",
+      "rows": [
+        {
+          "es": "Muchas familias **se reúnen** el 24.",
+          "ru": "Многие семьи собираются 24-го.",
+          "ipa": "ˈmutʃas faˈmiljas se reˈunen el bejntiˈkwatɾo"
+        },
+        {
+          "es": "Cenan **juntas** en Nochebuena.",
+          "ru": "Они ужинают вместе в сочельник.",
+          "ipa": "ˈθenan ˈxuntas en notʃeˈbwena"
+        },
+        {
+          "es": "El 25 de diciembre es **festivo**.",
+          "ru": "25 декабря в Испании выходной.",
+          "ipa": "el bejntiˈθinko de diˈθjembɾe es fesˈtibo"
+        }
+      ],
+      "notes": [
+        "«Reunirse — собираться вместе. Se reúnen — они собираются. 🔊 Вечером 24 декабря многие семьи встречаются дома у родственников и устраивают большой ужин.»",
+        "«Se reúnen para cenar — они собираются, чтобы поужинать. Para перед инфинитивом здесь означает „чтобы“.»",
+        "«Juntos или juntas — вместе. Здесь говорим о семьях, familias, поэтому juntas. Cenan juntas en Nochebuena. 🔊»",
+        "«El 25 de diciembre es festivo. 🔊 Festivo — праздничный, нерабочий. В Испании 25 декабря является общенациональным праздничным днём.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Religión y cultura",
+      "rows": [
+        {
+          "es": "La Navidad es una fiesta **religiosa**.",
+          "ru": "Рождество является религиозным праздником.",
+          "ipa": "la nabiˈdad es ˈuna ˈfjesta reliˈxjosa"
+        },
+        {
+          "es": "También es una fiesta **cultural**.",
+          "ru": "Это ещё и культурный праздник.",
+          "ipa": "tamˈbjen es ˈuna ˈfjesta kultuˈɾal"
+        },
+        {
+          "es": "Algunas personas van a la **misa del gallo**.",
+          "ru": "Некоторые идут на рождественскую ночную мессу.",
+          "ipa": "alˈgunas peɾˈsonas ˈban a la ˈmisa del ˈgajo"
+        }
+      ],
+      "notes": [
+        "«La fiesta — праздник, religiosa — религиозная, cultural — культурная. También значит „также“. В одном предложении можно сказать: La Navidad es una fiesta religiosa y cultural. 🔊»",
+        "«Для христиан Рождество связано с рождением Иисуса. Одновременно это часть культуры и семейной жизни Испании. Люди с разными убеждениями могут участвовать в рождественских традициях.»",
+        "«Algunas personas — некоторые люди, van — идут. В католической традиции рождественскую ночную мессу называют la misa del gallo. Буквально gallo — петух.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Рождественская лотерея",
+      "rows": [
+        {
+          "es": "El **sorteo de Navidad** es el día 22.",
+          "ru": "Рождественский розыгрыш проходит 22-го.",
+          "ipa": "el soɾˈte.o de nabiˈdad es el ˈdi.a bejntiˈdos"
+        },
+        {
+          "es": "Mucha gente compra **décimos**.",
+          "ru": "Многие люди покупают лотерейные билеты.",
+          "ipa": "ˈmutʃa ˈxente ˈkompɾa ˈdeθimos"
+        },
+        {
+          "es": "El premio principal es **el gordo**.",
+          "ru": "Главный приз называется «Эль Гордо».",
+          "ipa": "el ˈpɾemjo pɾinθiˈpal es el ˈgoɾdo"
+        }
+      ],
+      "notes": [
+        "«В Испании есть очень известная традиция: 22 декабря проходит розыгрыш рождественской лотереи. El sorteo — розыгрыш. 🔊»",
+        "«Mucha gente — много людей. Слово gente в испанском в единственном числе, поэтому compra. El décimo — десятая доля полного лотерейного билета. Люди часто покупают их вместе с родными, друзьями или коллегами.»",
+        "«El premio principal — главный приз. В этой лотерее его называют el gordo, буквально „толстяк“. Во время розыгрыша дети поют номера и суммы призов.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Рождественский город",
+      "rows": [
+        {
+          "es": "Hay **luces** de Navidad en las calles.",
+          "ru": "На улицах рождественские огни.",
+          "ipa": "ˈaj ˈluθes de nabiˈdad en las ˈkajes"
+        },
+        {
+          "es": "Visitamos **mercadillos navideños**.",
+          "ru": "Мы посещаем рождественские ярмарки.",
+          "ipa": "bisiˈtamos meɾkaˈdijos nabiˈdeɲos"
+        },
+        {
+          "es": "Vemos **belenes**.",
+          "ru": "Мы смотрим рождественские вертепы.",
+          "ipa": "ˈbemos beˈlenes"
+        }
+      ],
+      "notes": [
+        "«La luz — свет или огонёк, las luces — огни. La calle — улица. Hay — есть, имеются. Hay luces de Navidad en las calles. 🔊»",
+        "«El mercadillo navideño — рождественская ярмарка. Navideño — рождественский. В выражении mercadillos navideños оба слова во множественном числе.»",
+        "«Ver — видеть, смотреть. Vemos belenes — мы смотрим рождественские вертепы. В испанских городах можно гулять по ярмаркам, смотреть праздничную иллюминацию и вертепы.»"
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Mensaje del rey",
+      "rows": [
+        {
+          "es": "El **rey** pronuncia su mensaje.",
+          "ru": "Король выступает с обращением.",
+          "ipa": "el ˈrej pɾoˈnunθja su menˈsaxe"
+        },
+        {
+          "es": "El **mensaje de Navidad** es el día 24.",
+          "ru": "Рождественское обращение звучит 24-го.",
+          "ipa": "el menˈsaxe de nabiˈdad es el ˈdi.a bejntiˈkwatɾo"
+        },
+        {
+          "es": "**Se dirige a** los españoles.",
+          "ru": "Он обращается к испанцам.",
+          "ipa": "se diˈɾixe a los espaˈɲoles"
+        },
+        {
+          "es": "Vemos el mensaje **por televisión**.",
+          "ru": "Мы смотрим обращение по телевизору.",
+          "ipa": "ˈbemos el menˈsaxe poɾ telebiˈsjon"
+        }
+      ],
+      "notes": [
+        "«El rey — король. Pronunciar un mensaje — выступать с обращением. 🔊 В Испании существует традиция рождественского обращения короля Филиппа VI вечером 24 декабря.»",
+        "«Dirigirse a alguien — обращаться к кому-либо. Se dirige a los españoles — он обращается к испанцам. Полезно запомнить эту конструкцию целиком.»",
+        "«El mensaje de Navidad можно посмотреть по телевидению, por televisión. Традиционно его показывают в девять вечера по времени материковой Испании. Vemos — мы смотрим.»",
+        "«Esa noche — в тот вечер. Если мы только что назвали 24 декабря, с помощью esa noche можем продолжить рассказ и пояснить, что происходит вечером.»"
+      ]
+    },
+    {
+      "type": "text",
+      "title": "La Navidad en España",
+      "sentences": [
+        {
+          "es": "En España, la Navidad es una fiesta **religiosa y cultural**.",
+          "ru": "В Испании Рождество является религиозным и культурным праздником."
+        },
+        {
+          "es": "En diciembre hay mercadillos navideños.",
+          "ru": "В декабре работают рождественские ярмарки."
+        },
+        {
+          "es": "El sorteo de Navidad es el día 22.",
+          "ru": "Рождественский розыгрыш проходит 22-го."
+        },
+        {
+          "es": "El 24 de diciembre, muchas familias **se reúnen para cenar**.",
+          "ru": "24 декабря многие семьи собираются вместе на ужин."
+        },
+        {
+          "es": "Esa noche, el rey **se dirige a los españoles**.",
+          "ru": "В этот вечер король обращается к испанцам."
+        },
+        {
+          "es": "El día 25 es festivo.",
+          "ru": "25-го числа в Испании выходной."
+        },
+        {
+          "es": "El 6 de enero, los Reyes Magos traen regalos.",
+          "ru": "6 января три волхва приносят подарки."
+        }
+      ],
+      "notes": [
+        "«Послушаем, как все эти выражения звучат в связном рассказе. Попробуйте сначала понять текст на слух.»",
+        "🔊 Прочитать рассказ по предложениям, потом целиком.",
+        "«Обратите внимание на para cenar — чтобы поужинать, и esa noche — в тот вечер. Здесь речь о вечере 24 декабря.»",
+        "«А теперь попробуйте ответить по-испански. Cuándo — когда. ¿Cuándo es el sorteo de Navidad? El día 22 de diciembre. ¿Qué hacen muchas familias el 24? Se reúnen para cenar.»",
+        "«¿Cuándo se dirige el rey a los españoles? El 24 de diciembre. Скажите ответ вслух, а потом попробуйте пересказать две или три фразы из текста.»"
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Практика",
+      "hint": "Фраза по-русски → пауза → скажите вслух по-испански",
+      "notes": [
+        "«Теперь практика. Вы видите фразу по-русски — пока идёт полоска, скажите её вслух по-испански. Потом появится ответ. Не бойтесь ошибиться: главное — говорить.»"
+      ]
+    },
+    {
+      "type": "practice",
+      "group": "Подготовка к празднику",
+      "phrase": {
+        "ru": "Рождество.",
+        "es": "La Navidad."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Подготовка к празднику",
+      "phrase": {
+        "ru": "Сочельник.",
+        "es": "La Nochebuena."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Подготовка к празднику",
+      "phrase": {
+        "ru": "Я ставлю ёлку.",
+        "es": "Pongo el árbol de Navidad.",
+        "alternatives": [
+          "Pongo el árbol."
+        ]
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Подготовка к празднику",
+      "phrase": {
+        "ru": "Я украшаю ёлку.",
+        "es": "Adorno el árbol."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Подготовка к празднику",
+      "phrase": {
+        "ru": "Я покупаю подарки.",
+        "es": "Compro regalos."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Подготовка к празднику",
+      "phrase": {
+        "ru": "Я упаковываю подарки.",
+        "es": "Envuelvo los regalos."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Подготовка к празднику",
+      "phrase": {
+        "ru": "Ты покупаешь подарки?",
+        "es": "¿Compras regalos?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Подготовка к празднику",
+      "phrase": {
+        "ru": "Мы украшаем ёлку.",
+        "es": "Adornamos el árbol."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Семейные традиции",
+      "phrase": {
+        "ru": "Я праздную Рождество.",
+        "es": "Celebro la Navidad."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Семейные традиции",
+      "phrase": {
+        "ru": "В сочельник мы ужинаем в кругу семьи.",
+        "es": "En Nochebuena cenamos en familia."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Семейные традиции",
+      "phrase": {
+        "ru": "Мы накрываем на стол.",
+        "es": "Ponemos la mesa."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Семейные традиции",
+      "phrase": {
+        "ru": "Мы едим туррон.",
+        "es": "Comemos turrón."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Семейные традиции",
+      "phrase": {
+        "ru": "Мы поём рождественские песни.",
+        "es": "Cantamos villancicos."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Семейные традиции",
+      "phrase": {
+        "ru": "Обычно я ужинаю с семьёй.",
+        "es": "Normalmente ceno con mi familia."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Семейные традиции",
+      "phrase": {
+        "ru": "Где ты празднуешь Рождество?",
+        "es": "¿Dónde celebras la Navidad?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Семейные традиции",
+      "phrase": {
+        "ru": "Мы празднуем Рождество дома.",
+        "es": "Celebramos la Navidad en casa."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Планы",
+      "phrase": {
+        "ru": "Я собираюсь купить подарки.",
+        "es": "Voy a comprar regalos."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Планы",
+      "phrase": {
+        "ru": "Я собираюсь остаться дома.",
+        "es": "Voy a quedarme en casa."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Планы",
+      "phrase": {
+        "ru": "В этом году мы будем праздновать Рождество дома.",
+        "es": "Este año vamos a celebrar la Navidad en casa."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Планы",
+      "phrase": {
+        "ru": "Ты собираешься купить подарки?",
+        "es": "¿Vas a comprar regalos?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Планы",
+      "phrase": {
+        "ru": "Мы будем ужинать с семьёй.",
+        "es": "Vamos a cenar en familia."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Планы",
+      "phrase": {
+        "ru": "Что ты будешь делать на Рождество?",
+        "es": "¿Qué vas a hacer en Navidad?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Планы",
+      "phrase": {
+        "ru": "Где ты проведёшь Рождество?",
+        "es": "¿Dónde vas a pasar la Navidad?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Планы",
+      "phrase": {
+        "ru": "С кем ты будешь ужинать?",
+        "es": "¿Con quién vas a cenar?"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Поздравления",
+      "phrase": {
+        "ru": "С Рождеством!",
+        "es": "¡Feliz Navidad!"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Поздравления",
+      "phrase": {
+        "ru": "С праздниками!",
+        "es": "¡Felices fiestas!"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Поздравления",
+      "phrase": {
+        "ru": "С Новым годом!",
+        "es": "¡Feliz Año Nuevo!"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Поздравления",
+      "phrase": {
+        "ru": "Спасибо! И тебя с праздником!",
+        "es": "¡Gracias! ¡Igualmente!"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Поздравления",
+      "phrase": {
+        "ru": "Желаю тебе счастливого Рождества.",
+        "es": "Te deseo una feliz Navidad."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Поздравления",
+      "phrase": {
+        "ru": "С Рождеством и счастливым Новым годом!",
+        "es": "¡Feliz Navidad y próspero Año Nuevo!"
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Культура Испании",
+      "phrase": {
+        "ru": "Многие семьи собираются 24-го.",
+        "es": "Muchas familias se reúnen el 24."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Культура Испании",
+      "phrase": {
+        "ru": "Рождество — религиозный и культурный праздник.",
+        "es": "La Navidad es una fiesta religiosa y cultural."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Культура Испании",
+      "phrase": {
+        "ru": "Рождественский розыгрыш проходит 22 декабря.",
+        "es": "El sorteo de Navidad es el 22 de diciembre."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Культура Испании",
+      "phrase": {
+        "ru": "24 декабря король обращается к испанцам.",
+        "es": "El 24 de diciembre, el rey se dirige a los españoles."
+      }
+    },
+    {
+      "type": "practice",
+      "group": "Культура Испании",
+      "phrase": {
+        "ru": "Мы смотрим обращение по телевизору.",
+        "es": "Vemos el mensaje por televisión."
+      }
+    },
+    {
+      "type": "section",
+      "title": "Мини-диалог",
+      "notes": [
+        "«А теперь послушаем разговор Лусии и Пабло о планах на праздники. Попробуйте сначала понять их без перевода. Все ключевые выражения мы уже разобрали.»"
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "Перед Рождеством",
+      "lines": [
+        {
+          "speaker": "lucia",
+          "es": "¿**Qué vas a hacer** en Navidad?",
+          "ru": "Что ты будешь делать на Рождество?"
+        },
+        {
+          "speaker": "pablo",
+          "es": "Voy a cenar **con mi familia**. ¿Y tú?",
+          "ru": "Я буду ужинать с семьёй. А ты?"
+        },
+        {
+          "speaker": "lucia",
+          "es": "Este año **voy a quedarme** en casa.",
+          "ru": "В этом году я собираюсь остаться дома."
+        },
+        {
+          "speaker": "pablo",
+          "es": "¿**Vas a preparar** la cena?",
+          "ru": "Ты собираешься готовить ужин?"
+        }
+      ],
+      "notes": [
+        "🔊 Проиграть диалог целиком, потом по репликам.",
+        "«Обратите внимание, как Пабло возвращает вопрос Лусии, используя всего два слова: ¿Y tú? — А ты?»"
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title": "Перед Рождеством",
+      "lines": [
+        {
+          "speaker": "lucia",
+          "es": "Sí, vamos a **cenar en familia**.",
+          "ru": "Да, мы будем ужинать в кругу семьи."
+        },
+        {
+          "speaker": "pablo",
+          "es": "¿Y vais a **comer turrón**?",
+          "ru": "А вы будете есть туррон?"
+        },
+        {
+          "speaker": "lucia",
+          "es": "¡Sí! ¡**Felices fiestas**!",
+          "ru": "Да! С праздниками!"
+        },
+        {
+          "speaker": "pablo",
+          "es": "¡Gracias! ¡**Igualmente**!",
+          "ru": "Спасибо! И тебя с праздником!"
+        }
+      ],
+      "notes": [
+        "«Vais a — форма для нескольких знакомых. Пабло обращается к Лусии, но спрашивает про всю её семью. В Испании такую форму часто используют при неформальном обращении к нескольким людям.»",
+        "«Послушайте ещё раз последние две реплики и повторите за героями. Вот теперь у вас есть короткий готовый разговор перед праздником.»"
+      ]
+    },
+    {
+      "type": "final",
+      "title": "Теперь вы умеете",
+      "bullets": [
+        "Называть рождественские праздники",
+        "Говорить о семейных традициях",
+        "Рассказывать о планах на Рождество",
+        "Поздравлять и отвечать на пожелания",
+        "Рассказывать о традициях Испании"
+      ],
+      "nextTitle": "Следующая тема",
+      "nextText": "Как говорить о Новом годе на испанском",
+      "outro": "¡Feliz Navidad!",
+      "notes": [
+        "🎥 КАМЕРА",
+        "«Теперь вы можете рассказать о своей ёлке, подарках, праздничном ужине и ответить на вопрос, что будете делать на Рождество.»",
+        "«Попробуйте после урока сказать три фразы о своих планах, начиная с Este año voy a… А в следующем тематическом выпуске поговорим о Новом годе.»",
+        "«¡Feliz Navidad!»"
+      ]
+    }
+  ]
+}

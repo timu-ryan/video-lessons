@@ -22,6 +22,10 @@
  * которого она стоит. Новых слов и теории в ней нет. Правила —
  * docs/practice-writing.md.
  *
+ * Тематические уроки (lessons/thematic-NN.json, kind: "thematic") — отдельная
+ * серия: number = planLesson, без part и afterLesson. Правила —
+ * docs/thematic-writing.md.
+ *
  * ────────────────────────────────────────────────────────────────────────
  * ВЫДЕЛЕНИЕ НОВОГО
  *
@@ -354,25 +358,25 @@ export const PRACTICE_SLIDE_TYPES = ['title', 'section', 'table', 'practice', 't
 export interface LessonSource {
   schemaVersion: number
   /**
-   * Сквозной номер урока, 1–85, или практики; он же в имени файла
-   * (lesson-NN.json / practice-NN.json). Отдельного `id` нет.
+   * Сквозной номер урока курса, практики или тематического урока;
+   * он же в имени файла (lesson-NN.json / practice-NN.json / thematic-NN.json).
    */
   number: number
   /** Номер части обычного урока, если она вынесена в lesson-NN.P.json. */
   part?: number
-  /** Нет поля — обычный урок; "practice" — практический урок, только в practice-NN.json. */
-  kind?: 'practice'
+  /** Нет поля — обычный урок курса. Остальные серии имеют свой префикс файла. */
+  kind?: 'practice' | 'thematic'
   /** Только у практики: сквозной номер урока, после которого она стоит. */
   afterLesson?: number
   level: Level
-  /** Номер урока (у практики — номера практики) внутри уровня. */
+  /** Номер урока или практики внутри уровня; в тематической серии равен number. */
   planLesson: number
   title: string
   /** Название курса — на титульный слайд. */
   course: string
   /**
-   * Слова, которые урок вводит впервые. На слайды не выводятся: из них
-   * `npm run vocab:build` собирает docs/vocabulary.md.
+   * Слова, которые урок вводит. На слайды не выводятся; у обычных уроков
+   * из них `npm run vocab:build` собирает docs/vocabulary.md.
    */
   newVocabulary?: VocabularyEntrySource[]
   /** Конструкции, которые урок вводит впервые: «quiero / puedo / necesito + инфинитив». */

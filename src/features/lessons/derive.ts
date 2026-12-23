@@ -70,7 +70,9 @@ export function deriveLesson(source: LessonSource): Lesson {
           ...base,
           type: 'title',
           course: source.course,
-          lessonLabel: `${source.kind === 'practice' ? 'Практика' : 'Урок'} ${numberWithPart(source.planLesson, source.part)}`,
+          lessonLabel: source.kind === 'thematic'
+            ? 'Тематический урок'
+            : `${source.kind === 'practice' ? 'Практика' : 'Урок'} ${numberWithPart(source.planLesson, source.part)}`,
           level: source.level,
           topic: raw.topic ?? [source.title],
           agenda: raw.agenda,
@@ -180,10 +182,11 @@ export function deriveLesson(source: LessonSource): Lesson {
     ids.add(s.id)
   }
 
-  const practice = source.kind === 'practice'
+  const kind = source.kind ?? 'lesson'
   return {
-    id: practice ? `p${source.number}` : numberWithPart(source.number, source.part),
-    kind: practice ? 'practice' : 'lesson',
+    id: kind === 'practice' ? `p${source.number}`
+      : kind === 'thematic' ? `t${source.number}` : numberWithPart(source.number, source.part),
+    kind,
     number: source.number,
     part: source.part,
     afterLesson: source.afterLesson,

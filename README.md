@@ -44,6 +44,11 @@ PageUp/PageDown — чтобы работал обычный презентац�
 Части урока лежат в `lessons/lesson-NN.P.json`. Например, A1-4.1 и A1-4.2
 открываются по адресам `#/lesson/18.1` и `#/lesson/18.2`.
 
+Самостоятельные тематические уроки лежат в `lessons/thematic-NN.json`,
+открываются по адресу `#/lesson/t1` и выводятся в разделе «Испанский по темам».
+Навыки `$thematic-scenario` и `$thematic-lesson` описаны в
+`docs/thematic-writing.md`.
+
 ## Структура
 
 ```

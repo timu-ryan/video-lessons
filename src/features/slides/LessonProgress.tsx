@@ -11,6 +11,7 @@ const LESSON_TOTALS: Partial<Record<Level, number>> = { A0: 14, A1: 26, A2: 25, 
 
 export function LessonProgress({ lesson, slideIndex }: { lesson: Lesson; slideIndex: number }) {
   const { sections, level } = lesson
+  const thematic = lesson.kind === 'thematic'
   const levelIndex = LEVELS.indexOf(level)
   const practice = lesson.kind === 'practice'
   const previousLesson = lesson.afterLesson === undefined ? undefined : lessons[lesson.afterLesson]
@@ -42,7 +43,7 @@ export function LessonProgress({ lesson, slideIndex }: { lesson: Lesson; slideIn
 
   return (
     <aside
-      aria-label="Прогресс по курсу и уроку"
+      aria-label={thematic ? 'Прогресс по уроку' : 'Прогресс по курсу и уроку'}
       className="lesson-progress"
       style={{
         top: PAD_TOP,
@@ -51,24 +52,28 @@ export function LessonProgress({ lesson, slideIndex }: { lesson: Lesson; slideIn
         maxHeight: SAFE_Y - PAD_TOP,
       }}
     >
-      <ol className="lesson-progress-levels" role="list" aria-label="Уровни курса">
-        {LEVELS.map((item, index) => {
-          const current = index === levelIndex
-          const fill = current ? progress : Number(index < levelIndex)
-          return (
-            <li key={item} aria-current={current ? 'step' : undefined}>
-              <span>{item}</span>
-              <span className="lesson-progress-track" aria-hidden="true">
-                <span style={{ width: `${fill * 100}%` }} />
-              </span>
-            </li>
-          )
-        })}
-      </ol>
-      <div className="lesson-progress-counter">
-        {counter}
-        {denominator}
-      </div>
+      {!thematic && (
+        <>
+          <ol className="lesson-progress-levels" role="list" aria-label="Уровни курса">
+            {LEVELS.map((item, index) => {
+              const current = index === levelIndex
+              const fill = current ? progress : Number(index < levelIndex)
+              return (
+                <li key={item} aria-current={current ? 'step' : undefined}>
+                  <span>{item}</span>
+                  <span className="lesson-progress-track" aria-hidden="true">
+                    <span style={{ width: `${fill * 100}%` }} />
+                  </span>
+                </li>
+              )
+            })}
+          </ol>
+          <div className="lesson-progress-counter">
+            {counter}
+            {denominator}
+          </div>
+        </>
+      )}
       {sections.length > 0 ? (
         <ol
           ref={listRef}
