@@ -1192,5 +1192,143 @@
         "«¡Feliz Navidad!»"
       ]
     }
+  ],
+  "summary": {
+    "phrases": [
+      {
+        "es": "la **Navidad**",
+        "ru": "Рождество",
+        "ipa": "la nabiˈdad"
+      },
+      {
+        "es": "la **Nochebuena**",
+        "ru": "сочельник, канун Рождества",
+        "ipa": "la notʃeˈbwena"
+      },
+      {
+        "es": "Pongo el **árbol de Navidad**.",
+        "ru": "Я ставлю ёлку.",
+        "ipa": "ˈpongo el ˈaɾbol de nabiˈdad"
+      },
+      {
+        "es": "**Cenamos en familia**.",
+        "ru": "Мы ужинаем в кругу семьи.",
+        "ipa": "θeˈnamos en faˈmilja"
+      },
+      {
+        "es": "¿**Qué haces** en Navidad?",
+        "ru": "Что ты делаешь на Рождество?",
+        "ipa": "ˈke ˈaθes en nabiˈdad"
+      },
+      {
+        "es": "¿**Con quién** cenas?",
+        "ru": "С кем ты ужинаешь?",
+        "ipa": "kon ˈkjen ˈθenas"
+      },
+      {
+        "es": "¡**Feliz Navidad**!",
+        "ru": "С Рождеством!",
+        "ipa": "feˈliθ nabiˈdad"
+      },
+      {
+        "es": "¡**Felices fiestas**!",
+        "ru": "С праздниками!",
+        "ipa": "feˈliθes ˈfjestas"
+      }
+    ],
+    "rule": "**En Navidad** — на Рождество, **en Nochebuena** — в сочельник. **El día de Navidad** — в день Рождества.",
+    "mistake": {
+      "wrong": {
+        "es": "¡**Felices** Navidad!"
+      },
+      "right": {
+        "es": "¡**Feliz** Navidad!"
+      }
+    },
+    "practice": [
+      {
+        "ru": "Я ставлю ёлку.",
+        "es": "Pongo el árbol de Navidad.",
+        "alternatives": [
+          "Pongo el árbol."
+        ]
+      },
+      {
+        "ru": "Я покупаю подарки.",
+        "es": "Compro regalos."
+      },
+      {
+        "ru": "Мы ужинаем в кругу семьи.",
+        "es": "Cenamos en familia."
+      },
+      {
+        "ru": "Что ты делаешь на Рождество?",
+        "es": "¿Qué haces en Navidad?"
+      },
+      {
+        "ru": "С праздниками!",
+        "es": "¡Felices fiestas!"
+      }
+    ]
+  },
+  "handoutPractice": [
+    {
+      "name": "За праздничным столом",
+      "tasks": [
+        {
+          "es": "En Nochebuena preparamos la cena.",
+          "ru": "В сочельник мы готовим ужин."
+        },
+        {
+          "es": "Este año ponemos la mesa en casa.",
+          "ru": "В этом году мы накрываем на стол дома."
+        },
+        {
+          "es": "¿Comes turrón en Navidad?",
+          "ru": "Ты ешь туррон на Рождество?"
+        },
+        {
+          "es": "En casa cantamos villancicos.",
+          "ru": "Дома мы поём рождественские песни."
+        },
+        {
+          "es": "¿Qué preparas para la cena?",
+          "ru": "Что ты готовишь на ужин?"
+        },
+        {
+          "es": "Este año cenamos juntos en casa.",
+          "ru": "В этом году мы ужинаем вместе дома."
+        }
+      ]
+    },
+    {
+      "name": "Подарки, прогулки и пожелания",
+      "tasks": [
+        {
+          "es": "¿Compras adornos de Navidad?",
+          "ru": "Ты покупаешь рождественские украшения?"
+        },
+        {
+          "es": "En diciembre visitamos mercadillos navideños.",
+          "ru": "В декабре мы ходим на рождественские ярмарки."
+        },
+        {
+          "es": "¿Con quién adornas el árbol?",
+          "ru": "С кем ты украшаешь ёлку?"
+        },
+        {
+          "es": "En casa abrimos los regalos el día de Navidad.",
+          "ru": "У нас дома подарки открывают в день Рождества."
+        },
+        {
+          "es": "¿Qué regalas en Navidad?",
+          "ru": "Что ты даришь на Рождество?"
+        },
+        {
+          "es": "Te deseo un próspero Año Nuevo.",
+          "ru": "Желаю тебе благополучного Нового года."
+        }
+      ]
+    }
   ]
 }

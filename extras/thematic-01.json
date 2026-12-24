@@ -1,0 +1,350 @@
+{
+  "number": 1,
+  "expressions": [
+    {
+      "es": "¡Qué ilusión!",
+      "ipa": "ke iluˈsjon",
+      "ru": "Как здорово!",
+      "note": "Так говорят, когда чему-то очень рады или с нетерпением ждут события.",
+      "example": {
+        "es": "¡Un regalo! ¡Qué ilusión!",
+        "ru": "Подарок! Как здорово!"
+      }
+    },
+    {
+      "es": "¡Que aproveche!",
+      "ipa": "ke apɾoˈbetʃe",
+      "ru": "Приятного аппетита!",
+      "note": "В Испании так желают приятного аппетита. Здесь que пишется без знака ударения.",
+      "example": {
+        "es": "¡Que aproveche! — ¡Gracias!",
+        "ru": "Приятного аппетита! — Спасибо!"
+      }
+    },
+    {
+      "es": "¡Qué rico!",
+      "ipa": "ke ˈriko",
+      "ru": "Как вкусно!",
+      "note": "Подходит, когда пробуете сладость за праздничным столом.",
+      "example": {
+        "es": "Comemos turrón. ¡Qué rico!",
+        "ru": "Мы едим туррон. Как вкусно!"
+      }
+    },
+    {
+      "es": "¡Un abrazo!",
+      "ipa": "un aˈbɾaθo",
+      "ru": "Обнимаю!",
+      "note": "Так можно закончить открытку или сообщение близкому человеку.",
+      "example": {
+        "es": "¡Felices fiestas, Ana! ¡Un abrazo!",
+        "ru": "С праздниками, Ана! Обнимаю!"
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "type": "translate",
+      "title": "Переведите на испанский",
+      "tasks": [
+        {
+          "es": "Compramos adornos de Navidad.",
+          "ru": "Мы покупаем рождественские украшения."
+        },
+        {
+          "es": "Pongo la mesa en casa.",
+          "ru": "Я накрываю на стол дома."
+        },
+        {
+          "es": "Preparo la cena en Nochebuena.",
+          "ru": "В сочельник я готовлю ужин."
+        },
+        {
+          "es": "¿Dónde compras los regalos?",
+          "ru": "Где ты покупаешь подарки?"
+        },
+        {
+          "es": "En diciembre vemos belenes.",
+          "ru": "В декабре мы смотрим вертепы."
+        },
+        {
+          "es": "Este año paso la Navidad en casa.",
+          "ru": "В этом году я провожу Рождество дома."
+        },
+        {
+          "es": "¿Con quién cantas villancicos?",
+          "ru": "С кем ты поёшь рождественские песни?"
+        },
+        {
+          "es": "El 24 de diciembre cenamos juntos.",
+          "ru": "24 декабря мы ужинаем вместе."
+        }
+      ]
+    },
+    {
+      "type": "fix",
+      "title": "Исправьте одну ошибку в каждой фразе",
+      "tasks": [
+        {
+          "wrong": "¡Feliz fiestas, Ana!",
+          "es": "¡**Felices** fiestas, Ana!",
+          "ru": "С праздниками, Ана!",
+          "why": "Fiestas во множественном числе."
+        },
+        {
+          "wrong": "En casa preparo el cena.",
+          "es": "En casa preparo **la** cena.",
+          "ru": "Дома я готовлю ужин.",
+          "why": "Cena — существительное женского рода."
+        },
+        {
+          "wrong": "Los Reyes Magos trae los regalos.",
+          "es": "Los Reyes Magos **traen** los regalos.",
+          "ru": "Волхвы приносят подарки.",
+          "why": "Для нескольких волхвов нужна форма traen."
+        },
+        {
+          "wrong": "¿Pones la árbol en diciembre?",
+          "es": "¿Pones **el** árbol en diciembre?",
+          "ru": "Ты ставишь ёлку в декабре?",
+          "why": "Árbol мужского рода."
+        },
+        {
+          "wrong": "En Nochebuena mucha gente cenan en casa.",
+          "es": "En Nochebuena mucha gente **cena** en casa.",
+          "ru": "В сочельник многие ужинают дома.",
+          "why": "Gente требует единственного числа."
+        },
+        {
+          "wrong": "En diciembre hay mucha luces.",
+          "es": "En diciembre hay **muchas** luces.",
+          "ru": "В декабре много огней.",
+          "why": "Luces — женский род, множественное число."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Какое слово подходит к дате?",
+      "options": [
+        "Nochebuena",
+        "Navidad",
+        "Nochevieja"
+      ],
+      "tasks": [
+        {
+          "es": "El día de ___ es el 25 de diciembre.",
+          "answer": "Navidad",
+          "ru": "День Рождества приходится на 25 декабря."
+        },
+        {
+          "es": "El 31 de diciembre celebramos la ___.",
+          "answer": "Nochevieja",
+          "ru": "31 декабря мы встречаем Новый год."
+        },
+        {
+          "es": "La cena de ___ es el 24 de diciembre.",
+          "answer": "Nochebuena",
+          "ru": "Ужин в сочельник проходит 24 декабря."
+        },
+        {
+          "es": "El día de ___ cenamos en casa.",
+          "answer": "Navidad",
+          "ru": "В день Рождества мы ужинаем дома."
+        },
+        {
+          "es": "El 31 de diciembre es ___ y el 1 de enero es Año Nuevo.",
+          "answer": "Nochevieja",
+          "ru": "31 декабря — канун Нового года, а 1 января — Новый год."
+        },
+        {
+          "es": "El 24 de diciembre cenamos en familia. Es ___.",
+          "answer": "Nochebuena",
+          "ru": "24 декабря мы ужинаем с семьёй. Это сочельник."
+        }
+      ]
+    },
+    {
+      "type": "gap",
+      "title": "Выберите форму comprar по переводу",
+      "options": [
+        "compro",
+        "compras",
+        "compramos"
+      ],
+      "tasks": [
+        {
+          "es": "___ un libro para Ana.",
+          "answer": "compro",
+          "ru": "Я покупаю книгу для Аны."
+        },
+        {
+          "es": "Tú ___ turrón para la cena.",
+          "answer": "compras",
+          "ru": "Ты покупаешь туррон к ужину."
+        },
+        {
+          "es": "En diciembre ___ regalos para Ana.",
+          "answer": "compramos",
+          "ru": "В декабре мы покупаем подарки для Аны."
+        },
+        {
+          "es": "¿Qué ___ tú en el mercadillo?",
+          "answer": "compras",
+          "ru": "Что ты покупаешь на ярмарке?"
+        },
+        {
+          "es": "Este año ___ un décimo.",
+          "answer": "compro",
+          "ru": "В этом году я покупаю лотерейный билет."
+        },
+        {
+          "es": "___ adornos para el árbol.",
+          "answer": "compramos",
+          "ru": "Мы покупаем украшения для ёлки."
+        }
+      ]
+    },
+    {
+      "type": "read",
+      "title": "Переведите на русский",
+      "tasks": [
+        {
+          "es": "¿Ves el mensaje del rey por televisión?",
+          "ru": "Ты смотришь обращение короля по телевизору?"
+        },
+        {
+          "es": "Visitamos el mercadillo y vemos las luces.",
+          "ru": "Мы идём на ярмарку и любуемся огнями."
+        },
+        {
+          "es": "En casa hay turrón para Papá Noel.",
+          "ru": "Дома есть туррон для Санта-Клауса."
+        },
+        {
+          "es": "El 6 de enero abrimos los regalos en familia.",
+          "ru": "6 января мы открываем подарки в кругу семьи."
+        }
+      ]
+    }
+  ],
+  "story": {
+    "title": "Что внутри?",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "es": "¿Qué haces, Carlos?",
+        "ru": "Что ты делаешь, Карлос?"
+      },
+      {
+        "speaker": "Carlos",
+        "es": "Envuelvo un regalo para el gato.",
+        "ru": "Упаковываю подарок для кота."
+      },
+      {
+        "speaker": "Ana",
+        "es": "¿Qué es?",
+        "ru": "Что это?"
+      },
+      {
+        "speaker": "Carlos",
+        "es": "Una caja.",
+        "ru": "Коробка."
+      },
+      {
+        "speaker": "Ana",
+        "es": "¿Y dónde pones la caja?",
+        "ru": "А куда ты кладёшь коробку?"
+      },
+      {
+        "speaker": "Carlos",
+        "es": "En una caja.",
+        "ru": "В коробку."
+      },
+      {
+        "speaker": "Ana",
+        "es": "¿Una caja en una caja?",
+        "ru": "Коробку в коробку?"
+      },
+      {
+        "speaker": "Carlos",
+        "es": "¡Sí! Abre una y… ¡hay un regalo!",
+        "ru": "Да! Открывает одну и… вот ещё подарок!"
+      }
+    ],
+    "glossary": [
+      {
+        "es": "el gato",
+        "ru": "кот"
+      },
+      {
+        "es": "la caja",
+        "ru": "коробка"
+      }
+    ],
+    "questions": [
+      {
+        "question": "¿Para quién es el regalo?",
+        "answer": "Para el gato."
+      },
+      {
+        "question": "¿Qué regalo hay en la caja?",
+        "answer": "Una caja."
+      },
+      {
+        "question": "¿Qué hace el gato?",
+        "answer": "Abre una caja."
+      }
+    ]
+  },
+  "phrases": [
+    {
+      "es": "¿Un libro para Papá Noel? ¡Qué ilusión!",
+      "ru": "Книга для Санта-Клауса? Как здорово!"
+    },
+    {
+      "es": "Pongo la mesa. ¿Y el turrón?",
+      "ru": "Я накрываю на стол. А где туррон?"
+    },
+    {
+      "es": "Cantamos en familia. ¿Y tú? ¿Cantas?",
+      "ru": "Мы поём всей семьёй. А ты? Поёшь?"
+    },
+    {
+      "es": "¡Felices fiestas, Carlos! ¡Un abrazo!",
+      "ru": "С праздниками, Карлос! Обнимаю!"
+    }
+  ],
+  "culture": {
+    "kind": "fact",
+    "title": "Когда волхвов можно увидеть на улице",
+    "text": "В Мадриде 5 января проходит праздничное шествие — la cabalgata de los Reyes Magos. Вечером семьи выходят на улицы встречать волхвов. По традиции в ночь на 6 января те оставляют детям подарки. В разговоре о празднике можно услышать короткое название шествия — la cabalgata."
+  },
+  "yourTurn": {
+    "task": "Напишите другу четыре фразы. Скажите, где проводите Рождество, что едите в сочельник и что дарите другу. Завершите поздравлением.",
+    "template": [
+      "Este año…",
+      "En Nochebuena…",
+      "Te regalo…",
+      "¡Felices…!"
+    ],
+    "model": [
+      {
+        "es": "Este año paso la Navidad en casa.",
+        "ru": "В этом году я провожу Рождество дома."
+      },
+      {
+        "es": "En Nochebuena comemos turrón.",
+        "ru": "В сочельник мы едим туррон."
+      },
+      {
+        "es": "Te regalo un libro.",
+        "ru": "Дарю тебе книгу."
+      },
+      {
+        "es": "¡Felices fiestas! ¡Un abrazo!",
+        "ru": "С праздниками! Обнимаю!"
+      }
+    ]
+  }
+}
