@@ -10,6 +10,7 @@ export interface DeckState {
   step: number
   transcription: boolean
   translation: boolean
+  snow: boolean
   theme: ThemeName
   /** Отметка начала записи (мс), общая для обоих окон. */
   startedAt: number
@@ -24,6 +25,7 @@ export type PresenterMessage =
   /** Кликер/клавиши в окне докладчика управляют основным окном. */
   | { kind: 'nav'; action: NavAction }
   | { kind: 'reset-timer' }
+  | { kind: 'toggle-snow' }
   /** Палитру выбирают в окне докладчика, применяет и запоминает основное окно. */
   | { kind: 'theme'; theme: ThemeName }
 

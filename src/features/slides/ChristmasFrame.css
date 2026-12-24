@@ -1,0 +1,124 @@
+.christmas-frame {
+  --sprig: url('/decorations/christmas/evergreen-sprig.png');
+  --swag: url('/decorations/christmas/evergreen-swag.png');
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.christmas-frame > div {
+  position: absolute;
+  overflow: hidden;
+}
+
+/* Тонкие ветки в свободных полях холста, с отступом от текста. */
+.christmas-frame-top {
+  inset: 0 0 auto;
+  height: 50px;
+}
+
+.christmas-frame-top::before,
+.christmas-frame-top::after,
+.christmas-frame-left::before,
+.christmas-frame-right::before,
+.christmas-frame-bottom::before,
+.christmas-frame-bottom::after {
+  content: '';
+  position: absolute;
+  aspect-ratio: 3 / 1;
+  background: var(--sprig) center / contain no-repeat;
+}
+
+.christmas-frame-top::before {
+  left: -30px;
+  top: -176px;
+  width: 1060px;
+}
+
+.christmas-frame-top::after {
+  right: -25px;
+  top: -186px;
+  width: 1040px;
+  transform: scaleX(-1);
+}
+
+.christmas-frame-left {
+  inset: 0 auto 6px 0;
+  width: 60px;
+}
+
+.christmas-frame-left::before {
+  left: 3px;
+  top: 50%;
+  width: 1160px;
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+/* Правый край заканчивается над камерой. */
+.christmas-frame-right {
+  inset: 0 0 auto auto;
+  width: 48px;
+}
+
+.christmas-frame-right::before {
+  right: 3px;
+  top: 50%;
+  width: 740px;
+  transform: translate(50%, -50%) rotate(-90deg);
+}
+
+/* Внизу оставляем место для полосы прогресса и камеры. */
+.christmas-frame-bottom {
+  inset: auto auto 6px 0;
+  height: 30px;
+}
+
+.christmas-frame-bottom::before {
+  left: 350px;
+  top: 100%;
+  width: 720px;
+  transform: translate(-50%, -50%) rotate(180deg);
+}
+
+.christmas-frame-bottom::after {
+  left: 1040px;
+  top: 106%;
+  width: 700px;
+  transform: translate(-50%, -50%) scaleX(-1) rotate(180deg);
+}
+
+.christmas-frame-title-left,
+.christmas-frame-title-right,
+.christmas-frame-title-bottom,
+.christmas-frame-final {
+  aspect-ratio: 3 / 1;
+  background: var(--swag) center / contain no-repeat;
+}
+
+.christmas-frame-title-left {
+  top: -100px;
+  left: -20px;
+  width: 900px;
+}
+
+.christmas-frame-title-right {
+  top: -63px;
+  right: -32px;
+  width: 720px;
+  transform: scaleX(-1);
+}
+
+.christmas-frame-title-bottom {
+  bottom: -105px;
+  left: -48px;
+  width: 780px;
+  transform: scaleY(-1);
+}
+
+.christmas-frame-final {
+  right: -26px;
+  width: 500px;
+  transform: scaleX(-1);
+}

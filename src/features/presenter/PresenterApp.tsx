@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { nextTheme, THEME_NAMES, THEMES, type ThemeName } from '../settings/palettes'
 import { applyTheme, readSettings } from '../settings/useSettings'
 import { SlideView } from '../slides/SlideView'
+import { CHRISTMAS_LESSON_ID } from '../slides/ChristmasFrame'
 import { Stage } from '../slides/Stage'
 import { slideLabel, stepCount } from '../slides/steps'
 import type { Lesson } from '../slides/types'
@@ -22,6 +23,7 @@ export function PresenterApp({ lesson }: { lesson: Lesson }) {
     step: 0,
     transcription: true,
     translation: true,
+    snow: readSettings().snow,
     theme: readSettings().theme,
     startedAt: readStartedAt(),
   }))
@@ -60,12 +62,19 @@ export function PresenterApp({ lesson }: { lesson: Lesson }) {
     channelRef.current?.postMessage({ kind: 'theme', theme } satisfies PresenterMessage)
   }
 
+  const toggleSnow = () => {
+    channelRef.current?.postMessage({ kind: 'toggle-snow' } satisfies PresenterMessage)
+  }
+
+  const christmas = lesson.id === CHRISTMAS_LESSON_ID
+
   useHotkeys({
     next: () => send('next'),
     prev: () => send('prev'),
     first: () => send('first'),
     last: () => send('last'),
     theme: () => pickTheme(nextTheme(state.theme)),
+    snow: christmas ? toggleSnow : undefined,
   })
 
   const slideIndex = Math.min(state.slideIndex, lesson.slides.length - 1)
@@ -105,6 +114,27 @@ export function PresenterApp({ lesson }: { lesson: Lesson }) {
           шаг {state.step + 1} / {stepCount(slide)}
         </div>
         <ThemePicker current={state.theme} onPick={pickTheme} />
+        {christmas && (
+          <button
+            type="button"
+            aria-pressed={state.snow}
+            onClick={toggleSnow}
+            title="Показать или скрыть снежинки (S)"
+            style={{
+              fontFamily: 'inherit',
+              fontSize: 14,
+              fontWeight: 700,
+              color: state.snow ? 'var(--accent)' : 'var(--text-2)',
+              background: state.snow ? 'var(--accent-soft)' : 'var(--bg-panel)',
+              border: '1px solid var(--rule)',
+              borderRadius: 8,
+              padding: '8px 14px',
+              cursor: 'pointer',
+            }}
+          >
+            Снег: {state.snow ? 'вкл' : 'выкл'} (S)
+          </button>
+        )}
         <div style={{ flex: 1 }} />
         <div style={{ fontSize: 15, color: 'var(--text-3)' }}>
           {state.transcription ? 'T: транскрипция вкл' : 'T: транскрипция выкл'} ·{' '}
@@ -146,7 +176,7 @@ export function PresenterApp({ lesson }: { lesson: Lesson }) {
           <Caption>Сейчас — {slideLabel(slide)}</Caption>
           <Frame>
             <Stage fixedScale={THUMB_SCALE}>
-              <SlideView lesson={lesson} slideIndex={slideIndex} step={state.step} options={options} />
+              <SlideView lesson={lesson} slideIndex={slideIndex} step={state.step} options={options} snow={state.snow} />
             </Stage>
           </Frame>
         </div>
@@ -155,7 +185,7 @@ export function PresenterApp({ lesson }: { lesson: Lesson }) {
           <Frame>
             {nextSlide ? (
               <Stage fixedScale={THUMB_SCALE}>
-                <SlideView lesson={lesson} slideIndex={slideIndex + 1} step={0} options={options} />
+                <SlideView lesson={lesson} slideIndex={slideIndex + 1} step={0} options={options} snow={state.snow} />
               </Stage>
             ) : (
               <div
@@ -201,6 +231,7 @@ export function PresenterApp({ lesson }: { lesson: Lesson }) {
         → / Space / PageDown — вперёд · ← / PageUp — назад · Home / End — первый / последний ·
         T — транскрипция · R — перевод · F — полный экран · G — зона камеры ·
         B — полоска прогресса · C — палитра · P — это окно
+        {christmas && ' · S — снег'}
       </footer>
     </div>
   )

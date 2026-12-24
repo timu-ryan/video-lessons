@@ -3,6 +3,7 @@ import type { DeckState, PresenterMessage } from '../presenter/channel'
 import { openChannel, readStartedAt, writeStartedAt } from '../presenter/channel'
 import { useSettings } from '../settings/useSettings'
 import { ProgressBar } from './ProgressBar'
+import { CHRISTMAS_LESSON_ID } from './ChristmasFrame'
 import { SafeZone } from './SafeZone'
 import { SlideView } from './SlideView'
 import { Stage } from './Stage'
@@ -45,6 +46,7 @@ export function Deck({ lesson }: { lesson: Lesson }) {
     safeZone: () => toggle('safeZone'),
     progress: () => toggle('progress'),
     theme: cycleTheme,
+    snow: lesson.id === CHRISTMAS_LESSON_ID ? () => toggle('snow') : undefined,
     fullscreen: toggleFullscreen,
     // Esc — назад к списку уроков. В полном экране эту клавишу забирает сам
     // браузер на выход из него, и уходить со слайда посреди записи не нужно.
@@ -74,6 +76,7 @@ export function Deck({ lesson }: { lesson: Lesson }) {
     step: nav.step,
     transcription: settings.transcription,
     translation: settings.translation,
+    snow: settings.snow,
     theme: settings.theme,
     startedAt,
   }
@@ -103,6 +106,8 @@ export function Deck({ lesson }: { lesson: Lesson }) {
         setStartedAt(now)
       } else if (message.kind === 'theme') {
         setTheme(message.theme)
+      } else if (message.kind === 'toggle-snow') {
+        toggle('snow')
       }
     }
 
@@ -112,7 +117,7 @@ export function Deck({ lesson }: { lesson: Lesson }) {
       channel.close()
       channelRef.current = null
     }
-  }, [setTheme])
+  }, [setTheme, toggle])
 
   useEffect(() => {
     channelRef.current?.postMessage({
@@ -125,13 +130,14 @@ export function Deck({ lesson }: { lesson: Lesson }) {
     nav.step,
     settings.transcription,
     settings.translation,
+    settings.snow,
     settings.theme,
     startedAt,
   ])
 
   return (
     <Stage>
-      <SlideView lesson={lesson} slideIndex={nav.slideIndex} step={step} options={options} animate />
+      <SlideView lesson={lesson} slideIndex={nav.slideIndex} step={step} options={options} snow={settings.snow} animate />
       {settings.progress ? <ProgressBar value={nav.progress} /> : null}
       {settings.safeZone ? <SafeZone /> : null}
     </Stage>

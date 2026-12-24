@@ -1,0 +1,97 @@
+.christmas-snow {
+  position: absolute;
+  inset: 0;
+  color: color-mix(in srgb, var(--text-3) 45%, #a9c2d4);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.christmas-snow-lane {
+  position: absolute;
+  overflow: hidden;
+  --speed-factor: 1;
+}
+
+/* Узкие поля между ветками и содержимым, не затрагивающие камеру. */
+.christmas-snow-lane-left {
+  inset: 0 auto 6px 58px;
+  width: 36px;
+  --fall-distance: 1100px;
+}
+
+.christmas-snow-lane-right {
+  top: 0;
+  right: 0;
+  width: 66px;
+  --fall-distance: 700px;
+}
+
+.christmas-snow-lane-top {
+  inset: 0 80px auto;
+  height: 60px;
+  --fall-distance: 84px;
+  --speed-factor: 0.4;
+}
+
+/* На титуле пространства больше, поэтому снег заметен и рядом с ветками. */
+.christmas-snow-lane-title-top {
+  inset: 0 100px auto;
+  height: 270px;
+  --fall-distance: 292px;
+  --speed-factor: 0.65;
+}
+
+.christmas-snow-lane-title-bottom {
+  top: 758px;
+  left: 72px;
+  height: 284px;
+  --fall-distance: 306px;
+  --speed-factor: 0.7;
+}
+
+.christmas-snowflake {
+  position: absolute;
+  top: -20px;
+  width: var(--flake-size);
+  height: var(--flake-size);
+  margin-left: calc(var(--flake-size) / -2);
+  background: linear-gradient(currentColor, currentColor) center / 1.5px 100% no-repeat;
+  animation: christmas-snowfall calc(var(--flake-duration) * var(--speed-factor)) linear infinite;
+  animation-delay: calc(var(--flake-delay) * var(--speed-factor));
+}
+
+.christmas-snowflake::before,
+.christmas-snowflake::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: inherit;
+}
+
+.christmas-snowflake::before { transform: rotate(60deg); }
+.christmas-snowflake::after { transform: rotate(-60deg); }
+
+.christmas-snowflake-dot {
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.christmas-snowflake-dot::before,
+.christmas-snowflake-dot::after {
+  content: none;
+}
+
+@keyframes christmas-snowfall {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); opacity: 0; }
+  8%, 92% { opacity: 0.58; }
+  50% { transform: translate3d(var(--flake-drift), calc(var(--fall-distance) * 0.5), 0) rotate(45deg); }
+  100% { transform: translate3d(0, var(--fall-distance), 0) rotate(90deg); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .christmas-snowflake {
+    animation: none;
+    top: var(--flake-rest);
+    opacity: 0.45;
+  }
+}

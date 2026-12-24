@@ -1,4 +1,5 @@
 import { LessonProgress } from './LessonProgress'
+import { ChristmasFrame, CHRISTMAS_LESSON_ID } from './ChristmasFrame'
 import type { Lesson, Slide } from './types'
 import type { ViewOptions } from './views/options'
 import { CompareView } from './views/CompareView'
@@ -19,18 +20,21 @@ export function SlideView({
   step,
   options,
   animate = false,
+  snow = false,
 }: {
   lesson: Lesson
   slideIndex: number
   step: number
   options: ViewOptions
   animate?: boolean
+  snow?: boolean
 }) {
   const slide = lesson.slides[slideIndex]
   if (!slide) return null
 
   return (
     <>
+      {lesson.id === CHRISTMAS_LESSON_ID && <ChristmasFrame slideType={slide.type} snow={snow} />}
       {/* При переходе анимируется только содержимое слайда. */}
       <div
         key={slide.id}

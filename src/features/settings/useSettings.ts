@@ -10,6 +10,8 @@ export interface Settings {
   safeZone: boolean
   /** B — тонкая полоска прогресса урока внизу. */
   progress: boolean
+  /** S — снег в рождественском тематическом уроке. */
+  snow: boolean
   /** C — палитра по кругу; выбор по имени — в окне докладчика. */
   theme: ThemeName
 }
@@ -21,6 +23,7 @@ const DEFAULTS: Settings = {
   translation: true,
   safeZone: false,
   progress: true,
+  snow: true,
   theme: DEFAULT_THEME,
 }
 
@@ -53,7 +56,7 @@ export function useSettings() {
     applyTheme(settings.theme)
   }, [settings])
 
-  const toggle = useCallback((key: 'transcription' | 'translation' | 'safeZone' | 'progress') => {
+  const toggle = useCallback((key: 'transcription' | 'translation' | 'safeZone' | 'progress' | 'snow') => {
     setSettings((s) => ({ ...s, [key]: !s[key] }))
   }, [])
 

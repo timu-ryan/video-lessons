@@ -72,6 +72,8 @@ function resolve(event: KeyboardEvent): string | undefined {
       return 'progress'
     case 'KeyC':
       return 'theme'
+    case 'KeyS':
+      return 'snow'
     default:
       return undefined
   }
