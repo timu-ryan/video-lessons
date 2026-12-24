@@ -94,7 +94,8 @@ for (const { file, lesson } of thematic) {
 }
 
 const { extras, errors: extraErrors } = loadExtras(lessons.map(({ lesson }) => lesson))
-errors.push(...extraErrors)
+const thematicExtras = loadExtras(thematic.map(({ lesson }) => lesson), 'thematic')
+errors.push(...extraErrors, ...thematicExtras.errors)
 
 if (errors.length > 0) {
   for (const error of errors) console.error(`✗ ${error}`)
@@ -102,5 +103,5 @@ if (errors.length > 0) {
   process.exit(1)
 }
 console.log(
-  `✓ Уроков: ${lessons.length}, практик: ${practices.length}, тематических: ${thematic.length}, доп. материалов: ${extras.length}, ошибок нет`,
+  `✓ Уроков: ${lessons.length}, практик: ${practices.length}, тематических: ${thematic.length}, доп. материалов: ${extras.length + thematicExtras.extras.length}, ошибок нет`,
 )

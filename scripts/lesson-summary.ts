@@ -20,6 +20,7 @@ import {
   escape,
   handoutPalette,
   handoutPath,
+  handoutSeries,
   htmlPage,
   ipa,
   isFree,
@@ -29,17 +30,17 @@ import {
   renderHeader,
 } from './handout-common.ts'
 import { HANDOUTS, telegramUrl } from './handouts.config.ts'
-import { loadLessons, ROOT } from './lessons.ts'
-import { matchesLessonNumber, numberWithPart, parseLessonNumber } from '../src/features/lessons/numbering.ts'
+import { ROOT } from './lessons.ts'
+import { matchesLessonNumber, numberWithPart } from '../src/features/lessons/numbering.ts'
 
 const args = process.argv.slice(2)
 const withIpa = args.includes('--ipa')
 const withHtml = args.includes('--html')
 const arg = args.find((a) => !a.startsWith('--'))
-const target = parseLessonNumber(arg ?? '')
+const { target, load } = handoutSeries(arg)
 if (arg !== undefined && !target) {
   console.error(
-    'Использование: npm run lessons:summary -- [номер урока] [--ipa] [--html] [--theme=палитра]',
+    'Использование: npm run lessons:summary -- [номер урока или tN] [--ipa] [--html] [--theme=палитра]',
   )
   process.exit(1)
 }
@@ -139,7 +140,7 @@ function pdfToPng(pdf: string): string {
   return `${prefix}.png`
 }
 
-const { lessons, errors } = loadLessons()
+const { lessons, errors } = load()
 const selected =
   target === undefined ? lessons : lessons.filter(({ lesson }) => matchesLessonNumber(lesson, target))
 if (selected.length === 0) {

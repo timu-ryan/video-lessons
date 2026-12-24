@@ -28,6 +28,7 @@ import {
   escape,
   handoutPalette,
   handoutPath,
+  handoutSeries,
   htmlPage,
   ipa,
   marked,
@@ -35,8 +36,8 @@ import {
   renderHeader,
   tbody,
 } from './handout-common.ts'
-import { loadLessons, ROOT, tokenize } from './lessons.ts'
-import { matchesLessonNumber, numberWithPart, parseLessonNumber } from '../src/features/lessons/numbering.ts'
+import { ROOT, tokenize } from './lessons.ts'
+import { matchesLessonNumber, numberWithPart } from '../src/features/lessons/numbering.ts'
 
 /** Обычно 5: 3 страницы заданий, страница интересного, страница ответов. */
 const MAX_PAGES = 5
@@ -47,14 +48,14 @@ const WRITING_LINES = 6
 const args = process.argv.slice(2)
 const withHtml = args.includes('--html')
 const arg = args.find((a) => !a.startsWith('--'))
-const target = parseLessonNumber(arg ?? '')
+const { target, load } = handoutSeries(arg)
 if (!target) {
-  console.error('Использование: npm run lessons:extra -- <номер урока> [--html] [--theme=палитра]')
+  console.error('Использование: npm run lessons:extra -- <номер урока> | tN [--html] [--theme=палитра]')
   process.exit(1)
 }
 const palette = handoutPalette(args)
 
-const { lessons, errors: lessonErrors } = loadLessons()
+const { lessons, errors: lessonErrors } = load()
 const lesson = lessons.find((file) => matchesLessonNumber(file.lesson, target))?.lesson
 if (!lesson) {
   for (const error of lessonErrors) console.error(`✗ ${error}`)
@@ -63,9 +64,10 @@ if (!lesson) {
 }
 
 const number = numberWithPart(lesson.number, lesson.part)
-const baseName = `extras/lesson-${String(lesson.number).padStart(2, '0')}.json`
-const name = `extras/lesson-${numberWithPart(String(lesson.number).padStart(2, '0'), lesson.part)}.json`
-const { extras, errors } = loadExtras([lesson])
+const prefix = lesson.kind === 'thematic' ? 'thematic' : 'lesson'
+const baseName = `extras/${prefix}-${String(lesson.number).padStart(2, '0')}.json`
+const name = `extras/${prefix}-${numberWithPart(String(lesson.number).padStart(2, '0'), lesson.part)}.json`
+const { extras, errors } = loadExtras([lesson], prefix)
 const extra = extras.find((file) => file.lesson === lesson)?.extra
 if (!extra) {
   const own = errors.filter((error) => error.startsWith(name) || (lesson.part === 1 && error.startsWith(baseName)))
@@ -321,6 +323,9 @@ function lessonPhrases(lesson: LessonSource): Set<string> {
     if (slide.type === 'compare') {
       texts.push(...[...slide.left.items, ...slide.right.items].map((item) => item.es))
     }
+  }
+  for (const group of lesson.handoutPractice ?? []) {
+    for (const phrase of group.tasks) texts.push(phrase.es, ...(phrase.alternatives ?? []))
   }
   if (lesson.summary) {
     texts.push(...lesson.summary.phrases.map((p) => p.es))

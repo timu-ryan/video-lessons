@@ -25,7 +25,7 @@ import type {
   ConjugationSlideSource,
   DialogueSlideSource,
   LessonSource,
-  PracticeSlideSource,
+  PracticePhraseSource,
   RuleSlideSource,
   SlideSource,
   TableSlideSource,
@@ -36,6 +36,7 @@ import {
   escape,
   handoutPalette,
   handoutPath,
+  handoutSeries,
   htmlPage,
   ipa,
   marked,
@@ -44,23 +45,23 @@ import {
   renderHeader,
   tbody,
 } from './handout-common.ts'
-import { LEVEL_RANGES, loadLessons, loadPractices, ROOT } from './lessons.ts'
-import { matchesLessonNumber, numberWithPart, parseLessonNumber } from '../src/features/lessons/numbering.ts'
+import { LEVEL_RANGES, loadPractices, ROOT } from './lessons.ts'
+import { matchesLessonNumber, numberWithPart } from '../src/features/lessons/numbering.ts'
 
 const args = process.argv.slice(2)
 const withHtml = args.includes('--html')
 const arg = args.find((a) => !a.startsWith('--'))
 const isPractice = /^p\d+$/i.test(arg ?? '')
-const target = parseLessonNumber(isPractice ? arg!.slice(1) : (arg ?? ''))
+const { target, load } = handoutSeries(isPractice ? arg!.slice(1) : arg)
 if (!target) {
   console.error(
-    'Использование: npm run lessons:pdf -- <номер урока> | p<номер практики> [--html] [--theme=палитра]',
+    'Использование: npm run lessons:pdf -- <номер урока> | pN | tN [--html] [--theme=палитра]',
   )
   process.exit(1)
 }
 const palette = handoutPalette(args)
 
-const { lessons, errors } = loadLessons()
+const { lessons, errors } = load()
 const practices = isPractice ? loadPractices() : undefined
 const found = (practices ?? { lessons }).lessons.find(({ lesson }) => matchesLessonNumber(lesson, target))
 if (!found) {
@@ -265,20 +266,26 @@ ${tbody(rows)}</table></section>`
 
 interface Task {
   n: number
-  slide: PracticeSlideSource
+  phrase: PracticePhraseSource
 }
 
 function practiceByGroup(lesson: LessonSource): { name: string; tasks: Task[] }[] {
-  const practice = lesson.slides.filter((s): s is PracticeSlideSource => s.type === 'practice')
   let n = 0
-  const numbered = practice.map((slide) => ({ n: ++n, slide }))
-  return lesson.practiceGroups
-    .map((group) => ({ name: group.name, tasks: numbered.filter((t) => t.slide.group === group.name) }))
-    .filter((group) => group.tasks.length > 0)
+  const practice = lesson.slides
+    .filter((slide) => slide.type === 'practice')
+    .map(({ group, phrase }) => ({ group, phrase, n: ++n }))
+  const groups: { name: string; tasks: Task[] }[] = lesson.practiceGroups.map(({ name }) => ({
+    name,
+    tasks: practice.filter((s) => s.group === name),
+  }))
+  for (const { name, tasks } of lesson.handoutPractice ?? []) {
+    groups.push({ name, tasks: tasks.map((phrase) => ({ n: ++n, phrase })) })
+  }
+  return groups.filter((group) => group.tasks.length > 0)
 }
 
 const task = (t: Task): string =>
-  `<td class="num">${t.n}</td><td>${marked(t.slide.phrase.ru)}${t.slide.phrase.hint ? ` <span class="task-hint">(${escape(t.slide.phrase.hint)})</span>` : ''}</td>`
+  `<td class="num">${t.n}</td><td>${marked(t.phrase.ru)}${t.phrase.hint ? ` <span class="task-hint">(${escape(t.phrase.hint)})</span>` : ''}</td>`
 
 function renderPractice(lesson: LessonSource, answers: boolean): string {
   const groups = practiceByGroup(lesson)
@@ -288,8 +295,8 @@ function renderPractice(lesson: LessonSource, answers: boolean): string {
       const rows = group.tasks
         .map((t) => {
           if (!answers) return `<tr class="task">${task(t)}<td class="blank"></td></tr>`
-          const alternatives = (t.slide.phrase.alternatives ?? []).map(marked).join('; ')
-          return `<tr>${task(t)}<td class="es">${marked(t.slide.phrase.es)}${alternatives ? `<br><span class="alt">или ${alternatives}</span>` : ''}</td></tr>`
+          const alternatives = (t.phrase.alternatives ?? []).map(marked).join('; ')
+          return `<tr>${task(t)}<td class="es">${marked(t.phrase.es)}${alternatives ? `<br><span class="alt">или ${alternatives}</span>` : ''}</td></tr>`
         })
       return `<h3>${escape(group.name)}</h3>
 <table class="practice"><colgroup><col class="c-num"><col class="c-ru"><col></colgroup>
@@ -487,12 +494,14 @@ ${renderStories(practice)}`,
 
 function renderHandout(lesson: LessonSource, all: LessonSource[]): string {
   const grammar = lesson.newGrammar ?? []
-  const meta = `Уровень ${lesson.level}, урок ${numberWithPart(lesson.planLesson, lesson.part)}${grammar.length > 0 ? ` · Грамматика: ${grammar.map(escape).join(', ')}` : ''}`
+  const meta = lesson.kind === 'thematic'
+    ? `Уровень ${lesson.level} · Полный конспект с практикой и ответами`
+    : `Уровень ${lesson.level}, урок ${numberWithPart(lesson.planLesson, lesson.part)}${grammar.length > 0 ? ` · Грамматика: ${grammar.map(escape).join(', ')}` : ''}`
   return htmlPage(
     lesson,
     palette,
     lesson.title,
-    STYLE,
+    lesson.handoutPractice?.length ? STYLE + '.answers .practice td { padding-block: .6mm; }' : STYLE,
     `${renderHeader(lesson, meta)}
 ${renderTheory(lesson)}
 ${renderHandoutTables(lesson)}
@@ -514,7 +523,7 @@ const html = practices
     )
   : renderHandout(
       lesson,
-      lessons.map((file) => file.lesson),
+      lesson.kind === 'thematic' ? [lesson] : lessons.map((file) => file.lesson),
     )
 const out = handoutPath(lesson, 'full')
 const browser = await chromium.launch()

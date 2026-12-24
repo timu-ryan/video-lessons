@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import type { Browser } from 'playwright'
-import { numberWithPart } from '../src/features/lessons/numbering.ts'
+import { numberWithPart, parseLessonNumber } from '../src/features/lessons/numbering.ts'
 import type { CompareSideSource, LessonSource } from '../src/features/lessons/source.ts'
 import {
   cssVars,
@@ -17,7 +17,14 @@ import {
 } from '../src/features/settings/palettes.ts'
 import { splitMarks } from '../src/features/slides/markup.ts'
 import { HANDOUTS, telegramUrl } from './handouts.config.ts'
-import { ROOT } from './lessons.ts'
+import { ROOT, loadLessons, loadThematicLessons } from './lessons.ts'
+
+/** Адрес tN выбирает отдельную серию, без привязки к номеру курса. */
+export function handoutSeries(arg = '') {
+  const thematic = /^t\d+$/i.test(arg)
+  const target = parseLessonNumber(thematic ? arg.slice(1) : arg)
+  return { target, load: thematic ? loadThematicLessons : loadLessons }
+}
 
 export const HANDOUTS_DIR = join(ROOT, 'handouts')
 
@@ -92,7 +99,7 @@ export function renderCompare(title: string, left: CompareSideSource, right: Com
 
 /** Урок и практика — по номеру внутри уровня; после A0 указываем уровень. */
 export function lessonLabel(lesson: LessonSource): string {
-  const kind = lesson.kind === 'practice' ? 'Практика' : 'Урок'
+  const kind = lesson.kind === 'thematic' ? 'Тема' : lesson.kind === 'practice' ? 'Практика' : 'Урок'
   const number = numberWithPart(lesson.planLesson, lesson.part)
   const level = lesson.level === 'A0' ? '' : ` (${lesson.level})`
   return `${kind} ${number}${level}`
@@ -168,6 +175,7 @@ export type HandoutKind = 'full' | 'summary' | 'extra'
 export function isFree(lesson: LessonSource, kind: HandoutKind): boolean {
   if (kind === 'summary') return true
   if (kind === 'extra') return HANDOUTS.freeExtras
+  if (lesson.kind === 'thematic') return HANDOUTS.freeThematicFull
   return (lesson.afterLesson ?? lesson.number) <= HANDOUTS.freeFullUntil
 }
 
@@ -179,6 +187,10 @@ const SUFFIX: Record<HandoutKind, string> = { full: '', summary: '-summary', ext
  * handouts/free/practice-01.pdf.
  */
 export function handoutPath(lesson: LessonSource, kind: HandoutKind): string {
+  if (lesson.kind === 'thematic') {
+    const title = { full: 'полный конспект', summary: 'краткий конспект', extra: 'дополнительные материалы' }[kind]
+    return join(HANDOUTS_DIR, isFree(lesson, kind) ? 'free' : 'paid', `Тема ${lesson.number} — ${title}.pdf`)
+  }
   const prefix = lesson.kind === 'practice' ? 'practice' : 'lesson'
   const number = numberWithPart(String(lesson.number).padStart(2, '0'), lesson.part)
   const name = `${prefix}-${number}${SUFFIX[kind]}`

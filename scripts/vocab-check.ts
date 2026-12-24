@@ -114,13 +114,21 @@ for (const slide of current.slides) {
     lessonPhrases.push({ where: `${slide.type}-${String(n).padStart(2, '0')}`, texts: phrase })
   }
 }
+for (const group of current.handoutPractice ?? []) {
+  group.tasks.forEach((task, i) => {
+    lessonPhrases.push({
+      where: `конспект «${group.name}» ${i + 1}`,
+      texts: [task.es, ...(task.alternatives ?? [])],
+    })
+  })
+}
 report(label, unknownWords(lessonPhrases, known))
 
 const { extras, errors: extraErrors } = isThematic
-  ? { extras: [], errors: [] }
+  ? loadExtras([current], 'thematic')
   : loadExtras(lessons.map(({ lesson }) => lesson))
 for (const error of extraErrors) console.warn(`! пропущен: ${error}`)
-const extra = isPractice || isThematic ? undefined : extras.find(({ lesson }) => lesson === current)?.extra
+const extra = isPractice ? undefined : extras.find(({ lesson }) => lesson === current)?.extra
 if (extra) {
   const knownInExtras = new Set(known)
   for (const earlier of extras) {

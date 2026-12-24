@@ -32,7 +32,7 @@ import { ROOT } from './lessons.ts'
 export const EXTRAS_DIR = join(ROOT, 'extras')
 
 /** Как у уроков: номер — из имени файла. */
-const FILE_PATTERN = /^lesson-(\d+(?:\.[1-9]\d*)?)\.json$/
+const FILE_PATTERN = /^(?:lesson|thematic)-(\d+(?:\.[1-9]\d*)?)\.json$/
 
 // --- форма файла ---------------------------------------------------------------
 
@@ -358,23 +358,27 @@ export interface ExtraFile {
  * Все extras/*.json, у которых есть урок среди `lessons`. Нет папки —
  * нет допматериалов, это не ошибка.
  */
-export function loadExtras(lessons: LessonSource[]): { extras: ExtraFile[]; errors: string[] } {
+export function loadExtras(
+  lessons: LessonSource[],
+  series: 'lesson' | 'thematic' = 'lesson',
+): { extras: ExtraFile[]; errors: string[] } {
   const extras: ExtraFile[] = []
   const errors: string[] = []
   if (!existsSync(EXTRAS_DIR)) return { extras, errors }
 
+  const thematic = series === 'thematic'
   const files = readdirSync(EXTRAS_DIR)
-    .filter((name) => name.endsWith('.json'))
+    .filter((name) => name.endsWith('.json') && thematic === name.startsWith('thematic-'))
     .sort()
   for (const name of files) {
     const file = `extras/${name}`
     const number = FILE_PATTERN.exec(name)?.[1]
     const reference = number && parseLessonNumber(number)
-    if (!reference) {
-      errors.push(`${file}: имя не по шаблону lesson-NN.json или lesson-NN.P.json`)
+    if (!reference || (thematic && reference.part !== undefined)) {
+      errors.push(`${file}: имя не по шаблону ${series}-NN.json${thematic ? '' : ' или lesson-NN.P.json'}`)
       continue
     }
-    const lesson = lessons.find((l) => matchesLessonNumber(l, reference))
+    const lesson = lessons.find((l) => (l.kind === 'thematic') === thematic && matchesLessonNumber(l, reference))
     if (!lesson) {
       errors.push(`${file}: нет урока ${number} среди загруженных lessons/*.json`)
       continue

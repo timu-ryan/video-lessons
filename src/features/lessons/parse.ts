@@ -464,6 +464,19 @@ export function parseLesson(file: string, raw: unknown): LessonSource {
   vocabulary(file, raw)
   summary(file, raw)
   handoutTables(file, raw)
+  if (raw.handoutPractice !== undefined) {
+    list(file, raw, 'handoutPractice').forEach((group, i) => {
+      const where = `${file}, handoutPractice[${i}]`
+      if (!isObject(group)) throw new LessonError(where, 'ожидалась группа заданий')
+      str(where, group, 'name')
+      list(where, group, 'tasks').forEach((item, j) => {
+        const at = `${where}, tasks[${j}]`
+        const p = phrase(at, item, { ipa: false })
+        optStr(at, p, 'hint')
+        alternatives(at, p)
+      })
+    })
+  }
 
   if (!isObject(raw.speakers)) throw new LessonError(file, 'нет объекта speakers')
   for (const [key, name] of Object.entries(raw.speakers)) {

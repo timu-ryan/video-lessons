@@ -391,4 +391,6 @@ export interface LessonSource {
   summary?: SummarySource
   /** Сводные таблицы полного конспекта — после теории, перед практикой. */
   handoutTables?: HandoutTableSource[]
+  /** Дополнительные задания с ответами только для полного конспекта. */
+  handoutPractice?: { name: string; tasks: PracticePhraseSource[] }[]
 }
